@@ -4,19 +4,21 @@
       "id": "39a0vXb661TBbwxRdihluK",
       "url": "https://api.hibachi.xyz",
       "type": "websites_and_applications",
-      "addedAt": "2025-01-08T14:58:00.000Z",
-      "revision": 1,
-      "description": null,
-      "isPrimacyOfImpact": null
+      "addedAt": "2024-12-17T16:18:31.013Z",
+      "revision": 0,
+      "description": "",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
     },
     {
       "id": "2d2FxRcOqUmo6paQe1T0K",
       "url": "https://data-api.hibachi.xyz",
       "type": "websites_and_applications",
-      "addedAt": "2025-01-08T14:58:00.000Z",
-      "revision": 1,
-      "description": null,
-      "isPrimacyOfImpact": null
+      "addedAt": "2024-12-17T16:18:42.331Z",
+      "revision": 0,
+      "description": "",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
     }
   ],
   "assetsBodyV2": null,
@@ -31,7 +33,12 @@
   ],
   "endDate": null,
   "evaluationEndDate": null,
-  "features": [],
+  "features": [
+    "Pay to Mediate",
+    "Payout Flow",
+    "Pay to Submit",
+    "Pay to Mediate - No Free Mediations"
+  ],
   "hideAssetsInScope": null,
   "immunefiStandard": true,
   "inviteOnly": false,
@@ -51,7 +58,7 @@
     "websites_and_applications - low"
   ],
   "primaryPaymentWallet": "EVM",
-  "prioritizedVulnerabilities": "Vulnerabilities are prioritized according to severity and/or impact.",
+  "prioritizedVulnerabilities": "_blank_",
   "productType": [
     "DEX"
   ],
@@ -71,7 +78,7 @@
   "rewardsToken": "",
   "slug": "hibachi",
   "tenPercentEconomicRule": false,
-  "updatedDate": "2025-04-08T14:37:35.770Z",
+  "updatedDate": "2026-12-04T13:56:16.754Z",
   "impactsBody": null,
   "websiteUrl": null,
   "githubUrl": null,
@@ -93,24 +100,6 @@
   "customOutOfScopeInformation": "1. Unauthorized Access & Exploited Attacks\n- Attacks already exploited by the reporter, causing real-world damage.\n- Vulnerabilities requiring access to leaked credentials, API keys, or secrets, unless proven to be actively used in production.\n- Exploits requiring privileged access (e.g., governance, strategist roles), except when the contract is explicitly designed to have no privileged access to affected functions.\n- Attacks requiring access to internal test files, configuration files, or non-production environments, unless explicitly stated as in-scope.\n- Attacks requiring physical access to devices, internal systems, or restricted networks.\n\n2. Third-Party & Environmental Limitations\n- Issues in third-party services, infrastructure, or dependencies not owned or managed by Hibachi.\n- Bugs related to outdated software versions beyond Hibachi's control (e.g., unsupported browsers).\n- Attacks relying on the depegging of external stablecoins unless directly caused by a flaw in Hibachi's code.\n- Reflected plain text injection (e.g., URL parameters, paths) without proof of real-world impact.\n  - Note: This does not exclude reflected HTML injection (with or without JavaScript) or persistent plain text injection.\n- Any vulnerability requiring browser bugs for exploitation (e.g., CSP bypass).\n- Server-side non-confidential information disclosure (e.g., IPs, server names, most stack traces).\n- SPF/DMARC misconfigured records without security impact.\n\n3. Social Engineering & User Manipulation\n- Phishing, social engineering, or coercion of Hibachi employees, partners, or users.\n- CSRF vulnerabilities without state-modifying impact (e.g., logout CSRF).\n- Automated testing of services generating excessive traffic (e.g., brute force, spam).\n\n4. Automated Attacks & Service Disruptions\n- Denial of Service (DoS), brute force, or rate-limiting bypass attacks.\n- Captcha bypass using OCR without impact demonstration.\n- DDoS-only attacks with no security relevance.\n- Enumeration of user existence (e.g., checking if an email is registered).\n\n5. Theoretical & Non-Exploitable Vulnerabilities\n- Theoretical vulnerabilities without a working proof-of-concept (PoC).\n- Issues requiring in-app user actions that are not part of normal workflows.\n- Impacts requiring access to a victim’s local network (e.g., ARP spoofing, MITM).\n- Lack of SSL/TLS best practices without proven exploitation.\n- Leaked non-sensitive API keys (e.g., Etherscan, Infura, Alchemy).\n- Automated scanner reports without impact demonstration.\n- Missing HTTP headers or cookie flags (e.g., httponly, X-FRAME-OPTIONS) unless leading to an exploitable vulnerability.\n- UX/UI-related bugs that do not materially impact security.\n- Non-future-proof NFT rendering vulnerabilities.",
   "customProhibitedActivities": [],
   "impacts": [
-    {
-      "id": 35,
-      "type": "websites_and_applications",
-      "severity": "critical",
-      "title": "Execute arbitrary system commands"
-    },
-    {
-      "id": 36,
-      "type": "websites_and_applications",
-      "severity": "critical",
-      "title": "Retrieve sensitive data/files from a running server, such as:\n- /etc/shadow\n- database passwords\n- blockchain keys (this does not include non-sensitive environment variables, open source code, or usernames)"
-    },
-    {
-      "id": 37,
-      "type": "websites_and_applications",
-      "severity": "critical",
-      "title": "Taking down the application/website"
-    },
     {
       "id": 39,
       "type": "websites_and_applications",
@@ -200,11 +189,30 @@
       "type": "websites_and_applications",
       "severity": "low",
       "title": "Temporarily disabling user to access target site, such as:\n- Locking up the victim from login\n- Cookie bombing, etc."
+    },
+    {
+      "id": 35,
+      "type": "websites_and_applications",
+      "severity": "critical",
+      "title": "Execute arbitrary system commands"
+    },
+    {
+      "id": 36,
+      "type": "websites_and_applications",
+      "severity": "critical",
+      "title": "Retrieve sensitive data/files from a running server, such as:\n- /etc/shadow\n- database passwords\n- blockchain keys (this does not include non-sensitive environment variables, open source code, or usernames)"
+    },
+    {
+      "id": 37,
+      "type": "websites_and_applications",
+      "severity": "critical",
+      "title": "Taking down the application/website"
     }
   ],
   "rewards": [
     {
-      "id": 23055,
+      "id": 54140,
+      "primacy": null,
       "severity": "critical",
       "assetType": "websites_and_applications",
       "maxReward": 20000,
@@ -213,7 +221,8 @@
       "otherImpactMaxReward": 0
     },
     {
-      "id": 23056,
+      "id": 54141,
+      "primacy": null,
       "severity": "high",
       "assetType": "websites_and_applications",
       "maxReward": 5000,
@@ -221,14 +230,16 @@
       "rewardModel": "range"
     },
     {
-      "id": 23057,
+      "id": 54142,
+      "primacy": null,
       "severity": "medium",
       "assetType": "websites_and_applications",
       "maxReward": 2500,
       "rewardModel": "up_to"
     },
     {
-      "id": 23058,
+      "id": 54143,
+      "primacy": null,
       "severity": "low",
       "assetType": "websites_and_applications",
       "maxReward": 1000,

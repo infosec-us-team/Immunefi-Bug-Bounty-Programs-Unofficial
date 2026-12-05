@@ -2,24 +2,36 @@
   "assets": [
     {
       "id": "6uaSUciBHd5C6FNu67SSmL",
-      "url": "https://github.com/ProvableHQ/snarkVM",
+      "url": "https://github.com/aleo-labs-protocol/snarkVM",
       "type": "blockchain_dlt",
-      "addedAt": "2025-11-24T10:00:00.000Z",
-      "revision": 1,
+      "addedAt": "2025-11-19T10:24:20.432Z",
+      "revision": 0,
       "description": "snarkVM",
-      "isPrimacyOfImpact": null
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
     },
     {
       "id": "29ksQjldSYCeY0RaqV8VY5",
-      "url": "https://github.com/ProvableHQ/snarkOS",
+      "url": "https://github.com/aleo-labs-protocol/snarkOS",
       "type": "blockchain_dlt",
-      "addedAt": "2025-11-24T10:00:00.000Z",
-      "revision": 1,
+      "addedAt": "2025-11-19T10:24:31.636Z",
+      "revision": 0,
       "description": "snarkOS",
-      "isPrimacyOfImpact": null
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "db_184c329b-c30d-4d8e-b70b-7e1c2c5e4451",
+      "url": "https://github.com/aleo-labs-protocol/leo",
+      "type": "blockchain_dlt",
+      "addedAt": "2026-12-01T07:04:41.808Z",
+      "revision": 0,
+      "description": "Leo compiler",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
     }
   ],
-  "assetsBodyV2": null,
+  "assetsBodyV2": "- For snarkVM and snarkOS, the code in scope is the latest release tag deployed on mainnet, including credits.aleo. At relaunch this is v4.13.1. v5.0.0 enters scope when it is released, with its consensus version activating on mainnet at block height 24,602,000.\n- For the Leo compiler, the code in scope is the latest leo-lang release (v4.4.6 on 1 December 2026). Only a miscompilation that puts funds in a deployed program at risk is in scope, rated at the severity of that loss.\n- Code on the staging branch that is not in a release tag is out of scope. Tagged code is in scope once its mainnet activation height is set.",
   "boostedIntroEvaluating": "",
   "boostedIntroFinished": "",
   "boostedIntroLive": "",
@@ -30,17 +42,23 @@
   "endDate": null,
   "evaluationEndDate": null,
   "features": [
-    "Managed Triage: Time Saver",
-    "Subscription Plan: Essential"
+    "Subscription Plan: Essential",
+    "Pay to Mediate",
+    "Pay to Submit",
+    "Pay to Mediate - No Free Mediations"
   ],
   "hideAssetsInScope": null,
   "immunefiStandard": false,
   "inviteOnly": false,
   "kyc": true,
   "language": [],
-  "launchDate": "2025-11-24T10:00:00.000Z",
-  "logo": "https://images.ctfassets.net/t3wqy70tc3bv/3fyZzC5R5CYmGB1rEUFd9S/6ad350030b7a5a30bb964ba0d73d8ef6/Aleo.png",
-  "maxBounty": 65000,
+  "launchDate": "2026-12-04T09:30:00.000Z",
+  "isPaused": false,
+  "pausedAt": null,
+  "pausedMessage": null,
+  "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/3fyZzC5R5CYmGB1rEUFd9S.png",
+  "maxBounty": 30000,
+  "outOfScopeAndRules": null,
   "pocPerTypeAndSeverity": [
     "blockchain_dlt - critical",
     "blockchain_dlt - high"
@@ -48,7 +66,7 @@
   "primaryPaymentWallet": "EVM",
   "prioritizedVulnerabilities": "_blank_",
   "productType": [],
-  "programOverview": "Welcome to the Aleo Bug Bounty Program! We care deeply about the security of the Aleo network and want to incentivize white hat hackers and security researchers to find vulnerabilities in our core protocol.\n\nAleo is a developer platform that uses zero-knowledge technology to enable decentralized apps that are private, programmable, secure, and scalable. We are launching a fully permissionless, next-generation blockchain & new consensus protocol that is faster, more efficient, and more decentralized than traditional models. Aleo is more than a blockchain. It’s a new computing paradigm defined by client-side execution & cutting-edge cryptography designed for the web.\n\nFor more information about Aleo, please visit [https://aleo.org/](https://aleo.org/).\n\nAleo provides rewards in **ALEO** on **Aleo Network**, denominated in **USD**. For more details about the payment process, please view the **Rewards by Threat Level** section.\n\n__KYC Requirement__\n\nAleo will be requesting KYC information in order to pay for successful bug submissions. The following information will be required:\n\n- Full name \n- Date of birth\n- Proof of address (either a redacted bank statement with address or a recent utility bill)\n- Copy of Passport or other Government issued ID\n\n__Eligibility Criteria__\n\nSecurity researchers who wish to participate must adhere to the rules of engagement set forth in this program and cannot be:\n\n- On OFACs SDN list \n- Official contributor, both past or present\n- Employees and/or individuals closely associated with the project \n- Security auditors that directly or indirectly participated in the audit review\n\n__Responsible Publication__\n\nAleo adheres to **Category 3: Approval Required**. This Policy determines what information researchers are allowed to make public from their submitted bug reports. For more information about the category selected, please refer to our [Responsible Publication](https://immunefi.com/responsible-publication/) page.\n\n__Primacy of Impact vs Primacy of Rules__\n\nAleo adheres to the Primacy of Rules, which means that the whole bug bounty program is run strictly under the terms and conditions stated within this page. \n\n__Proof of Concept (PoC) Requirements__\n\nA PoC, demonstrating the bug's impact, is required for this program and has to comply with the [Immunefi PoC Guidelines and Rules](https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules).\n\n__Previous Audits__\n\nAleo’s completed audit reports can be found at [https://aleo.org/post/aleo-completes-security-audits-of-snarkos-and-snarkvm/](https://aleo.org/post/aleo-completes-security-audits-of-snarkos-and-snarkvm/). Any unfixed vulnerabilities mentioned in these reports are not eligible for a reward.\n\n__Feasibility Limitations__\n\nThe project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of [feasibility limitation standards](https://immunefisupport.zendesk.com/hc/en-us/articles/16913132495377-Feasibility-Limitation-Standards) which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.",
+  "programOverview": "Welcome to the Aleo Bug Bounty Program! We care deeply about the security of the Aleo network and want to incentivize white hat hackers and security researchers to find vulnerabilities in our core protocol.\n\nAleo is a developer platform that uses zero-knowledge technology to enable decentralized apps that are private, programmable, secure, and scalable. We are launching a fully permissionless, next-generation blockchain & new consensus protocol that is faster, more efficient, and more decentralized than traditional models. Aleo is more than a blockchain. It’s a new computing paradigm defined by client-side execution & cutting-edge cryptography designed for the web.\n\nFor more information about Aleo, please visit [https://aleo.org/](https://aleo.org/).\n\nAleo provides rewards in **USDCx** on **Aleo**, denominated in **USD**. For more details about the payment process, please view the **Rewards by Threat Level** section.\n\n__KYC Requirement__\n\nAleo will be requesting KYC information in order to pay for successful bug submissions. The following information will be required:\n\n- Full name\n- Date of birth\n- Proof of address (either a redacted bank statement with address or a recent utility bill)\n- Copy of Passport or other Government issued ID\n\n__Eligibility Criteria__\n\nSecurity researchers who wish to participate must adhere to the rules of engagement set forth in this program and cannot be:\n\n- On OFACs SDN list\n- Official contributor, both past or present\n- Employees and/or individuals closely associated with the project\n- Security auditors that directly or indirectly participated in the audit review\n\n__Responsible Publication__\n\nAleo adheres to **Category 3: Approval Required**. This Policy determines what information researchers are allowed to make public from their submitted bug reports. For more information about the category selected, please refer to our [Responsible Publication](https://immunefi.com/responsible-publication/) page.\n\n__Primacy of Impact vs Primacy of Rules__\n\nAleo adheres to the Primacy of Rules, which means that the whole bug bounty program is run strictly under the terms and conditions stated within this page.\n\n__Proof of Concept (PoC) Requirements__\n\nA working PoC is required for every report. It must comply with the [Immunefi PoC Guidelines and Rules](https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules) and with the Proof of Concept rules in the Rewards section below.\n\n__Previous Audits__\n\nAleo’s completed audit reports can be found at [https://aleo.org/post/aleo-completes-security-audits-of-snarkos-and-snarkvm/](https://aleo.org/post/aleo-completes-security-audits-of-snarkos-and-snarkvm/). Any unfixed vulnerabilities mentioned in these reports are not eligible for a reward.\n\n__Feasibility Limitations__\n\nThe project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of [feasibility limitation standards](https://immunefisupport.zendesk.com/hc/en-us/articles/16913132495377-Feasibility-Limitation-Standards) which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.",
   "programType": [
     "Blockchain/DLT"
   ],
@@ -56,18 +74,18 @@
   "projectType": [
     "Blockchain"
   ],
-  "rewardsBody": "__Reward Calculation for Critical Level Reports__\n\nFor Critical Blockchain/DLT bugs, the reward amount is 10% of the funds directly affected, capped at the maximum critical reward USD 65 000. However, a minimum reward of USD 10 000 is to be rewarded in order to incentivize security researchers against withholding on a bug report.\n\nFor critical Blockchain/DLT bugs with a non-funds-at risk impact, the reward will be paid out as follows: \n\n- Network not being able to confirm new transactions (total network shutdown): USD 25 000\n- Unintended permanent chain split requiring hard fork (network partition requiring hard fork): USD 25 000\n- Permanent freezing of funds (fix requires hardfork): USD 10 000 - USD 25 000\n\n__Reward Calculation for High Level Reports__\n\nFor High Blockchain/DLT non-funds-at risk impacts, the reward will be paid out as follows: \n\n- Unintended chain split (network partition): USD 10 000\n- Temporary freezing of network transactions by delaying one block by 500% or more of the average block time of the preceding 24 hours beyond standard difficulty adjustments: USD 10 000\n- Causing network processing nodes to process transactions from the mempool beyond set parameters: USD 10 000\n\n__Reward Payment Terms__\n\nPayouts are handled by the Aleo team directly and are denominated in **USD**. However, payments are done in **ALEO** on **Aleo Network**.\n\nThe calculation of the net amount rewarded is based on the average price between CoinMarketCap.com and CoinGecko.com at the time the bug report was submitted. No adjustments are made based on liquidity availability",
+  "rewardsBody": "__Rewards by Threat Level__\n\nRewards are distributed according to the impact demonstrated by the report.\n\n- **Critical:** direct, irreversible loss or creation of value, or a violation of the system's core security guarantees.\n- **High:** an attack by a non-privileged actor that breaks network operation or node security and cannot be resolved by the protocol alone. Recovery requires a coordinated upgrade, restart, or manual intervention.\n\n| Severity | Impact | Reward (USD) |\n|---|---|---|\n| Critical | Theft of funds; double spend or replay; unauthorized minting or inflation; proof soundness break | 10% of funds directly at risk, from 10,000 to 30,000. Proof soundness breaks and unbounded minting pay 30,000. |\n| Critical | Permanent freezing of funds that needs a hard fork | 10% of funds frozen, from 10,000 to 30,000 |\n| Critical | Exposing private records, or linking a private transaction to its recipient, at the protocol level | 10,000 to 30,000. 30,000 when the attacker can expose any record or link any transaction on their own; 10,000 when the attack needs regularly occurring conditions that the attacker can't create alone. |\n| Critical | Permanent chain split that needs a hard fork | 10,000 |\n| High | Chain split or network partition; remote code execution on nodes, provers, sequencers or other protocol infrastructure; corruption of node state | 5,000 to 10,000. 10,000 for remote code execution on a validator or a chain split among validators; 5,000 for the other High impacts. |\n\n- Critical ranges from USD 10,000 to 30,000, and High from USD 5,000 to 10,000.\n- Repeated triggers of one vulnerability count as one report.\n- The terms published at submission time apply. Rewards may be revised upward.\n- Attacks that need a Byzantine minority are out of scope.\n\n__Definitions__\n\n- **Non-privileged actor:** anyone without validator signing keys, node operator access (including the REST JWT token), or governance or multisig keys. Users, delegators, provers, peers and program deployers are non-privileged.\n- **Byzantine minority:** validators that together hold less than 1/3 of stake and deviate from the protocol. Attacks that need 1/3 of stake or more are out of scope.\n- **Operator action:** anything beyond running the current release unchanged: an upgrade, a manual restart, a resync or a configuration change.\n- **Funds directly at risk:** what an attacker could steal, mint or freeze on mainnet at submission time, not the amount moved in the PoC.\n\n__Proof of Concept__\n\nA working PoC is required for every report.\n\n- Use the release tag in scope, with the consensus version active on mainnet, or scheduled with its activation height set.\n- Network impacts: run a local devnet of at least four validators (snarkOS devnet.sh), with honest nodes unmodified. Report block heights and times before, during and after the attack.\n- Value impacts: show an unmodified verifier or VM accepting the invalid proof, transaction or state change. Unit tests count when they call production code paths.\n- Never test on mainnet or the public testnet. Theoretical claims, and tool or AI output without a working PoC, are closed.\n\n__Reward Payment Terms__\n\nPayouts are handled by the Aleo team directly and are denominated in **USD**. Rewards are paid in **USDCx** on **Aleo** at the USD amount, within 14 days of confirmation. KYC is required.",
   "rewardsPool": 0,
   "primaryPool": 0,
   "allStarsPool": 0,
   "podiumPool": 0,
-  "rewardsToken": "ALEO",
+  "rewardsToken": "USDCx",
   "slug": "aleo",
   "tenPercentEconomicRule": false,
-  "updatedDate": "2025-11-24T14:01:14.636Z",
-  "impactsBody": null,
+  "updatedDate": "2026-12-04T10:00:09.243Z",
+  "impactsBody": "These are the only impacts in scope. A report must demonstrate one of them.\n\nHigh impacts count only when a non-privileged actor causes them and the protocol can't resolve them alone: recovery needs a coordinated upgrade, a restart or manual intervention.",
   "websiteUrl": "https://aleo.org/",
-  "githubUrl": "https://github.com/ProvableHQ",
+  "githubUrl": "https://github.com/aleo-labs-protocol",
   "eligibilityCriteria": [
     "no_ofac_sdn",
     "no_official_contributor",
@@ -83,64 +101,84 @@
   "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
   "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
   "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
-  "customOutOfScopeInformation": null,
+  "customOutOfScopeInformation": "- Impacts not listed in this program, including all Medium and Low impacts\n- Code not in the release tag, or behind a consensus version not yet scheduled on mainnet\n- The REST API: resource exhaustion, rate limits, and checks on endpoints that need the JWT token. Remote code execution or ledger corruption through REST stays in scope.\n- Denial of service by volumetric flooding or peer-slot exhaustion, or that only drops the attacker's own connections\n- Crash or resource exhaustion of a single non-validator node\n- Prover availability and prover rewards, when block production is not affected\n- Logic errors in user programs, including Leo programs, when the VM behaves as specified\n- Tests, benches, examples, dev or test features, and CLI developer commands\n- Attacks that need a Byzantine minority or 1/3 of stake or more, validator keys or node operator access\n- Non-production network setups. In production, validators accept P2P connections only from trusted peers, and BFT connections only from committee members.",
   "customProhibitedActivities": [],
   "impacts": [
     {
-      "id": 1,
+      "id": 6611,
       "type": "blockchain_dlt",
       "severity": "critical",
-      "title": "Network not being able to confirm new transactions (total network shutdown)"
+      "title": "Theft of funds"
     },
     {
-      "id": 2,
+      "id": 6612,
       "type": "blockchain_dlt",
       "severity": "critical",
-      "title": "Unintended permanent chain split requiring hard fork (network partition requiring hard fork)"
+      "title": "Double spend or replay of a settled transaction"
     },
     {
-      "id": 3,
+      "id": 6613,
       "type": "blockchain_dlt",
       "severity": "critical",
-      "title": "Direct loss of funds"
+      "title": "Unauthorized minting, or inflation of total supply"
     },
     {
-      "id": 4,
+      "id": 6614,
       "type": "blockchain_dlt",
       "severity": "critical",
-      "title": "Permanent freezing of funds (fix requires hardfork)"
+      "title": "Proof soundness break, such as a verifier accepting an invalid or forged proof"
     },
     {
-      "id": 5,
+      "id": 6615,
+      "type": "blockchain_dlt",
+      "severity": "critical",
+      "title": "Permanent freezing of funds that needs a hard fork"
+    },
+    {
+      "id": 6616,
+      "type": "blockchain_dlt",
+      "severity": "critical",
+      "title": "Exposing private records, or linking a private transaction to its recipient, at the protocol level"
+    },
+    {
+      "id": 6617,
+      "type": "blockchain_dlt",
+      "severity": "critical",
+      "title": "Permanent chain split that needs a hard fork"
+    },
+    {
+      "id": 6618,
       "type": "blockchain_dlt",
       "severity": "high",
-      "title": "Unintended chain split (network partition)"
+      "title": "Chain split or network partition"
     },
     {
-      "id": 6,
+      "id": 6619,
       "type": "blockchain_dlt",
       "severity": "high",
-      "title": "Temporary freezing of network transactions by delaying one block by 500% or more of the average block time of the preceding 24 hours beyond standard difficulty adjustments"
+      "title": "Remote code execution on nodes, provers, sequencers or other protocol infrastructure"
     },
     {
-      "id": 7,
+      "id": 6620,
       "type": "blockchain_dlt",
       "severity": "high",
-      "title": "Causing network processing nodes to process transactions from the mempool beyond set parameters"
+      "title": "Corruption of node state"
     }
   ],
   "rewards": [
     {
-      "id": 38729,
+      "id": 54052,
+      "primacy": null,
       "severity": "critical",
       "assetType": "blockchain_dlt",
-      "maxReward": 65000,
+      "maxReward": 30000,
       "minReward": 10000,
       "rewardModel": "range",
       "rewardCalculationPercentage": 10
     },
     {
-      "id": 38730,
+      "id": 54053,
+      "primacy": null,
       "severity": "high",
       "assetType": "blockchain_dlt",
       "maxReward": 10000,
