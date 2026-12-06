@@ -2,6 +2,1156 @@
   {
     "assets": [
       {
+        "id": "5TFgF2NoKSQeWTEdlpUGzk",
+        "url": "https://docs.sushi.com/contracts/red-snwapper#deployments",
+        "type": "smart_contract",
+        "addedAt": "2025-10-07T15:42:31.840Z",
+        "revision": 0,
+        "description": "Red Snwapper",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "6B4xxxhUuHtuPjrOciREcp",
+        "url": "https://docs.sushi.com/contracts/cpamm#deployments",
+        "type": "smart_contract",
+        "addedAt": "2025-10-07T15:43:02.528Z",
+        "revision": 0,
+        "description": "cpAMM (SuhiSwap V2)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "2ZofOr0vchGeyPipicfqKv",
+        "url": "https://docs.sushi.com/contracts/clamm#deployments",
+        "type": "smart_contract",
+        "addedAt": "2025-10-07T15:43:25.898Z",
+        "revision": 0,
+        "description": "clAMM (SuhiSwap V3)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      }
+    ],
+    "assetsBodyV2": "__Submission Requirements__\n\nIn order to be considered for a reward, all bug reports must contain the following:\n  - Description of suspected vulnerability\n  - POC demonstrating the vulnerability for reproduction, can be a high-level POC\n  - Steps to reproduce the issue\n  - Your name and/or colleagues if you wish to be later recognized\n  - (Optional) A patch and/or suggestions to resolve the vulnerability\n\n__Ethical Behavior Requirements__\n\nResponsible disclosure is predicated on ethical behavior. These guidelines outline best practices for the community as whole, whether you are reporting, or the recipient of a report. By stating that you adhere to this policy, you’re claiming to handle vulnerability information ethically, and abide by the following:\n\n  - Do not attempt to leverage a vulnerability, or information of its existence as part of a financial trading strategy or otherwise for financial gain.\n  - Do not attempt to compromise systems upon which development of a product relies; including but not limited to compromising development systems, accounts, domains, email, etc..\n  - Do not attempt to sell vulnerability information or exploits.\n  - Do not ask for any form of compensation from an affected party. You may compensate a disclosing party if you would like to after all known vulnerability details have been disclosed.\n  - Do not disclose a bug or vulnerability on mailing lists, public boards, forums, social media or any other channel prior to Responsibly Disclosing to the organizations you have a published relationship with\n  - Do not attempt any illegal acts, including phishing, physical attacks, DDoS, or any attempt to gain access without authorization.\n\n__3rd Party Affected Projects__\n\nIn the case where we become aware of security issues affecting other projects that have never affected SushiSwap, our intention is to inform those projects of security issues on a best effort basis.\n\nIn the case where we fix a security issue in SushiSwap that also affects the following neighboring projects, our intention is to engage in responsible disclosures with them as described in the adopted standard, subject to the deviations described in the deviations section below.\n\n__Deviations from the Standard__\n\nIn the case of a counterfeiting or fund-stealing bug affecting SushiSwap, however, we might decide not to include those details with our reports to partners ahead of coordinated release, as long as we are sure that they are not vulnerable.\n\n__Notes on Expected Behaviors__\n\n  - Any reports that involve tokens outside of ERC20s will not be considered in scope. (i.e. ERC777 tokens)",
+    "boostedIntroEvaluating": "",
+    "boostedIntroFinished": "",
+    "boostedIntroLive": "",
+    "boostedIntroStartingIn": "",
+    "boostedLeaderboard": [],
+    "boostedSummaryReport": null,
+    "ecosystem": [
+      "Arbitrum",
+      "Avalanche",
+      "BSC",
+      "Celo",
+      "ETH",
+      "Fantom",
+      "Gnosis",
+      "Harmony",
+      "Heco",
+      "Kava",
+      "Linea",
+      "Metis",
+      "Moonbeam",
+      "Optimism",
+      "Polygon"
+    ],
+    "endDate": null,
+    "evaluationEndDate": null,
+    "features": [
+      "Pay to Mediate",
+      "Payout Flow",
+      "Pay to Submit",
+      "Pay to Mediate - No Free Mediations"
+    ],
+    "hideAssetsInScope": null,
+    "immunefiStandard": false,
+    "inviteOnly": false,
+    "kyc": false,
+    "language": [
+      "Solidity"
+    ],
+    "launchDate": "2021-03-26T07:00:00.000Z",
+    "isPaused": false,
+    "pausedAt": null,
+    "pausedMessage": null,
+    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/ktA91VW40fkAtwAT2Ygs9.png",
+    "maxBounty": 200000,
+    "outOfScopeAndRules": null,
+    "pocPerTypeAndSeverity": [
+      "smart_contract - low",
+      "smart_contract - medium",
+      "smart_contract - high",
+      "smart_contract - critical"
+    ],
+    "primaryPaymentWallet": "EVM",
+    "prioritizedVulnerabilities": "_blank_",
+    "productType": [
+      "AMM",
+      "DEX",
+      "Staking"
+    ],
+    "programOverview": "SushiSwap is an automated market-making (AMM) decentralized exchange (DEX) that allows users to provide liquidity for token swaps.\n\nFurther resources regarding SushiSwap can be found on their website, [https://sushi.com](https://sushi.com).\n\nProgram focuses on three sets of contracts:\n  - Constant Product AMM\n  - Concentrated Liquidity AMM\n  - RedSnwapper\n\n\nThe bug bounty program is focused around it's smart contracts for the purpose of preventing the loss of user funds.",
+    "programType": [
+      "Smart Contract"
+    ],
+    "project": "SushiSwap",
+    "projectType": [
+      "Defi"
+    ],
+    "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on\nthe [Immunefi Vulnerability Severity Classification System](/severity-system/). This is a simplified 5-level scale, with separate scales for websites/apps and smart contracts/blockchains, encompassing everything from consequence of exploitation to privilege required to likelihood of a successful exploit.\n\nReports involving **RedSwanpper** about executing any arbitrary executions would be considered **out of scope** as this is working as per design.\n\nTheft of Yield vulnerability reports are temporarily not in scope for this bug bounty program, though this attack may be in the future.\n\nAll bug reports must come with a PoC. All bug reports without a PoC will not be accepted under this bug bounty program.\n\nAll critical payments for smart contracts are capped at 10% of economic damage. \n\nSushiswap is open to rewarding bounties beyond the critical cap for\nvulnerabilities with extreme impact.\n\nPayouts are handled by the **SushiSwap** team directly and are denominated in **USD**. Payouts worth USD $100,000 and below are done in **USDC**. Payouts beyond USD $100,000 up to USD 200,000 are made in **SUSHI**, though the first $100,000 can be made in **USDC** if requested.",
+    "rewardsPool": 0,
+    "primaryPool": 0,
+    "allStarsPool": 0,
+    "podiumPool": 0,
+    "rewardsToken": "USDC. SUSHI",
+    "slug": "sushiswap",
+    "tenPercentEconomicRule": false,
+    "updatedDate": "2026-12-06T08:08:03.056Z",
+    "impactsBody": "When submitting a bug report, please select the severity level you feel best corresponds to the severity classification system.",
+    "websiteUrl": null,
+    "githubUrl": null,
+    "eligibilityCriteria": [],
+    "responsiblePublicationCategory": null,
+    "description": "SushiSwap is an automated market-making (AMM) decentralized exchange (DEX) that allows users to provide liquidity for token swaps.",
+    "knownIssues": [],
+    "defaultOutOfScopeBlockchain": null,
+    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+    "defaultOutOfScopeWebAndApplications": null,
+    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
+    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
+    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
+    "customOutOfScopeInformation": "- Loss of positive slippage through Sandwich Attacks  \n  - Best practice critiques\n  - Attacks that rely on social engineering\n\n__Bug Bounty FAQ__\n\n__Q:__ Is there a time limit for the Bug Bounty program? \n__A:__ No, the Bug Bounty program currently has no end date, but this can be changed at any time at the discretion of SushiSwap.\n\n__Q:__ Can I submit bugs anonymously and still receive payment? \n__A:__ Yes, if you wish to remain anonymous you can do so and still be eligible for rewards as long as they are for valid bugs. Rewards will be sent to the valid Ethereum address that you provide.",
+    "customProhibitedActivities": [
+      "- Bug has not been publicly disclosed.",
+      "- Vulnerabilities that have been previously submitted by another contributor or already known by the SushiSwap development team are not eligible for rewards.",
+      "- Bugs must be reproducible in order for us to verify the vulnerability.",
+      "- Rewards and the validity of bugs are determined by the SushiSwap development team and any payouts are made at their sole discretion.",
+      "- Terms and conditions of the Bug Bounty program can be changed at any time at the discretion of SushiSwap."
+    ],
+    "impacts": [
+      {
+        "id": 22,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Protocol insolvency"
+      },
+      {
+        "id": 34,
+        "type": "smart_contract",
+        "severity": "low",
+        "title": "Contract fails to deliver promised returns, but doesn't lose value"
+      },
+      {
+        "id": 322,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Theft of unclaimed inflation"
+      },
+      {
+        "id": 323,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Permanent freezing of unclaimed inflation"
+      },
+      {
+        "id": 27,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Temporary freezing of funds"
+      },
+      {
+        "id": 324,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Block stuffing for profit"
+      },
+      {
+        "id": 31,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Griefing (e.g. no profit motive for an attacker, but damage to the users or the protocol)"
+      },
+      {
+        "id": 32,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Theft of gas"
+      },
+      {
+        "id": 33,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Unbounded gas consumption"
+      },
+      {
+        "id": 15,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
+      },
+      {
+        "id": 17,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Permanent freezing of funds"
+      }
+    ],
+    "rewards": [
+      {
+        "id": 54201,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "smart_contract",
+        "maxReward": 200000,
+        "minReward": 20000,
+        "rewardModel": "range",
+        "rewardCalculationPercentage": 10
+      },
+      {
+        "id": 54202,
+        "primacy": null,
+        "severity": "high",
+        "assetType": "smart_contract",
+        "maxReward": 20000,
+        "minReward": 5000,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54203,
+        "primacy": null,
+        "severity": "medium",
+        "assetType": "smart_contract",
+        "maxReward": 5000,
+        "minReward": 1000,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54204,
+        "primacy": null,
+        "severity": "low",
+        "assetType": "smart_contract",
+        "fixedReward": 1000,
+        "rewardModel": "fixed"
+      }
+    ],
+    "audits": []
+  },
+  {
+    "assets": [
+      {
+        "id": "6tytRoQFSHmzwDbJ1d2JUq",
+        "url": "https://etherscan.io/address/0x75029a47f28550C93Ad5A3BbD2d9b5315204B561",
+        "type": "smart_contract",
+        "addedAt": "2026-01-21T11:27:22.140Z",
+        "revision": 0,
+        "description": "aWSTETH Intermediate Credit Vault",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "3KPWTCbSspspP26TgaiPQ0",
+        "url": "https://etherscan.io/address/0xB5Eb1d005e389Bef38161691E2083b4d86FF647a",
+        "type": "smart_contract",
+        "addedAt": "2025-10-09T11:24:34.990Z",
+        "revision": 0,
+        "description": "Intermediate Vault Factory",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "6Yf3WyBHvvFQsfQ6sWweXs",
+        "url": "https://etherscan.io/address/0x0acd3A3c8Ab6a5F7b5A594C88DFa28999dA858aC",
+        "type": "smart_contract",
+        "addedAt": "2025-10-09T11:25:25.946Z",
+        "revision": 0,
+        "description": "Vault Manager",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "6kyGbPvccklgygiMtEDdD7",
+        "url": "https://etherscan.io/address/0xa1517cCe0bE75700A8838EA1cEE0dc383cd3A332",
+        "type": "smart_contract",
+        "addedAt": "2025-10-09T11:24:48.946Z",
+        "revision": 0,
+        "description": "Collateral Vault Factory",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "98749",
+        "url": "https://immunefi.com/",
+        "type": "smart_contract",
+        "addedAt": "2026-02-06T15:58:36.804Z",
+        "revision": 0,
+        "description": "Primacy of Impact",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": true
+      },
+      {
+        "id": "98826",
+        "url": "https://etherscan.io/address/0xFaBA8f777996C0C28fe9e6554D84cB30ca3e1881",
+        "type": "smart_contract",
+        "addedAt": "2026-02-13T08:58:12.349Z",
+        "revision": 0,
+        "description": "awstETH Wrapper",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "98827",
+        "url": "https://etherscan.io/address/0x868a21426852A775395d4b90De23B3e3E662bd78",
+        "type": "smart_contract",
+        "addedAt": "2026-02-13T08:58:12.349Z",
+        "revision": 0,
+        "description": "Aave V3 Teleport Operator",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "98829",
+        "url": "https://etherscan.io/address/0x229fE10bC00bBE99Ac99703647D4f74F31605e91",
+        "type": "smart_contract",
+        "addedAt": "2026-02-13T08:58:12.349Z",
+        "revision": 0,
+        "description": "Aave V3 Deleverage Operator",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100234",
+        "url": "https://etherscan.io/address/0xef39D6493884C4C84D38a4bFF879Ce16CEdE702a",
+        "type": "smart_contract",
+        "addedAt": "2026-06-24T09:37:16.167Z",
+        "revision": 0,
+        "description": "Twyne EVC",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101348",
+        "url": "https://etherscan.io/address/0xb7a7Cf5EB16C124562857632F8f86Ed627e6cc35",
+        "type": "smart_contract",
+        "addedAt": "2026-10-06T16:45:49.646Z",
+        "revision": 0,
+        "description": "Aave V3 Leverage Operator",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      }
+    ],
+    "assetsBodyV2": null,
+    "boostedIntroEvaluating": "",
+    "boostedIntroFinished": "",
+    "boostedIntroLive": "",
+    "boostedIntroStartingIn": "",
+    "boostedLeaderboard": [],
+    "boostedSummaryReport": null,
+    "ecosystem": [
+      "ETH"
+    ],
+    "endDate": null,
+    "evaluationEndDate": null,
+    "features": [
+      "Pay to Mediate",
+      "Payout Flow",
+      "Pay to Submit",
+      "Pay to Mediate - No Free Mediations"
+    ],
+    "hideAssetsInScope": null,
+    "immunefiStandard": true,
+    "inviteOnly": false,
+    "kyc": false,
+    "language": [
+      "Solidity"
+    ],
+    "launchDate": "2026-01-16T14:30:00.000Z",
+    "isPaused": false,
+    "pausedAt": null,
+    "pausedMessage": null,
+    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/1tEO5hy6BK1IitUVevC7Mm.png",
+    "maxBounty": 50000,
+    "outOfScopeAndRules": null,
+    "pocPerTypeAndSeverity": [
+      "smart_contract - critical",
+      "smart_contract - high"
+    ],
+    "primaryPaymentWallet": "EVM",
+    "prioritizedVulnerabilities": "_blank_",
+    "productType": [
+      "Lending"
+    ],
+    "programOverview": "Twyne is a modular risk layer that leverages credit-delegation to unlock new levels of capital efficiency in lending markets. Twyne empowers lending market users with the freedom to focus on their individual goals: lenders can re-lend, borrowers can re-borrow, and together they drive the emergence of new markets, ensuring capital flows to where it is needed most.\n\nFor more information about Twyne, please visit [https://twyne.xyz/](https://twyne.xyz/).\n\nTwyne provides rewards in USDC on Ethereum, denominated in USD. For more details about the payment process, please view the Rewards by Threat Level section.\n\n__Responsible Publication__\n\nTwyne adheres to  **Category 2: Notice Required**. This Policy determines what information researchers are allowed to make public from their submitted bug reports. For more information about the category selected, please refer to our [Responsible Publication](https://immunefi.com/responsible-publication/) page.\n\n__Primacy of Impact vs Primacy of Rules__\n\nTwyne adheres to the Primacy of Impact for the following impacts:\n\n- Smart Contract  —  Critical\n- Smart Contract  —  High\n\nPrimacy of Impact means that the impact is prioritized rather than a specific asset. This encourages security researchers to report on all bugs with an in-scope impact, even if the affected assets are not in scope. \n\nFor more information, please see [Best Practices: Primacy of Impact](https://immunefisupport.zendesk.com/hc/en-us/articles/12340245635089-Best-Practices-Primacy-of-Impact) \n\nWhen submitting a report on Immunefi’s dashboard, the security researcher should select the Primacy of Impact asset placeholder. If the team behind this project has multiple programs, those other programs are not covered under Primacy of Impact for this program. Instead, check if those other projects have a bug bounty program on Immunefi.\n\nIf the project has any testnet and/or mock files, those will not be covered under Primacy of Impact.\nAll other impacts are considered under the Primacy of Rules, which means that they are bound by the terms and conditions set within this program.\n\n__Proof of Concept (PoC) Requirements__\n\nA PoC, demonstrating the bug's impact, is required for this program and has to comply with the [Immunefi PoC Guidelines and Rules](https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules).\n\n__Public Disclosure of Known Issues__\n\nBug reports covering previously-discovered bugs (listed below) are not eligible for a reward within this program. This includes known issues that the project is aware of but has consciously decided not to “fix”, necessary code changes, or any implemented operational mitigating procedures that can lessen potential risk. \n- Twyne inherits the assumptions of external lending markets it integrates. So security issues with Euler, for example, won’t be considered for a bounty.\n- If the reserved credit amount after calling handleExternalLiquidation() is too small, debt may not be socialized and the entire batch will revert. Since these are small positions, it’s fine. Protocol can pay intermediate vault on collateral vault’s behalf.\n- Issues stemming from external lending protocol changing its liquidation ltv. We’re bringing an upgrade to handle this soon.\n- No slippage check on liquidate() or handleExternalLiquidation(). Liquidators need to check for slippage on their side.\n- Credit reservation may fail if the intermediate vault doesn’t have enough liquidity.\n- Issues related to chain re-orgs and network liveness\n- Incompatibilities with ERC-4626 and ERC-20 unless they pose a direct security risk\n- Issues related to censorship / frontrunning users that interact with Pyth and RedStone. We expect users to interact with the EVC or another multicall-like contract to update the price and retrieve it in a single call\n- Issues stemming from sequencer downtime on L2s, including but not limited to inexistent sequencer liveness checks\n- Any issue related to stuck funds for tokens that are airdropped to Twyne contracts\n- Any issue related to rewards accrued to Twyne contracts, example: rewards assigned by external lending protocol or integrations\n- After external liquidation and before calling `handleExternalLiquidation()`, the shares exchange rate can be higher if it creates bad debt for intermediate vault. So intermediate vault share holders have a window where they can use this fact to get more assets than they deserve.\n\n__Previous Audits__\n\nTwyne’s completed audit reports can be found at [https://twyne.gitbook.io/twyne/resources/security](https://twyne.gitbook.io/twyne/resources/security). Any unfixed vulnerabilities mentioned in these reports are not eligible for a reward.",
+    "programType": [
+      "Smart Contract"
+    ],
+    "project": "Twyne",
+    "projectType": [
+      "Defi"
+    ],
+    "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on the [Immunefi Vulnerability Severity Classification System V2.3](https://immunefi.com/immunefi-vulnerability-severity-classification-system-v2-3/). \n\n__Reward Calculation for Critical Level Reports__\n\nFor critical smart contract bugs, the reward amount is 10% of the funds directly affected up to a maximum of USD 50 000. The calculation of the amount of funds at risk is based on the time and date the bug report is submitted. However, a minimum reward of USD10 000 is to be rewarded in order to incentivize security researchers against withholding a critical bug report.\n\n__Repeatable Attack Limitations__\n\n- If the smart contract where the vulnerability exists can be upgraded or paused, only the initial attack will be considered for a reward. This is because the project can mitigate the risk of further exploitation by upgrading or pausing the component where the vulnerability exists. The reward amount will depend on the severity of the impact and the funds at risk. \n\n- For critical repeatable attacks on smart contracts that cannot be upgraded or paused, the project will consider the cumulative impact of the repeatable attacks for a reward. This is because the project cannot prevent the attacker from repeatedly exploiting the vulnerability until all funds are drained and/or other irreversible damage is done. Therefore, this warrants a reward equivalent to 10% of funds at risk, capped at the maximum critical reward. \n\n__Reward Calculation for High Level Reports__\n\nHigh vulnerabilities concerning theft/permanent freezing of unclaimed yield/royalties are rewarded within a range of USD 10 000 to USD 3 000 depending on the funds at risk, capped at the maximum high reward.  \n\nIn the event of temporary freezing, the reward doubles from the full frozen value for every additional 24h that the funds are temporarily frozen, up until a max cap of the high reward. This is because as the duration of the freezing lengthens, the potential for greater damage and subsequent reputational harm intensifies. Thus, by increasing the reward proportionally with the frozen duration, the project ensures stronger incentives for bug disclosure of this nature.\n\n__Reward Payment Terms__\n\nPayouts are handled by the Twyne team directly and are denominated in USD. However, payments are done in USDC on Ethereum.\n\nThe calculation of the net amount rewarded is based on the average price between CoinMarketCap.com and CoinGecko.com at the time the bug report was submitted. No adjustments are made based on liquidity availability.",
+    "rewardsPool": 0,
+    "primaryPool": 0,
+    "allStarsPool": 0,
+    "podiumPool": 0,
+    "rewardsToken": "USDC",
+    "slug": "twyne",
+    "tenPercentEconomicRule": false,
+    "updatedDate": "2026-12-05T17:11:19.824Z",
+    "impactsBody": "All vaults deployed using `CollateralVaultFactory` are considered in scope",
+    "websiteUrl": "https://twyne.xyz/",
+    "githubUrl": "https://github.com/0xTwyne/",
+    "eligibilityCriteria": [],
+    "responsiblePublicationCategory": "category_3",
+    "description": "Twyne is a modular risk layer that leverages credit-delegation to unlock new levels of capital efficiency in lending markets. Twyne empowers lending market users with the freedom to focus on their individual goals: lenders can re-lend, borrowers can re-borrow, and together they drive the emergence of new markets, ensuring capital flows to where it is needed most.",
+    "knownIssues": [],
+    "defaultOutOfScopeBlockchain": null,
+    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+    "defaultOutOfScopeWebAndApplications": null,
+    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
+    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
+    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
+    "customOutOfScopeInformation": "- Reverts in/through Operator contracts that solely prevent the execution of batched transactions shall be deemed out of scope.",
+    "customProhibitedActivities": [],
+    "impacts": [
+      {
+        "id": 17,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Permanent freezing of funds"
+      },
+      {
+        "id": 22,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Protocol insolvency"
+      },
+      {
+        "id": 23,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Theft of unclaimed yield"
+      },
+      {
+        "id": 25,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Permanent freezing of unclaimed yield"
+      },
+      {
+        "id": 15,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
+      },
+      {
+        "id": 5742,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Temporary freezing of funds (for at least 24 hours)"
+      }
+    ],
+    "rewards": [
+      {
+        "id": 54199,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "smart_contract",
+        "maxReward": 50000,
+        "minReward": 10000,
+        "rewardModel": "range",
+        "rewardCalculationPercentage": 10
+      },
+      {
+        "id": 54200,
+        "primacy": null,
+        "severity": "high",
+        "assetType": "smart_contract",
+        "maxReward": 10000,
+        "minReward": 3000,
+        "rewardModel": "range"
+      }
+    ],
+    "audits": [
+      {
+        "id": "1beurkDiyFA3vxpT3NCjN0",
+        "url": "https://twyne.gitbook.io/twyne/resources/security",
+        "auditor": "All Audits",
+        "date": "2026-01-16T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "assets": [
+      {
+        "id": "40Hi0IrxIZVK2InNJxWMY0",
+        "url": "https://docs.lido.fi/deployed-contracts",
+        "type": "smart_contract",
+        "addedAt": "2022-02-11T10:39:06.472Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "5riYRwlznbFEw62j0l7bdr",
+        "url": "https://github.com/lidofinance/core",
+        "type": "smart_contract",
+        "addedAt": "2022-02-11T10:40:33.518Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "6RpZVfsfN95MrrxAHXTWVW",
+        "url": "https://github.com/lidofinance/aave-delivery-infrastructure",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:43:15.941Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "5tKd5yjKIl3V7yAlDUqnab",
+        "url": "https://github.com/lidofinance/governance-crosschain-bridges",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:43:44.952Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "2tVegIs4LvQTmwi9pIj0Rn",
+        "url": "https://github.com/lidofinance/lido-l2",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:44:02.836Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "6XL9w3y6fvBTObC2qjkBvo",
+        "url": "https://github.com/lidofinance/lido-l2-with-steth",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:44:24.095Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "1EQaTC2lDDMnsZITI5VeD9",
+        "url": "https://github.com/lidofinance/mev-boost-relay-allowed-list",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:44:52.694Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "3PlIcUtXp5nzRtjidntz8Q",
+        "url": "https://github.com/lidofinance/circuit-breaker",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:45:18.248Z",
+        "revision": 0,
+        "description": "circuit breaker",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "1vZi4ROO7PfFa7lzQB0NSN",
+        "url": "https://github.com/lidofinance/onchain-mon",
+        "type": "websites_and_applications",
+        "addedAt": "2025-06-02T02:45:41.303Z",
+        "revision": 0,
+        "description": "Auxiliary Services",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "B8CFxZDtm4ZLerxMoZf75",
+        "url": "https://github.com/lidofinance/community-staking-module",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:46:42.103Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "7HlVrl8VDddyEPDm7eSttM",
+        "url": "https://github.com/lidofinance/easy-track",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:47:00.802Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "4IGGFif9ieIdgBLJ1rFhnS",
+        "url": "https://github.com/lidofinance/stonks",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:47:19.239Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "3QoaTfEUYyWsziqdame04g",
+        "url": "https://github.com/lidofinance/lido-vesting-escrow",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:47:35.462Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "4jR1WBC4gZDUwKJtT5vAKh",
+        "url": "https://github.com/lidofinance/dual-governance",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:47:46.709Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "4tdVsd2yYvBsNAtpOPGgEB",
+        "url": "https://github.com/lidofinance/aragon-apps",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:48:02.372Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "7I6qZcicxedkZjX70ll2hU",
+        "url": "https://github.com/lidofinance/lido-council-daemon",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:48:20.136Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "66rt1meZwJegWJVTt8gYwN",
+        "url": "https://github.com/lidofinance/lido-oracle",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:48:31.571Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "5Zo8F43Lwbo5iozWU4i0yo",
+        "url": "https://github.com/lidofinance/lido-keys-api",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:48:44.113Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "6ilyLSPnOPc067Z4UQBafP",
+        "url": "https://github.com/lidofinance/validator-ejector",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:48:59.505Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "5kPJSzsG9nAttPIACvDLSr",
+        "url": "https://github.com/lidofinance/oz-merkle-tree",
+        "type": "smart_contract",
+        "addedAt": "2025-06-02T02:49:14.259Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "5GctTWTDtNUziGCaErNeGe",
+        "url": "https://stake.lido.fi",
+        "type": "websites_and_applications",
+        "addedAt": "2025-06-02T03:02:45.645Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "434ZSklAwgzqhT5d0XrwhK",
+        "url": "https://csm.lido.fi",
+        "type": "websites_and_applications",
+        "addedAt": "2025-06-02T03:03:04.938Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "1V699wmUojfrZpEkzNtFrX",
+        "url": "https://lido.fi",
+        "type": "websites_and_applications",
+        "addedAt": "2025-06-02T03:03:22.107Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "G0OiPdu0SnutGvvz6EUYu",
+        "url": "https://operators.lido.fi",
+        "type": "websites_and_applications",
+        "addedAt": "2025-06-02T03:04:19.134Z",
+        "revision": 0,
+        "description": "Auxiliary Services",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "2IZhw6cT7cBzHH3HIx5pkq",
+        "url": "https://blog.lido.fi",
+        "type": "websites_and_applications",
+        "addedAt": "2025-06-02T03:04:30.135Z",
+        "revision": 0,
+        "description": "Auxiliary Services",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "6L0AyGx6Mp27IMqbI4QfQG",
+        "url": "https://docs.lido.fi",
+        "type": "websites_and_applications",
+        "addedAt": "2025-06-02T03:04:44.295Z",
+        "revision": 0,
+        "description": "Auxiliary Services",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "LKrmd8dOyDQVLPp9Cktwv",
+        "url": "https://trp.lido.fi",
+        "type": "websites_and_applications",
+        "addedAt": "2025-06-02T03:04:54.752Z",
+        "revision": 0,
+        "description": "Auxiliary Services",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_bc0e3580-4b30-4aeb-a42c-5c1dedc782da",
+        "url": "http://dao.lido.fi/",
+        "type": "websites_and_applications",
+        "addedAt": "2026-03-26T09:28:49.939Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_cd913a4c-be18-40b4-9264-07bbd5eb5238",
+        "url": "http://stvaults.lido.fi/",
+        "type": "websites_and_applications",
+        "addedAt": "2026-03-26T09:28:57.421Z",
+        "revision": 0,
+        "description": null,
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102151",
+        "url": "https://cm.lido.fi",
+        "type": "websites_and_applications",
+        "addedAt": "2026-12-05T15:21:24.150Z",
+        "revision": 0,
+        "description": "Auxiliary Services",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      }
+    ],
+    "assetsBodyV2": "Smart Contracts labeled or categorized as testnet are not in scope of this bug bounty program. \n\nReports regarding domains not listed under the scope section are paid at contributors discretion.",
+    "boostedIntroEvaluating": "",
+    "boostedIntroFinished": "",
+    "boostedIntroLive": "",
+    "boostedIntroStartingIn": "",
+    "boostedLeaderboard": [],
+    "boostedSummaryReport": null,
+    "ecosystem": [
+      "ETH"
+    ],
+    "endDate": null,
+    "evaluationEndDate": null,
+    "features": [
+      "Pay to Mediate",
+      "Payout Flow",
+      "Subscription Plan: Essential"
+    ],
+    "hideAssetsInScope": null,
+    "immunefiStandard": true,
+    "inviteOnly": false,
+    "kyc": false,
+    "language": [
+      "Solidity",
+      "Vyper"
+    ],
+    "launchDate": "2021-05-22T05:00:00.000Z",
+    "isPaused": false,
+    "pausedAt": null,
+    "pausedMessage": null,
+    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/55314-lsN_lBLM_aNN1_n-J8ER_.png",
+    "maxBounty": 2000000,
+    "outOfScopeAndRules": null,
+    "pocPerTypeAndSeverity": [
+      "websites_and_applications - critical",
+      "websites_and_applications - high",
+      "websites_and_applications - medium",
+      "websites_and_applications - low",
+      "smart_contract - critical",
+      "smart_contract - high",
+      "smart_contract - medium",
+      "smart_contract - low"
+    ],
+    "primaryPaymentWallet": "EVM",
+    "prioritizedVulnerabilities": "_blank_",
+    "productType": [
+      "DAO",
+      "Liquid Staking",
+      "Staking"
+    ],
+    "programOverview": "Lido is a liquid staking solution for Ethereum, backed by industry-leading staking providers and community stakers. It allows users to stake their ETH without locking up assets or maintaining infrastructure, while still participating in on-chain activities.\n\nLido aims to solve the key challenges of early Ethereum staking — illiquidity, immovability, and limited accessibility — by making staked ETH liquid and enabling participation with any amount. This helps strengthen the security of the Ethereum network.\n\nFor more information about Lido, please visit [Lido.fi](https://lido.fi/). \n\nThe bug bounty program covers its smart contracts and applications, focusing on preventing loss of user funds, some types of denial of service attacks, governance hijacks, data breaches, and data leaks.\n\n**Relationship with Lido's Safe Harbor Program**\n\nBug Bounty is distinct from [Lido's Safe Harbor Program](https://docs.lido.fi/security/safeharbor):\n\n- Bug bounty: for responsible disclosure of vulnerabilities before an active exploit, following Immunefi rules.\n- Safe Harbor: for live, active exploits where immediate intervention is needed and normal disclosure is too slow.\n\nSafe Harbor and the Bug Bounty program are mutually exclusive from a rewards perspective. A Whitehat rewarded via the Bug Bounty program cannot receive a reward for the same exploit under Safe Harbor, even if Safe Harbor's legal protections apply.",
+    "programType": [
+      "Smart Contract",
+      "Websites and Applications"
+    ],
+    "project": "Lido",
+    "projectType": [
+      "Defi"
+    ],
+    "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on the [Immunefi Vulnerability Severity Classification System V2.3](https://immunefi.com/immunefi-vulnerability-severity-classification-system-v2-3). This is a simplified 4-level scale, with separate scales for websites/apps and smart contracts/blockchains, encompassing everything from consequence of exploitation to privilege required to likelihood of a successful exploit.\n\nAll web and app bugs must come with a PoC in order to be accepted. All web and app bug reports without a PoC will be rejected with a request for a PoC.\n\n### Smart Contracts Rewards Breakdown\n\n**Critical**\n\n- **Loss of user funds:**\n    - When a minimum of 2,000,000 USD of assets is at risk\n    - Reward: **Minimum 100,000 USD**, **Maximum 2,000,000 USD**\n- **Loss of non-user funds (e.g., treasury):**\n    - When a minimum of 1,000,000 USD of assets is at risk\n    - Reward: **Minimum 50,000 USD**, **Maximum 1,000,000 USD**\n\n **High**\n\n- When a minimum of 250,000 USD of assets is at risk\n- Reward: **Minimum 10,000 USD**, **Maximum 250,000 USD**\n\n**Medium**\n\n- When a minimum of 50,000 USD of assets is at risk\n- Reward: **Minimum 1,000 USD**, **Maximum 50,000 USD**\n\n**Low**\n\n- Reward: **Maximum 1,000 USD**\n\n---\n\n### Web/App Rewards Breakdown\n\n#### Critical\n\n* Reward: **Minimum 50,000 USD**, **Maximum 100,000 USD**\n\n#### High\n\n* Reward: **Minimum 5,000 USD**, **Maximum 50,000 USD**\n\n#### Medium\n\n* Reward: **Minimum 500 USD**, **Maximum 5,000 USD**\n\n#### Low\n\n* Reward: **Maximum 500 USD**\n\n---\n\n- (Smart contracts Out Of Scope) Rewards on partner contracts are paid at contributors discretion.\n- Reports regarding domains not listed under the scope section are paid at contributors discretion.\n\nPayouts are handled by the __Lido__ contributors directly and are denominated in __USD__. Payouts can be done in __USDC__, __USDS__, __DAI__, or __USDT__, at the decision of the bug bounty hunter.",
+    "rewardsPool": 0,
+    "primaryPool": 0,
+    "allStarsPool": 0,
+    "podiumPool": 0,
+    "rewardsToken": "USDC/USDS/DAI/USDT",
+    "slug": "lido",
+    "tenPercentEconomicRule": false,
+    "updatedDate": "2026-12-05T15:21:24.321Z",
+    "impactsBody": "If the smart contract where the vulnerability exists can be paused, only the initial attack window of 1-hour will be considered for a reward. This is because the project can mitigate the risk of further exploitation by pausing the component where the vulnerability exists.\n\nIf the smart contract where the vulnerability exists can only be upgraded, only the initial attack window of 5-days for Critical issues and 9 days for other issues will be considered for a reward. This is because the project can mitigate the risk of further exploitation by upgrading the component where the vulnerability exists.",
+    "websiteUrl": "https://lido.fi",
+    "githubUrl": "https://github.com/lidofinance/",
+    "eligibilityCriteria": [],
+    "responsiblePublicationCategory": "category_3",
+    "description": "Lido is a liquid staking solution for Ethereum, backed by industry-leading staking providers and community stakers. It allows users to stake their ETH without locking up assets or maintaining infrastructure, while still participating in on-chain activities.",
+    "knownIssues": [
+      {
+        "id": 1326,
+        "link": "https://github.com/lidofinance/easy-track/issues/26",
+        "description": "When someone creates a motion, its snapshot block is set to the current block.number. While, theoretically, it's totally correct and reasonable, there is a possibility to take a flashloan of the Lido governance token (LDO) and object the motion multiple times from different accounts until the objection threshold is reached.",
+        "lastUpdatedAt": "2026-05-30T07:15:44.605Z",
+        "relatedImpactInScope": "smart_contract"
+      }
+    ],
+    "defaultOutOfScopeBlockchain": null,
+    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+    "defaultOutOfScopeWebAndApplications": "- Theoretical impacts without any proof or demonstration\n- Impacts involving attacks requiring physical access to the victim device\n- Impacts involving attacks requiring access to the local network of the victim\n- Reflected plain text injection (e.g. url parameters, path, etc.)\n  - This does not exclude reflected HTML injection with or without JavaScript\n  - This does not exclude persistent plain text injection\n- Any impacts involving self-XSS\n- Captcha bypass using OCR without impact demonstration\n- CSRF with no state modifying security impact (e.g. logout CSRF)\n- Impacts related to missing HTTP Security Headers (such as X-FRAME-OPTIONS) or cookie security flags (such as “httponly”) without demonstration of impact\n- Server-side non-confidential information disclosure, such as IPs, server names, and most stack traces\n- Impacts causing only the enumeration or confirmation of the existence of users or tenants\n- Impacts caused by vulnerabilities requiring un-prompted, in-app user actions that are not part of the normal app workflows\n- Lack of SSL/TLS best practices\n- Impacts that only require DDoS\n- UX and UI impacts that do not materially disrupt use of the platform\n- Impacts primarily caused by browser/plugin defects\n- Leakage of non sensitive API keys (e.g. Etherscan, Infura, Alchemy, etc.)\n- Any vulnerability exploit requiring browser bugs for exploitation (e.g. CSP bypass)\n- SPF/DMARC misconfigured records)\n- Missing HTTP Headers without demonstrated impact\n- Automated scanner reports without demonstrated impact\n- UI/UX best practice recommendations\n- Non-future-proof NFT rendering",
+    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
+    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
+    "defaultProhibitedActivities": null,
+    "customOutOfScopeInformation": "- Best practice critiques.\n- Only accept reports targeting deployed contracts, not latest contracts in repos.\n- Only accept reports associated with releases, not develop or feature branches.\n- Smart Contracts labeled or categorized as testnet are not in scope of this bug bounty program.\n- Reports on off-chain components listed under “Smart Contracts” (eg. Oracles or KAPI) must describe the impact on the protocol itself and use the corresponding impact classification.\n- Reports of re-entrancy attacks must be described in terms of impact on the protocol itself and classified accordingly.\n- Reports regarding domains not listed under the scope section are paid at contributors discretion.\n- For Auxiliary services only accept vulnerabilities leading to a full application takeover (eg. via\"Execute arbitrary system commands\")\n- Rewards on partner contracts are paid at contributors discretion.",
+    "customProhibitedActivities": [
+      "Public disclosure of an unpatched vulnerability in an embargoed bounty",
+      "Automated testing of services that generates significant amounts of traffic",
+      "Any denial of service attacks that are executed against project assets",
+      "Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)",
+      "Attempting phishing or other social engineering attacks against our contributors and/or stakers",
+      "Any testing with pricing oracles or third-party smart contracts",
+      "Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet",
+      "Any other actions prohibited by the Immunefi Rules - https://immunefi.com/rules/"
+    ],
+    "impacts": [
+      {
+        "id": 52,
+        "type": "websites_and_applications",
+        "severity": "medium",
+        "title": "Redirecting users to malicious websites (open redirect)"
+      },
+      {
+        "id": 459,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Theft of tokenized staking yield"
+      },
+      {
+        "id": 35,
+        "type": "websites_and_applications",
+        "severity": "critical",
+        "title": "Execute arbitrary system commands"
+      },
+      {
+        "id": 39,
+        "type": "websites_and_applications",
+        "severity": "critical",
+        "title": "Taking and/modifying authenticated actions (with or without blockchain state interaction) on behalf of other users without any interaction by that user, such as:\n- Changing registration information\n- Commenting\n- Voting\n- Making trades\n- Withdrawals, etc."
+      },
+      {
+        "id": 41,
+        "type": "websites_and_applications",
+        "severity": "critical",
+        "title": "Subdomain takeover with already-connected wallet interaction"
+      },
+      {
+        "id": 42,
+        "type": "websites_and_applications",
+        "severity": "critical",
+        "title": "Direct theft of user funds"
+      },
+      {
+        "id": 43,
+        "type": "websites_and_applications",
+        "severity": "critical",
+        "title": "Malicious interactions with an already-connected wallet, such as:\n- Modifying transaction arguments or parameters\n- Substituting contract addresses\n- Submitting malicious transactions"
+      },
+      {
+        "id": 47,
+        "type": "websites_and_applications",
+        "severity": "high",
+        "title": "Changing sensitive details of other users (including modifying browser local storage) without already-connected wallet interaction and with up to one click of user interaction, such as:\n- Email\n- Password of the victim etc."
+      },
+      {
+        "id": 49,
+        "type": "websites_and_applications",
+        "severity": "high",
+        "title": "Subdomain takeover without already-connected wallet interaction"
+      },
+      {
+        "id": 34,
+        "type": "smart_contract",
+        "severity": "low",
+        "title": "Contract fails to deliver promised returns, but doesn't lose value"
+      },
+      {
+        "id": 31,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Griefing (e.g. no profit motive for an attacker, but damage to the users or the protocol)"
+      },
+      {
+        "id": 15,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
+      },
+      {
+        "id": 17,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Permanent freezing of funds"
+      },
+      {
+        "id": 22,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Protocol insolvency"
+      },
+      {
+        "id": 53,
+        "type": "websites_and_applications",
+        "severity": "low",
+        "title": "Changing details of other users (including modifying browser local storage) without already-connected wallet interaction and with significant user interaction, such as:\n- Iframing leading to modifying the backend/browser state (must demonstrate impact with PoC)"
+      },
+      {
+        "id": 54,
+        "type": "websites_and_applications",
+        "severity": "low",
+        "title": "Taking over broken or expired outgoing links, such as:\n- Social media handles, etc."
+      },
+      {
+        "id": 460,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Permanent freezing of tokenized staking yield"
+      },
+      {
+        "id": 461,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Acquiring owner/admin rights or roles without contract’s owner/admin action"
+      },
+      {
+        "id": 462,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Missing access controls / unprotected internal interfaces"
+      },
+      {
+        "id": 463,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Economic/financial attacks"
+      },
+      {
+        "id": 469,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Block stuffing for profit"
+      },
+      {
+        "id": 470,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Susceptibility to frontrunning"
+      },
+      {
+        "id": 473,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Any governance voting result manipulation"
+      },
+      {
+        "id": 5577,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Reversible freezing of funds"
+      },
+      {
+        "id": 5578,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Off-chain apps sensitive data extraction (e.g. Oracle private keys)"
+      },
+      {
+        "id": 5579,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Theft or loss of funds from a treasury"
+      },
+      {
+        "id": 5580,
+        "type": "websites_and_applications",
+        "severity": "high",
+        "title": "Retrieve sensitive data/files from a running server, such as:  /etc/shadow database passwords blockchain keys (this does not include non-sensitive environment variables, open source code, or usernames)"
+      },
+      {
+        "id": 5581,
+        "type": "websites_and_applications",
+        "severity": "medium",
+        "title": "Injecting/modifying the static content on the target application without JavaScript injection such as HTML injection, replacing existing text with arbitrary text, arbitrary file uploads, etc."
+      },
+      {
+        "id": 5582,
+        "type": "websites_and_applications",
+        "severity": "medium",
+        "title": "Improperly disclosing confidential user information such as email address, phone number, IP address, etc."
+      },
+      {
+        "id": 5583,
+        "type": "websites_and_applications",
+        "severity": "low",
+        "title": "Taking down the application/website"
+      },
+      {
+        "id": 5584,
+        "type": "websites_and_applications",
+        "severity": "low",
+        "title": "Changing non- sensitive details of other users (including modifying browser local storage) without already-connected wallet interaction and with up to one click of user interaction, such as changing the first/last name of user, or en/disabling"
+      }
+    ],
+    "rewards": [
+      {
+        "id": 54191,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "smart_contract",
+        "maxReward": 2000000,
+        "minReward": 50000,
+        "rewardModel": "range",
+        "rewardCalculationPercentage": 10
+      },
+      {
+        "id": 54192,
+        "primacy": null,
+        "severity": "high",
+        "assetType": "smart_contract",
+        "maxReward": 250000,
+        "minReward": 10000,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54193,
+        "primacy": null,
+        "severity": "medium",
+        "assetType": "smart_contract",
+        "maxReward": 50000,
+        "minReward": 1000,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54194,
+        "primacy": null,
+        "severity": "low",
+        "assetType": "smart_contract",
+        "maxReward": 1000,
+        "minReward": 50,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54195,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "websites_and_applications",
+        "maxReward": 100000,
+        "minReward": 50000,
+        "rewardModel": "range",
+        "otherImpactMaxReward": 0
+      },
+      {
+        "id": 54196,
+        "primacy": null,
+        "severity": "high",
+        "assetType": "websites_and_applications",
+        "maxReward": 50000,
+        "minReward": 5000,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54197,
+        "primacy": null,
+        "severity": "medium",
+        "assetType": "websites_and_applications",
+        "maxReward": 5000,
+        "minReward": 500,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54198,
+        "primacy": null,
+        "severity": "low",
+        "assetType": "websites_and_applications",
+        "maxReward": 500,
+        "minReward": 50,
+        "rewardModel": "range"
+      }
+    ],
+    "audits": []
+  },
+  {
+    "assets": [
+      {
         "id": "100097",
         "url": "https://polygonscan.com/address/0xE6e03DD62D11f88A11D65663B398ED2B3Be2070c#code",
         "type": "smart_contract",
@@ -10182,270 +11332,6 @@
       }
     ],
     "audits": []
-  },
-  {
-    "assets": [
-      {
-        "id": "6tytRoQFSHmzwDbJ1d2JUq",
-        "url": "https://etherscan.io/address/0x75029a47f28550C93Ad5A3BbD2d9b5315204B561",
-        "type": "smart_contract",
-        "addedAt": "2026-01-21T11:27:22.140Z",
-        "revision": 0,
-        "description": "aWSTETH Intermediate Credit Vault",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "3KPWTCbSspspP26TgaiPQ0",
-        "url": "https://etherscan.io/address/0xB5Eb1d005e389Bef38161691E2083b4d86FF647a",
-        "type": "smart_contract",
-        "addedAt": "2025-10-09T11:24:34.990Z",
-        "revision": 0,
-        "description": "Intermediate Vault Factory",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "6Yf3WyBHvvFQsfQ6sWweXs",
-        "url": "https://etherscan.io/address/0x0acd3A3c8Ab6a5F7b5A594C88DFa28999dA858aC",
-        "type": "smart_contract",
-        "addedAt": "2025-10-09T11:25:25.946Z",
-        "revision": 0,
-        "description": "Vault Manager",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "6kyGbPvccklgygiMtEDdD7",
-        "url": "https://etherscan.io/address/0xa1517cCe0bE75700A8838EA1cEE0dc383cd3A332",
-        "type": "smart_contract",
-        "addedAt": "2025-10-09T11:24:48.946Z",
-        "revision": 0,
-        "description": "Collateral Vault Factory",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98749",
-        "url": "https://immunefi.com/",
-        "type": "smart_contract",
-        "addedAt": "2026-02-06T15:58:36.804Z",
-        "revision": 0,
-        "description": "Primacy of Impact",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": true
-      },
-      {
-        "id": "98826",
-        "url": "https://etherscan.io/address/0xFaBA8f777996C0C28fe9e6554D84cB30ca3e1881",
-        "type": "smart_contract",
-        "addedAt": "2026-02-13T08:58:12.349Z",
-        "revision": 0,
-        "description": "awstETH Wrapper",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98827",
-        "url": "https://etherscan.io/address/0x868a21426852A775395d4b90De23B3e3E662bd78",
-        "type": "smart_contract",
-        "addedAt": "2026-02-13T08:58:12.349Z",
-        "revision": 0,
-        "description": "Aave V3 Teleport Operator",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98829",
-        "url": "https://etherscan.io/address/0x229fE10bC00bBE99Ac99703647D4f74F31605e91",
-        "type": "smart_contract",
-        "addedAt": "2026-02-13T08:58:12.349Z",
-        "revision": 0,
-        "description": "Aave V3 Deleverage Operator",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100234",
-        "url": "https://etherscan.io/address/0xef39D6493884C4C84D38a4bFF879Ce16CEdE702a",
-        "type": "smart_contract",
-        "addedAt": "2026-06-24T09:37:16.167Z",
-        "revision": 0,
-        "description": "Twyne EVC",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100243",
-        "url": "https://etherscan.io/address/0x79CF33e623555E899d4EE122b9BfA0214fa5A4A1",
-        "type": "smart_contract",
-        "addedAt": "2026-06-25T11:37:11.660Z",
-        "revision": 0,
-        "description": "aPT22Oct2026 Intermediate Credit Vault",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100244",
-        "url": "https://etherscan.io/address/0x0aF56aFBDDCb140323445BD7211Ba90E54e5FD1C",
-        "type": "smart_contract",
-        "addedAt": "2026-06-25T11:37:11.660Z",
-        "revision": 0,
-        "description": "aPT22Oct2026 Wrapper",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101348",
-        "url": "https://etherscan.io/address/0xb7a7Cf5EB16C124562857632F8f86Ed627e6cc35",
-        "type": "smart_contract",
-        "addedAt": "2026-10-06T16:45:49.646Z",
-        "revision": 0,
-        "description": "Aave V3 Leverage Operator",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      }
-    ],
-    "assetsBodyV2": null,
-    "boostedIntroEvaluating": "",
-    "boostedIntroFinished": "",
-    "boostedIntroLive": "",
-    "boostedIntroStartingIn": "",
-    "boostedLeaderboard": [],
-    "boostedSummaryReport": null,
-    "ecosystem": [
-      "ETH"
-    ],
-    "endDate": null,
-    "evaluationEndDate": null,
-    "features": [
-      "Pay to Mediate",
-      "Payout Flow",
-      "Pay to Submit",
-      "Pay to Mediate - No Free Mediations"
-    ],
-    "hideAssetsInScope": null,
-    "immunefiStandard": true,
-    "inviteOnly": false,
-    "kyc": false,
-    "language": [
-      "Solidity"
-    ],
-    "launchDate": "2026-01-16T14:30:00.000Z",
-    "isPaused": false,
-    "pausedAt": null,
-    "pausedMessage": null,
-    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/1tEO5hy6BK1IitUVevC7Mm.png",
-    "maxBounty": 50000,
-    "outOfScopeAndRules": null,
-    "pocPerTypeAndSeverity": [
-      "smart_contract - critical",
-      "smart_contract - high"
-    ],
-    "primaryPaymentWallet": "EVM",
-    "prioritizedVulnerabilities": "_blank_",
-    "productType": [
-      "Lending"
-    ],
-    "programOverview": "Twyne is a modular risk layer that leverages credit-delegation to unlock new levels of capital efficiency in lending markets. Twyne empowers lending market users with the freedom to focus on their individual goals: lenders can re-lend, borrowers can re-borrow, and together they drive the emergence of new markets, ensuring capital flows to where it is needed most.\n\nFor more information about Twyne, please visit [https://twyne.xyz/](https://twyne.xyz/).\n\nTwyne provides rewards in USDC on Ethereum, denominated in USD. For more details about the payment process, please view the Rewards by Threat Level section.\n\n__Responsible Publication__\n\nTwyne adheres to  **Category 2: Notice Required**. This Policy determines what information researchers are allowed to make public from their submitted bug reports. For more information about the category selected, please refer to our [Responsible Publication](https://immunefi.com/responsible-publication/) page.\n\n__Primacy of Impact vs Primacy of Rules__\n\nTwyne adheres to the Primacy of Impact for the following impacts:\n\n- Smart Contract  —  Critical\n- Smart Contract  —  High\n\nPrimacy of Impact means that the impact is prioritized rather than a specific asset. This encourages security researchers to report on all bugs with an in-scope impact, even if the affected assets are not in scope. \n\nFor more information, please see [Best Practices: Primacy of Impact](https://immunefisupport.zendesk.com/hc/en-us/articles/12340245635089-Best-Practices-Primacy-of-Impact) \n\nWhen submitting a report on Immunefi’s dashboard, the security researcher should select the Primacy of Impact asset placeholder. If the team behind this project has multiple programs, those other programs are not covered under Primacy of Impact for this program. Instead, check if those other projects have a bug bounty program on Immunefi.\n\nIf the project has any testnet and/or mock files, those will not be covered under Primacy of Impact.\nAll other impacts are considered under the Primacy of Rules, which means that they are bound by the terms and conditions set within this program.\n\n__Proof of Concept (PoC) Requirements__\n\nA PoC, demonstrating the bug's impact, is required for this program and has to comply with the [Immunefi PoC Guidelines and Rules](https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules).\n\n__Public Disclosure of Known Issues__\n\nBug reports covering previously-discovered bugs (listed below) are not eligible for a reward within this program. This includes known issues that the project is aware of but has consciously decided not to “fix”, necessary code changes, or any implemented operational mitigating procedures that can lessen potential risk. \n- Twyne inherits the assumptions of external lending markets it integrates. So security issues with Euler, for example, won’t be considered for a bounty.\n- If the reserved credit amount after calling handleExternalLiquidation() is too small, debt may not be socialized and the entire batch will revert. Since these are small positions, it’s fine. Protocol can pay intermediate vault on collateral vault’s behalf.\n- Issues stemming from external lending protocol changing its liquidation ltv. We’re bringing an upgrade to handle this soon.\n- No slippage check on liquidate() or handleExternalLiquidation(). Liquidators need to check for slippage on their side.\n- Credit reservation may fail if the intermediate vault doesn’t have enough liquidity.\n- Issues related to chain re-orgs and network liveness\n- Incompatibilities with ERC-4626 and ERC-20 unless they pose a direct security risk\n- Issues related to censorship / frontrunning users that interact with Pyth and RedStone. We expect users to interact with the EVC or another multicall-like contract to update the price and retrieve it in a single call\n- Issues stemming from sequencer downtime on L2s, including but not limited to inexistent sequencer liveness checks\n- Any issue related to stuck funds for tokens that are airdropped to Twyne contracts\n- Any issue related to rewards accrued to Twyne contracts, example: rewards assigned by external lending protocol or integrations\n- After external liquidation and before calling `handleExternalLiquidation()`, the shares exchange rate can be higher if it creates bad debt for intermediate vault. So intermediate vault share holders have a window where they can use this fact to get more assets than they deserve.\n\n__Previous Audits__\n\nTwyne’s completed audit reports can be found at [https://twyne.gitbook.io/twyne/resources/security](https://twyne.gitbook.io/twyne/resources/security). Any unfixed vulnerabilities mentioned in these reports are not eligible for a reward.",
-    "programType": [
-      "Smart Contract"
-    ],
-    "project": "Twyne",
-    "projectType": [
-      "Defi"
-    ],
-    "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on the [Immunefi Vulnerability Severity Classification System V2.3](https://immunefi.com/immunefi-vulnerability-severity-classification-system-v2-3/). \n\n__Reward Calculation for Critical Level Reports__\n\nFor critical smart contract bugs, the reward amount is 10% of the funds directly affected up to a maximum of USD 50 000. The calculation of the amount of funds at risk is based on the time and date the bug report is submitted. However, a minimum reward of USD10 000 is to be rewarded in order to incentivize security researchers against withholding a critical bug report.\n\n__Repeatable Attack Limitations__\n\n- If the smart contract where the vulnerability exists can be upgraded or paused, only the initial attack will be considered for a reward. This is because the project can mitigate the risk of further exploitation by upgrading or pausing the component where the vulnerability exists. The reward amount will depend on the severity of the impact and the funds at risk. \n\n- For critical repeatable attacks on smart contracts that cannot be upgraded or paused, the project will consider the cumulative impact of the repeatable attacks for a reward. This is because the project cannot prevent the attacker from repeatedly exploiting the vulnerability until all funds are drained and/or other irreversible damage is done. Therefore, this warrants a reward equivalent to 10% of funds at risk, capped at the maximum critical reward. \n\n__Reward Calculation for High Level Reports__\n\nHigh vulnerabilities concerning theft/permanent freezing of unclaimed yield/royalties are rewarded within a range of USD 10 000 to USD 3 000 depending on the funds at risk, capped at the maximum high reward.  \n\nIn the event of temporary freezing, the reward doubles from the full frozen value for every additional 24h that the funds are temporarily frozen, up until a max cap of the high reward. This is because as the duration of the freezing lengthens, the potential for greater damage and subsequent reputational harm intensifies. Thus, by increasing the reward proportionally with the frozen duration, the project ensures stronger incentives for bug disclosure of this nature.\n\n__Reward Payment Terms__\n\nPayouts are handled by the Twyne team directly and are denominated in USD. However, payments are done in USDC on Ethereum.\n\nThe calculation of the net amount rewarded is based on the average price between CoinMarketCap.com and CoinGecko.com at the time the bug report was submitted. No adjustments are made based on liquidity availability.",
-    "rewardsPool": 0,
-    "primaryPool": 0,
-    "allStarsPool": 0,
-    "podiumPool": 0,
-    "rewardsToken": "USDC",
-    "slug": "twyne",
-    "tenPercentEconomicRule": false,
-    "updatedDate": "2026-12-03T18:25:18.796Z",
-    "impactsBody": "All vaults deployed using `CollateralVaultFactory` are considered in scope",
-    "websiteUrl": "https://twyne.xyz/",
-    "githubUrl": "https://github.com/0xTwyne/",
-    "eligibilityCriteria": [],
-    "responsiblePublicationCategory": "category_3",
-    "description": "Twyne is a modular risk layer that leverages credit-delegation to unlock new levels of capital efficiency in lending markets. Twyne empowers lending market users with the freedom to focus on their individual goals: lenders can re-lend, borrowers can re-borrow, and together they drive the emergence of new markets, ensuring capital flows to where it is needed most.",
-    "knownIssues": [],
-    "defaultOutOfScopeBlockchain": null,
-    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
-    "defaultOutOfScopeWebAndApplications": null,
-    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
-    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
-    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
-    "customOutOfScopeInformation": "- Reverts in/through Operator contracts that solely prevent the execution of batched transactions shall be deemed out of scope.",
-    "customProhibitedActivities": [],
-    "impacts": [
-      {
-        "id": 17,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Permanent freezing of funds"
-      },
-      {
-        "id": 22,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Protocol insolvency"
-      },
-      {
-        "id": 23,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Theft of unclaimed yield"
-      },
-      {
-        "id": 25,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Permanent freezing of unclaimed yield"
-      },
-      {
-        "id": 15,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
-      },
-      {
-        "id": 5742,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Temporary freezing of funds (for at least 24 hours)"
-      }
-    ],
-    "rewards": [
-      {
-        "id": 54026,
-        "primacy": null,
-        "severity": "critical",
-        "assetType": "smart_contract",
-        "maxReward": 50000,
-        "minReward": 10000,
-        "rewardModel": "range",
-        "rewardCalculationPercentage": 10
-      },
-      {
-        "id": 54027,
-        "primacy": null,
-        "severity": "high",
-        "assetType": "smart_contract",
-        "maxReward": 10000,
-        "minReward": 3000,
-        "rewardModel": "range"
-      }
-    ],
-    "audits": [
-      {
-        "id": "1beurkDiyFA3vxpT3NCjN0",
-        "url": "https://twyne.gitbook.io/twyne/resources/security",
-        "auditor": "All Audits",
-        "date": "2026-01-16T00:00:00.000Z"
-      }
-    ]
   },
   {
     "assets": [
@@ -52543,658 +53429,6 @@
   {
     "assets": [
       {
-        "id": "40Hi0IrxIZVK2InNJxWMY0",
-        "url": "https://docs.lido.fi/deployed-contracts",
-        "type": "smart_contract",
-        "addedAt": "2022-02-11T10:39:06.472Z",
-        "revision": 0,
-        "description": null,
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "5riYRwlznbFEw62j0l7bdr",
-        "url": "https://github.com/lidofinance/core",
-        "type": "smart_contract",
-        "addedAt": "2022-02-11T10:40:33.518Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "6RpZVfsfN95MrrxAHXTWVW",
-        "url": "https://github.com/lidofinance/aave-delivery-infrastructure",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:43:15.941Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "5tKd5yjKIl3V7yAlDUqnab",
-        "url": "https://github.com/lidofinance/governance-crosschain-bridges",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:43:44.952Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "2tVegIs4LvQTmwi9pIj0Rn",
-        "url": "https://github.com/lidofinance/lido-l2",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:44:02.836Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "6XL9w3y6fvBTObC2qjkBvo",
-        "url": "https://github.com/lidofinance/lido-l2-with-steth",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:44:24.095Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "1EQaTC2lDDMnsZITI5VeD9",
-        "url": "https://github.com/lidofinance/mev-boost-relay-allowed-list",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:44:52.694Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "3PlIcUtXp5nzRtjidntz8Q",
-        "url": "https://github.com/lidofinance/circuit-breaker",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:45:18.248Z",
-        "revision": 0,
-        "description": "circuit breaker",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "1vZi4ROO7PfFa7lzQB0NSN",
-        "url": "https://github.com/lidofinance/onchain-mon",
-        "type": "websites_and_applications",
-        "addedAt": "2025-06-02T02:45:41.303Z",
-        "revision": 0,
-        "description": "Auxiliary Services",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "B8CFxZDtm4ZLerxMoZf75",
-        "url": "https://github.com/lidofinance/community-staking-module",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:46:42.103Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "7HlVrl8VDddyEPDm7eSttM",
-        "url": "https://github.com/lidofinance/easy-track",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:47:00.802Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "4IGGFif9ieIdgBLJ1rFhnS",
-        "url": "https://github.com/lidofinance/stonks",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:47:19.239Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "3QoaTfEUYyWsziqdame04g",
-        "url": "https://github.com/lidofinance/lido-vesting-escrow",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:47:35.462Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "4jR1WBC4gZDUwKJtT5vAKh",
-        "url": "https://github.com/lidofinance/dual-governance",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:47:46.709Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "4tdVsd2yYvBsNAtpOPGgEB",
-        "url": "https://github.com/lidofinance/aragon-apps",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:48:02.372Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "7I6qZcicxedkZjX70ll2hU",
-        "url": "https://github.com/lidofinance/lido-council-daemon",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:48:20.136Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "66rt1meZwJegWJVTt8gYwN",
-        "url": "https://github.com/lidofinance/lido-oracle",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:48:31.571Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "5Zo8F43Lwbo5iozWU4i0yo",
-        "url": "https://github.com/lidofinance/lido-keys-api",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:48:44.113Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "6ilyLSPnOPc067Z4UQBafP",
-        "url": "https://github.com/lidofinance/validator-ejector",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:48:59.505Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "5kPJSzsG9nAttPIACvDLSr",
-        "url": "https://github.com/lidofinance/oz-merkle-tree",
-        "type": "smart_contract",
-        "addedAt": "2025-06-02T02:49:14.259Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "5GctTWTDtNUziGCaErNeGe",
-        "url": "https://stake.lido.fi",
-        "type": "websites_and_applications",
-        "addedAt": "2025-06-02T03:02:45.645Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "434ZSklAwgzqhT5d0XrwhK",
-        "url": "https://csm.lido.fi",
-        "type": "websites_and_applications",
-        "addedAt": "2025-06-02T03:03:04.938Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "1V699wmUojfrZpEkzNtFrX",
-        "url": "https://lido.fi",
-        "type": "websites_and_applications",
-        "addedAt": "2025-06-02T03:03:22.107Z",
-        "revision": 0,
-        "description": "",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "G0OiPdu0SnutGvvz6EUYu",
-        "url": "https://operators.lido.fi",
-        "type": "websites_and_applications",
-        "addedAt": "2025-06-02T03:04:19.134Z",
-        "revision": 0,
-        "description": "Auxiliary Services",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "2IZhw6cT7cBzHH3HIx5pkq",
-        "url": "https://blog.lido.fi",
-        "type": "websites_and_applications",
-        "addedAt": "2025-06-02T03:04:30.135Z",
-        "revision": 0,
-        "description": "Auxiliary Services",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "6L0AyGx6Mp27IMqbI4QfQG",
-        "url": "https://docs.lido.fi",
-        "type": "websites_and_applications",
-        "addedAt": "2025-06-02T03:04:44.295Z",
-        "revision": 0,
-        "description": "Auxiliary Services",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "LKrmd8dOyDQVLPp9Cktwv",
-        "url": "https://trp.lido.fi",
-        "type": "websites_and_applications",
-        "addedAt": "2025-06-02T03:04:54.752Z",
-        "revision": 0,
-        "description": "Auxiliary Services",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_bc0e3580-4b30-4aeb-a42c-5c1dedc782da",
-        "url": "http://dao.lido.fi/",
-        "type": "websites_and_applications",
-        "addedAt": "2026-03-26T09:28:49.939Z",
-        "revision": 0,
-        "description": null,
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_cd913a4c-be18-40b4-9264-07bbd5eb5238",
-        "url": "http://stvaults.lido.fi/",
-        "type": "websites_and_applications",
-        "addedAt": "2026-03-26T09:28:57.421Z",
-        "revision": 0,
-        "description": null,
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      }
-    ],
-    "assetsBodyV2": "Smart Contracts labeled or categorized as testnet are not in scope of this bug bounty program. \n\nReports regarding domains not listed under the scope section are paid at contributors discretion.",
-    "boostedIntroEvaluating": "",
-    "boostedIntroFinished": "",
-    "boostedIntroLive": "",
-    "boostedIntroStartingIn": "",
-    "boostedLeaderboard": [],
-    "boostedSummaryReport": null,
-    "ecosystem": [
-      "ETH"
-    ],
-    "endDate": null,
-    "evaluationEndDate": null,
-    "features": [
-      "Pay to Mediate",
-      "Payout Flow",
-      "Subscription Plan: Essential"
-    ],
-    "hideAssetsInScope": null,
-    "immunefiStandard": true,
-    "inviteOnly": false,
-    "kyc": false,
-    "language": [
-      "Solidity",
-      "Vyper"
-    ],
-    "launchDate": "2021-05-22T05:00:00.000Z",
-    "isPaused": false,
-    "pausedAt": null,
-    "pausedMessage": null,
-    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/62hsATkPdR14taAS7FTlXW.png",
-    "maxBounty": 2000000,
-    "outOfScopeAndRules": null,
-    "pocPerTypeAndSeverity": [
-      "websites_and_applications - critical",
-      "websites_and_applications - high",
-      "websites_and_applications - medium",
-      "websites_and_applications - low"
-    ],
-    "primaryPaymentWallet": "EVM",
-    "prioritizedVulnerabilities": "_blank_",
-    "productType": [
-      "DAO",
-      "Liquid Staking",
-      "Staking"
-    ],
-    "programOverview": "Lido is a liquid staking solution for Ethereum, backed by industry-leading staking providers and community stakers. It allows users to stake their ETH without locking up assets or maintaining infrastructure, while still participating in on-chain activities.\n\nLido aims to solve the key challenges of early Ethereum staking — illiquidity, immovability, and limited accessibility — by making staked ETH liquid and enabling participation with any amount. This helps strengthen the security of the Ethereum network.\n\nFor more information about Lido, please visit [Lido.fi](https://lido.fi/). \n\nThe bug bounty program covers its smart contracts and applications, focusing on preventing loss of user funds, some types of denial of service attacks, governance hijacks, data breaches, and data leaks.\n\n**Relationship with Lido's Safe Harbor Program**\n\nBug Bounty is distinct from [Lido's Safe Harbor Program](https://docs.lido.fi/security/safeharbor):\n\n- Bug bounty: for responsible disclosure of vulnerabilities before an active exploit, following Immunefi rules.\n- Safe Harbor: for live, active exploits where immediate intervention is needed and normal disclosure is too slow.\n\nSafe Harbor and the Bug Bounty program are mutually exclusive from a rewards perspective. A Whitehat rewarded via the Bug Bounty program cannot receive a reward for the same exploit under Safe Harbor, even if Safe Harbor's legal protections apply.",
-    "programType": [
-      "Smart Contract",
-      "Websites and Applications"
-    ],
-    "project": "Lido",
-    "projectType": [
-      "Defi"
-    ],
-    "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on the [Immunefi Vulnerability Severity Classification System V2.3](https://immunefi.com/immunefi-vulnerability-severity-classification-system-v2-3). This is a simplified 4-level scale, with separate scales for websites/apps and smart contracts/blockchains, encompassing everything from consequence of exploitation to privilege required to likelihood of a successful exploit.\n\nAll web and app bugs must come with a PoC in order to be accepted. All web and app bug reports without a PoC will be rejected with a request for a PoC.\n\n### Smart Contracts Rewards Breakdown\n\n**Critical**\n\n- **Loss of user funds:**\n    - When a minimum of 2,000,000 USD of assets is at risk\n    - Reward: **Minimum 100,000 USD**, **Maximum 2,000,000 USD**\n- **Loss of non-user funds (e.g., treasury):**\n    - When a minimum of 1,000,000 USD of assets is at risk\n    - Reward: **Minimum 50,000 USD**, **Maximum 1,000,000 USD**\n\n **High**\n\n- When a minimum of 250,000 USD of assets is at risk\n- Reward: **Minimum 10,000 USD**, **Maximum 250,000 USD**\n\n**Medium**\n\n- When a minimum of 50,000 USD of assets is at risk\n- Reward: **Minimum 1,000 USD**, **Maximum 50,000 USD**\n\n**Low**\n\n- Reward: **1,000 USD**\n\n---\n\n### Web/App Rewards Breakdown\n\n#### Critical\n\n* Reward: **Minimum 50,000 USD**, **Maximum 100,000 USD**\n\n#### High\n\n* Reward: **Minimum 5,000 USD**, **Maximum 50,000 USD**\n\n#### Medium\n\n* Reward: **Minimum 1,000 USD**, **Maximum 5,000 USD**\n\n#### Low\n\n* Reward: **500 USD**\n\n---\n\n- (Smart contracts Out Of Scope) Rewards on partner contracts are paid at contributors discretion.\n- Reports regarding domains not listed under the scope section are paid at contributors discretion.\n\nPayouts are handled by the __Lido__ contributors directly and are denominated in __USD__. Payouts can be done in __USDC__, __USDS__, __DAI__, or __USDT__, at the decision of the bug bounty hunter.",
-    "rewardsPool": 0,
-    "primaryPool": 0,
-    "allStarsPool": 0,
-    "podiumPool": 0,
-    "rewardsToken": "USDC/USDS/DAI/USDT",
-    "slug": "lido",
-    "tenPercentEconomicRule": false,
-    "updatedDate": "2026-11-25T19:15:08.036Z",
-    "impactsBody": "If the smart contract where the vulnerability exists can be paused, only the initial attack window of 1-hour will be considered for a reward. This is because the project can mitigate the risk of further exploitation by pausing the component where the vulnerability exists.\n\nIf the smart contract where the vulnerability exists can only be upgraded, only the initial attack window of 5-days for Critical issues and 9 days for other issues will be considered for a reward. This is because the project can mitigate the risk of further exploitation by upgrading the component where the vulnerability exists.",
-    "websiteUrl": null,
-    "githubUrl": null,
-    "eligibilityCriteria": [],
-    "responsiblePublicationCategory": null,
-    "description": "Lido is a liquid staking solution for Ethereum, backed by industry-leading staking providers and community stakers. It allows users to stake their ETH without locking up assets or maintaining infrastructure, while still participating in on-chain activities.",
-    "knownIssues": [
-      {
-        "id": 1326,
-        "link": "https://github.com/lidofinance/easy-track/issues/26",
-        "description": "When someone creates a motion, its snapshot block is set to the current block.number. While, theoretically, it's totally correct and reasonable, there is a possibility to take a flashloan of the Lido governance token (LDO) and object the motion multiple times from different accounts until the objection threshold is reached.",
-        "lastUpdatedAt": "2026-05-30T07:15:44.605Z",
-        "relatedImpactInScope": "smart_contract"
-      }
-    ],
-    "defaultOutOfScopeBlockchain": null,
-    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
-    "defaultOutOfScopeWebAndApplications": "- Theoretical impacts without any proof or demonstration\n- Impacts involving attacks requiring physical access to the victim device\n- Impacts involving attacks requiring access to the local network of the victim\n- Reflected plain text injection (e.g. url parameters, path, etc.)\n  - This does not exclude reflected HTML injection with or without JavaScript\n  - This does not exclude persistent plain text injection\n- Any impacts involving self-XSS\n- Captcha bypass using OCR without impact demonstration\n- CSRF with no state modifying security impact (e.g. logout CSRF)\n- Impacts related to missing HTTP Security Headers (such as X-FRAME-OPTIONS) or cookie security flags (such as “httponly”) without demonstration of impact\n- Server-side non-confidential information disclosure, such as IPs, server names, and most stack traces\n- Impacts causing only the enumeration or confirmation of the existence of users or tenants\n- Impacts caused by vulnerabilities requiring un-prompted, in-app user actions that are not part of the normal app workflows\n- Lack of SSL/TLS best practices\n- Impacts that only require DDoS\n- UX and UI impacts that do not materially disrupt use of the platform\n- Impacts primarily caused by browser/plugin defects\n- Leakage of non sensitive API keys (e.g. Etherscan, Infura, Alchemy, etc.)\n- Any vulnerability exploit requiring browser bugs for exploitation (e.g. CSP bypass)\n- SPF/DMARC misconfigured records)\n- Missing HTTP Headers without demonstrated impact\n- Automated scanner reports without demonstrated impact\n- UI/UX best practice recommendations\n- Non-future-proof NFT rendering",
-    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
-    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
-    "defaultProhibitedActivities": null,
-    "customOutOfScopeInformation": "- Best practice critiques.\n- Only accept reports targeting deployed contracts, not latest contracts in repos.\n- Only accept reports associated with releases, not develop or feature branches.\n- All impact of an attack on Oracles or KAPI must be described in t\nerms of impact on protocol itself and classified accordingly.\n- All impact of an attack on re-entrancy must be described in terms of impact on protocol itself and classified accordingly.\n- Rewards on partner contracts are paid at contributors discretion.\n- For Auxiliary services only accept vulnerabilities leading to application takeover as \"Execute arbitrary system commands\"\n- Reports regarding domains not listed under the scope section are paid at contributors discretion.\n- Smart Contracts labeled or categorized as testnet are not in scope of this bug bounty program.",
-    "customProhibitedActivities": [
-      "Public disclosure of an unpatched vulnerability in an embargoed bounty",
-      "Automated testing of services that generates significant amounts of traffic",
-      "Any denial of service attacks that are executed against project assets",
-      "Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)",
-      "Attempting phishing or other social engineering attacks against our contributors and/or stakers",
-      "Any testing with pricing oracles or third-party smart contracts",
-      "Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet",
-      "Any other actions prohibited by the Immunefi Rules - https://immunefi.com/rules/"
-    ],
-    "impacts": [
-      {
-        "id": 52,
-        "type": "websites_and_applications",
-        "severity": "medium",
-        "title": "Redirecting users to malicious websites (open redirect)"
-      },
-      {
-        "id": 459,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Theft of tokenized staking yield"
-      },
-      {
-        "id": 35,
-        "type": "websites_and_applications",
-        "severity": "critical",
-        "title": "Execute arbitrary system commands"
-      },
-      {
-        "id": 39,
-        "type": "websites_and_applications",
-        "severity": "critical",
-        "title": "Taking and/modifying authenticated actions (with or without blockchain state interaction) on behalf of other users without any interaction by that user, such as:\n- Changing registration information\n- Commenting\n- Voting\n- Making trades\n- Withdrawals, etc."
-      },
-      {
-        "id": 41,
-        "type": "websites_and_applications",
-        "severity": "critical",
-        "title": "Subdomain takeover with already-connected wallet interaction"
-      },
-      {
-        "id": 42,
-        "type": "websites_and_applications",
-        "severity": "critical",
-        "title": "Direct theft of user funds"
-      },
-      {
-        "id": 43,
-        "type": "websites_and_applications",
-        "severity": "critical",
-        "title": "Malicious interactions with an already-connected wallet, such as:\n- Modifying transaction arguments or parameters\n- Substituting contract addresses\n- Submitting malicious transactions"
-      },
-      {
-        "id": 47,
-        "type": "websites_and_applications",
-        "severity": "high",
-        "title": "Changing sensitive details of other users (including modifying browser local storage) without already-connected wallet interaction and with up to one click of user interaction, such as:\n- Email\n- Password of the victim etc."
-      },
-      {
-        "id": 49,
-        "type": "websites_and_applications",
-        "severity": "high",
-        "title": "Subdomain takeover without already-connected wallet interaction"
-      },
-      {
-        "id": 34,
-        "type": "smart_contract",
-        "severity": "low",
-        "title": "Contract fails to deliver promised returns, but doesn't lose value"
-      },
-      {
-        "id": 31,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Griefing (e.g. no profit motive for an attacker, but damage to the users or the protocol)"
-      },
-      {
-        "id": 15,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
-      },
-      {
-        "id": 17,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Permanent freezing of funds"
-      },
-      {
-        "id": 22,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Protocol insolvency"
-      },
-      {
-        "id": 53,
-        "type": "websites_and_applications",
-        "severity": "low",
-        "title": "Changing details of other users (including modifying browser local storage) without already-connected wallet interaction and with significant user interaction, such as:\n- Iframing leading to modifying the backend/browser state (must demonstrate impact with PoC)"
-      },
-      {
-        "id": 54,
-        "type": "websites_and_applications",
-        "severity": "low",
-        "title": "Taking over broken or expired outgoing links, such as:\n- Social media handles, etc."
-      },
-      {
-        "id": 460,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Permanent freezing of tokenized staking yield"
-      },
-      {
-        "id": 461,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Acquiring owner/admin rights or roles without contract’s owner/admin action"
-      },
-      {
-        "id": 462,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Missing access controls / unprotected internal interfaces"
-      },
-      {
-        "id": 463,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Economic/financial attacks"
-      },
-      {
-        "id": 469,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Block stuffing for profit"
-      },
-      {
-        "id": 470,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Susceptibility to frontrunning"
-      },
-      {
-        "id": 473,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Any governance voting result manipulation"
-      },
-      {
-        "id": 5577,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Reversible freezing of funds"
-      },
-      {
-        "id": 5578,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Off-chain apps sensitive data extraction (e.g. Oracle private keys)"
-      },
-      {
-        "id": 5579,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Theft or loss of funds from a treasury"
-      },
-      {
-        "id": 5580,
-        "type": "websites_and_applications",
-        "severity": "high",
-        "title": "Retrieve sensitive data/files from a running server, such as:  /etc/shadow database passwords blockchain keys (this does not include non-sensitive environment variables, open source code, or usernames)"
-      },
-      {
-        "id": 5581,
-        "type": "websites_and_applications",
-        "severity": "medium",
-        "title": "Injecting/modifying the static content on the target application without JavaScript injection such as HTML injection, replacing existing text with arbitrary text, arbitrary file uploads, etc."
-      },
-      {
-        "id": 5582,
-        "type": "websites_and_applications",
-        "severity": "medium",
-        "title": "Improperly disclosing confidential user information such as email address, phone number, IP address, etc."
-      },
-      {
-        "id": 5583,
-        "type": "websites_and_applications",
-        "severity": "low",
-        "title": "Taking down the application/website"
-      },
-      {
-        "id": 5584,
-        "type": "websites_and_applications",
-        "severity": "low",
-        "title": "Changing non- sensitive details of other users (including modifying browser local storage) without already-connected wallet interaction and with up to one click of user interaction, such as changing the first/last name of user, or en/disabling"
-      }
-    ],
-    "rewards": [
-      {
-        "id": 53395,
-        "primacy": null,
-        "severity": "critical",
-        "assetType": "smart_contract",
-        "maxReward": 2000000,
-        "minReward": 50000,
-        "rewardModel": "range",
-        "rewardCalculationPercentage": 10
-      },
-      {
-        "id": 53396,
-        "primacy": null,
-        "severity": "high",
-        "assetType": "smart_contract",
-        "maxReward": 250000,
-        "minReward": 10000,
-        "rewardModel": "range"
-      },
-      {
-        "id": 53397,
-        "primacy": null,
-        "severity": "medium",
-        "assetType": "smart_contract",
-        "maxReward": 50000,
-        "minReward": 1000,
-        "rewardModel": "range"
-      },
-      {
-        "id": 53398,
-        "primacy": null,
-        "severity": "low",
-        "assetType": "smart_contract",
-        "fixedReward": 1000,
-        "rewardModel": "fixed"
-      },
-      {
-        "id": 53399,
-        "primacy": null,
-        "severity": "critical",
-        "assetType": "websites_and_applications",
-        "maxReward": 100000,
-        "minReward": 50000,
-        "rewardModel": "range",
-        "otherImpactMaxReward": 0
-      },
-      {
-        "id": 53400,
-        "primacy": null,
-        "severity": "high",
-        "assetType": "websites_and_applications",
-        "maxReward": 50000,
-        "minReward": 5000,
-        "rewardModel": "range"
-      },
-      {
-        "id": 53401,
-        "primacy": null,
-        "severity": "medium",
-        "assetType": "websites_and_applications",
-        "maxReward": 5000,
-        "minReward": 1000,
-        "rewardModel": "range"
-      },
-      {
-        "id": 53402,
-        "primacy": null,
-        "severity": "low",
-        "assetType": "websites_and_applications",
-        "fixedReward": 500,
-        "rewardModel": "fixed"
-      }
-    ],
-    "audits": []
-  },
-  {
-    "assets": [
-      {
         "id": "70fi1VYuvu1glXpb8P5IvM",
         "url": "https://arbiscan.io/address/0x1df063280C4166AF9a725e3828b4dAC6c7113B08",
         "type": "smart_contract",
@@ -84826,244 +85060,6 @@
         "fixedReward": 1000,
         "rewardModel": "fixed",
         "rewardCalculationPercentage": 1
-      }
-    ],
-    "audits": []
-  },
-  {
-    "assets": [
-      {
-        "id": "5TFgF2NoKSQeWTEdlpUGzk",
-        "url": "https://docs.sushi.com/contracts/red-snwapper#deployments",
-        "type": "smart_contract",
-        "addedAt": "2025-10-07T15:42:31.840Z",
-        "revision": 0,
-        "description": "Red Snwapper",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "6B4xxxhUuHtuPjrOciREcp",
-        "url": "https://docs.sushi.com/contracts/cpamm#deployments",
-        "type": "smart_contract",
-        "addedAt": "2025-10-07T15:43:02.528Z",
-        "revision": 0,
-        "description": "cpAMM (SuhiSwap V2)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "2ZofOr0vchGeyPipicfqKv",
-        "url": "https://docs.sushi.com/contracts/clamm#deployments",
-        "type": "smart_contract",
-        "addedAt": "2025-10-07T15:43:25.898Z",
-        "revision": 0,
-        "description": "clAMM (SuhiSwap V3)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      }
-    ],
-    "assetsBodyV2": "__Submission Requirements__\n\nIn order to be considered for a reward, all bug reports must contain the following:\n  - Description of suspected vulnerability\n  - POC demonstrating the vulnerability for reproduction, can be a high-level POC\n  - Steps to reproduce the issue\n  - Your name and/or colleagues if you wish to be later recognized\n  - (Optional) A patch and/or suggestions to resolve the vulnerability\n\n__Ethical Behavior Requirements__\n\nResponsible disclosure is predicated on ethical behavior. These guidelines outline best practices for the community as whole, whether you are reporting, or the recipient of a report. By stating that you adhere to this policy, you’re claiming to handle vulnerability information ethically, and abide by the following:\n\n  - Do not attempt to leverage a vulnerability, or information of its existence as part of a financial trading strategy or otherwise for financial gain.\n  - Do not attempt to compromise systems upon which development of a product relies; including but not limited to compromising development systems, accounts, domains, email, etc..\n  - Do not attempt to sell vulnerability information or exploits.\n  - Do not ask for any form of compensation from an affected party. You may compensate a disclosing party if you would like to after all known vulnerability details have been disclosed.\n  - Do not disclose a bug or vulnerability on mailing lists, public boards, forums, social media or any other channel prior to Responsibly Disclosing to the organizations you have a published relationship with\n  - Do not attempt any illegal acts, including phishing, physical attacks, DDoS, or any attempt to gain access without authorization.\n\n__3rd Party Affected Projects__\n\nIn the case where we become aware of security issues affecting other projects that have never affected SushiSwap, our intention is to inform those projects of security issues on a best effort basis.\n\nIn the case where we fix a security issue in SushiSwap that also affects the following neighboring projects, our intention is to engage in responsible disclosures with them as described in the adopted standard, subject to the deviations described in the deviations section below.\n\n__Deviations from the Standard__\n\nIn the case of a counterfeiting or fund-stealing bug affecting SushiSwap, however, we might decide not to include those details with our reports to partners ahead of coordinated release, as long as we are sure that they are not vulnerable.\n\n__Notes on Expected Behaviors__\n\n  - Any reports that involve tokens outside of ERC20s will not be considered in scope. (i.e. ERC777 tokens)",
-    "boostedIntroEvaluating": "",
-    "boostedIntroFinished": "",
-    "boostedIntroLive": "",
-    "boostedIntroStartingIn": "",
-    "boostedLeaderboard": [],
-    "boostedSummaryReport": null,
-    "ecosystem": [
-      "Arbitrum",
-      "Avalanche",
-      "BSC",
-      "Celo",
-      "ETH",
-      "Fantom",
-      "Gnosis",
-      "Harmony",
-      "Heco",
-      "Kava",
-      "Linea",
-      "Metis",
-      "Moonbeam",
-      "Optimism",
-      "Polygon"
-    ],
-    "endDate": null,
-    "evaluationEndDate": null,
-    "features": [
-      "Pay to Mediate",
-      "Payout Flow",
-      "Pay to Submit",
-      "Pay to Mediate - No Free Mediations"
-    ],
-    "hideAssetsInScope": null,
-    "immunefiStandard": false,
-    "inviteOnly": false,
-    "kyc": false,
-    "language": [
-      "Solidity"
-    ],
-    "launchDate": "2021-03-26T07:00:00.000Z",
-    "isPaused": false,
-    "pausedAt": null,
-    "pausedMessage": null,
-    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/ktA91VW40fkAtwAT2Ygs9.png",
-    "maxBounty": 200000,
-    "outOfScopeAndRules": null,
-    "pocPerTypeAndSeverity": [
-      "smart_contract - low",
-      "smart_contract - medium",
-      "smart_contract - high",
-      "smart_contract - critical"
-    ],
-    "primaryPaymentWallet": "EVM",
-    "prioritizedVulnerabilities": "_blank_",
-    "productType": [
-      "AMM",
-      "DEX",
-      "Staking"
-    ],
-    "programOverview": "SushiSwap is an automated market-making (AMM) decentralized exchange (DEX) that allows users to provide liquidity for token swaps.\n\nFurther resources regarding SushiSwap can be found on their website, [https://sushi.com](https://sushi.com).\n\nProgram focuses on three sets of contracts:\n  - Constant Product AMM\n  - Concentrated Liquidity AMM\n  - RedSnwapper\n\n\nThe bug bounty program is focused around it's smart contracts for the purpose of preventing the loss of user funds.",
-    "programType": [
-      "Smart Contract"
-    ],
-    "project": "SushiSwap",
-    "projectType": [
-      "Defi"
-    ],
-    "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on\nthe [Immunefi Vulnerability Severity Classification System](/severity-system/). This is a simplified 5-level scale, with separate scales for websites/apps and smart contracts/blockchains, encompassing everything from consequence of exploitation to privilege required to likelihood of a successful exploit.\n\nReports involving **RedSwanpper** about executing any arbitrary executions would be considered **out of scope** as this is working as per design.\n\nTheft of Yield vulnerability reports are temporarily not in scope for this bug bounty program, though this attack may be in the future.\n\nAll bug reports must come with a PoC. All bug reports without a PoC will not be accepted under this bug bounty program.\n\nAll critical payments for smart contracts are capped at 10% of economic damage. \n\nSushiswap is open to rewarding bounties beyond the critical cap for\nvulnerabilities with extreme impact.\n\nPayouts are handled by the **SushiSwap** team directly and are denominated in **USD**. Payouts worth USD $100,000 and below are done in **USDC**. Payouts beyond USD $100,000 up to USD 200,000 are made in **SUSHI**, though the first $100,000 can be made in **USDC** if requested.",
-    "rewardsPool": 0,
-    "primaryPool": 0,
-    "allStarsPool": 0,
-    "podiumPool": 0,
-    "rewardsToken": "USDC. SUSHI",
-    "slug": "sushiswap",
-    "tenPercentEconomicRule": false,
-    "updatedDate": "2026-11-21T08:03:11.067Z",
-    "impactsBody": "When submitting a bug report, please select the severity level you feel best corresponds to the severity classification system.",
-    "websiteUrl": null,
-    "githubUrl": null,
-    "eligibilityCriteria": [],
-    "responsiblePublicationCategory": null,
-    "description": "SushiSwap is an automated market-making (AMM) decentralized exchange (DEX) that allows users to provide liquidity for token swaps.",
-    "knownIssues": [],
-    "defaultOutOfScopeBlockchain": null,
-    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
-    "defaultOutOfScopeWebAndApplications": null,
-    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
-    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
-    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
-    "customOutOfScopeInformation": "- Loss of positive slippage through Sandwich Attacks  \n  - Best practice critiques\n  - Attacks that rely on social engineering\n\n__Bug Bounty FAQ__\n\n__Q:__ Is there a time limit for the Bug Bounty program? \n__A:__ No, the Bug Bounty program currently has no end date, but this can be changed at any time at the discretion of SushiSwap.\n\n__Q:__ Can I submit bugs anonymously and still receive payment? \n__A:__ Yes, if you wish to remain anonymous you can do so and still be eligible for rewards as long as they are for valid bugs. Rewards will be sent to the valid Ethereum address that you provide.",
-    "customProhibitedActivities": [
-      "- Bug has not been publicly disclosed.",
-      "- Vulnerabilities that have been previously submitted by another contributor or already known by the SushiSwap development team are not eligible for rewards.",
-      "- Bugs must be reproducible in order for us to verify the vulnerability.",
-      "- Rewards and the validity of bugs are determined by the SushiSwap development team and any payouts are made at their sole discretion.",
-      "- Terms and conditions of the Bug Bounty program can be changed at any time at the discretion of SushiSwap."
-    ],
-    "impacts": [
-      {
-        "id": 22,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Protocol insolvency"
-      },
-      {
-        "id": 34,
-        "type": "smart_contract",
-        "severity": "low",
-        "title": "Contract fails to deliver promised returns, but doesn't lose value"
-      },
-      {
-        "id": 322,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Theft of unclaimed inflation"
-      },
-      {
-        "id": 323,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Permanent freezing of unclaimed inflation"
-      },
-      {
-        "id": 27,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Temporary freezing of funds"
-      },
-      {
-        "id": 324,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Block stuffing for profit"
-      },
-      {
-        "id": 31,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Griefing (e.g. no profit motive for an attacker, but damage to the users or the protocol)"
-      },
-      {
-        "id": 32,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Theft of gas"
-      },
-      {
-        "id": 33,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Unbounded gas consumption"
-      },
-      {
-        "id": 15,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
-      },
-      {
-        "id": 17,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Permanent freezing of funds"
-      }
-    ],
-    "rewards": [
-      {
-        "id": 52886,
-        "primacy": null,
-        "severity": "critical",
-        "assetType": "smart_contract",
-        "maxReward": 200000,
-        "minReward": 20000,
-        "rewardModel": "range",
-        "rewardCalculationPercentage": 10
-      },
-      {
-        "id": 52887,
-        "primacy": null,
-        "severity": "high",
-        "assetType": "smart_contract",
-        "maxReward": 20000,
-        "minReward": 5000,
-        "rewardModel": "range"
-      },
-      {
-        "id": 52888,
-        "primacy": null,
-        "severity": "medium",
-        "assetType": "smart_contract",
-        "maxReward": 5000,
-        "minReward": 1000,
-        "rewardModel": "range"
-      },
-      {
-        "id": 52889,
-        "primacy": null,
-        "severity": "low",
-        "assetType": "smart_contract",
-        "fixedReward": 1000,
-        "rewardModel": "fixed"
       }
     ],
     "audits": []
