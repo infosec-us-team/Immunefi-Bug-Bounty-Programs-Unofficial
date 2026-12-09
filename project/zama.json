@@ -1,0 +1,352 @@
+{
+  "assets": [
+    {
+      "id": "db_e1161cd8-8006-457a-ad6b-4db2adc88b72",
+      "url": "https://etherscan.io/address/0xcA2E8f1F656CD25C01F05d0b243Ab1ecd4a8ffb6",
+      "type": "smart_contract",
+      "addedAt": "2026-11-26T18:03:18.871Z",
+      "revision": 0,
+      "description": "ACL",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "db_a7eedcc5-ab3c-4eec-b3bc-be52ddcd44b2",
+      "url": "https://etherscan.io/address/0x77627828a55156b04Ac0DC0eb30467f1a552BB03",
+      "type": "smart_contract",
+      "addedAt": "2026-11-26T18:04:16.249Z",
+      "revision": 0,
+      "description": "KMSVerifier",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "db_3c16b606-eba7-49f1-b471-a4e2e1134a20",
+      "url": "https://etherscan.io/address/0xCe0FC2e05CFff1B719EFF7169f7D80Af770c8EA2",
+      "type": "smart_contract",
+      "addedAt": "2026-11-26T18:04:32.941Z",
+      "revision": 0,
+      "description": "InputVerifier",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "db_e237bddd-e7fe-4c8c-baf9-a17ba1910f9f",
+      "url": "https://etherscan.io/address/0xD82385dADa1ae3E969447f20A3164F6213100e75",
+      "type": "smart_contract",
+      "addedAt": "2026-11-26T18:04:49.413Z",
+      "revision": 0,
+      "description": "FHEVMExecutor",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "db_320c44e7-5556-4302-83b7-82250b1f2d0d",
+      "url": "https://etherscan.io/address/0xf102cC9A9D2174630c394f5b7B7D63104E348daa",
+      "type": "smart_contract",
+      "addedAt": "2026-11-26T18:05:02.705Z",
+      "revision": 0,
+      "description": "KMSGeneration",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "db_10caeb92-05d5-472a-a44e-77eec8e544c8",
+      "url": "https://etherscan.io/address/0x3b4da65e45Fda2CAa0285A735ab4361a44F171E2",
+      "type": "smart_contract",
+      "addedAt": "2026-11-26T18:05:15.611Z",
+      "revision": 0,
+      "description": "HCULimit",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "db_42df63dc-55bc-42dc-bf88-fa6011eaf5c3",
+      "url": "https://etherscan.io/address/0xD8236B57394f90726b26aB25D38CeAC776E1a7C4",
+      "type": "smart_contract",
+      "addedAt": "2026-11-26T18:05:31.542Z",
+      "revision": 0,
+      "description": "ProtocolConfig",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "db_91a67e53-f9da-4448-9350-431162901b7b",
+      "url": "https://etherscan.io/address/0xbBfE1680b4a63ED05f7F80CE330BED7C992A586C",
+      "type": "smart_contract",
+      "addedAt": "2026-11-26T18:05:48.067Z",
+      "revision": 0,
+      "description": "PauserSet",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "db_ff5ef213-7bba-439b-beb1-0d7b4b783422",
+      "url": "https://etherscan.io/address/0xeb5015fF021DB115aCe010f23F55C2591059bBA0",
+      "type": "smart_contract",
+      "addedAt": "2026-11-30T15:14:54.189Z",
+      "revision": 0,
+      "description": "ConfidentialTokenWrappersRegistry and the confidential tokens it returns as valid",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    }
+  ],
+  "assetsBodyV2": "In scope is the implementation each listed host contract proxy and the registry point to at the block of the report's submission. Confidential token wrappers are in scope only on the implementations listed below. PauserSet is not a proxy: its code at the listed address is in scope. The Codebase section links the source of the implementations deployed when this page was last updated. If they differ from what is deployed, the verified code at the listed address, or for a proxy at the implementation it points to, governs. Zama updates the links after each upgrade. Code that is not deployed at the listed addresses, or in the confidential tokens in scope, is out of scope. Reports quote the implementation address they tested.\n\nConfidential token wrappers are not listed one by one as assets. A confidential token is in scope when, at the block of the report's submission, it is registered and valid in the ConfidentialTokenWrappersRegistry (0xeb5015fF021DB115aCe010f23F55C2591059bBA0), so isConfidentialTokenValid returns true for it, and its proxy points to one of these implementations: 0x2ABad2203Eba104b52cf040cCcFA100Df15687F8, 0x35E980f5Fe42BBA64C1ed0332AADACb98faBDDaD, 0xc5fe47d6c6fed00b8407a97c3b76e6758586ecea or 0x84b425c6a3089c5f47b62c85f2ecdc48de1751b8. A token upgraded to any other implementation is out of scope until a program update adds that implementation's address to this list; updating the Codebase links does not add it. Tokens the registry has revoked are out of scope. To report a bug in a confidential token, select the registry as the asset and give the token's address in the report. Tokens on the ConfidentialHooklessWrapper implementation (0x84b425c6a3089c5f47b62c85f2ecdc48de1751b8) are in scope on the same terms; cnOPAL (0xBf8E1DBD6564dccCCB81A23438a92794E129ECFf) is one of them.\n\nOnly the Ethereum mainnet deployments listed as assets, and the confidential tokens in scope through the registry as set out above, are in scope. Deployments on other chains and on testnets are out of scope.\n\nOpenZeppelin runs a separate bug bounty for its libraries, including OpenZeppelin Confidential Contracts: https://immunefi.com/bug-bounty/openzeppelin. The libraries themselves are out of scope for this program. Library code that runs in a contract in scope, such as the ERC-7984 token and wrapper logic in the confidential token wrappers, is in scope, because Zama fixes and upgrades its own deployments. A vulnerability that OpenZeppelin disclosed in a security advisory before the report was submitted is a known issue.",
+  "boostedIntroEvaluating": "",
+  "boostedIntroFinished": "",
+  "boostedIntroLive": "",
+  "boostedIntroStartingIn": "",
+  "boostedLeaderboard": [],
+  "boostedSummaryReport": null,
+  "ecosystem": [
+    "ETH"
+  ],
+  "endDate": null,
+  "evaluationEndDate": null,
+  "features": [
+    "Arbitration",
+    "Subscription Plan: Elite",
+    "Managed Triage: Expert Assessment",
+    "Payout Flow",
+    "Pay to Mediate",
+    "Pay to Submit",
+    "Pay to Mediate - No Free Mediations"
+  ],
+  "hideAssetsInScope": null,
+  "immunefiStandard": true,
+  "inviteOnly": false,
+  "kyc": true,
+  "language": [
+    "Solidity"
+  ],
+  "launchDate": "2026-12-08T12:03:00.000Z",
+  "isPaused": false,
+  "pausedAt": null,
+  "pausedMessage": null,
+  "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/129675-OmGatgnjLZvzyWq_eu8hf.png",
+  "maxBounty": 250000,
+  "outOfScopeAndRules": null,
+  "pocPerTypeAndSeverity": [
+    "smart_contract - critical",
+    "smart_contract - high",
+    "smart_contract - medium",
+    "smart_contract - low"
+  ],
+  "primaryPaymentWallet": "EVM",
+  "prioritizedVulnerabilities": "_blank_",
+  "productType": [
+    "Services"
+  ],
+  "programOverview": "This bug bounty program invites security researchers to find vulnerabilities in the FHEVM host contracts that power Zama Protocol on Ethereum. It also covers the confidential token wrappers, which turn ERC-20 tokens into confidential ERC-7984 tokens and hold the underlying funds, and the registry that lists them. These contracts protect the confidentiality and integrity of encrypted on-chain data for every application built on the protocol. We want to find and fix issues before they can affect users or the funds held in confidential applications.\n\nZama Protocol uses Fully Homomorphic Encryption (FHE), a kind of encryption that lets you compute on data while it stays encrypted. Smart contracts work with encrypted values through handles that point to ciphertexts. The FHE computation itself runs off-chain on coprocessors, and the on-chain contracts record each operation and enforce the rules. Decryption happens only when the access control rules allow it, and it is carried out by a threshold Key Management Service (KMS) built on multi-party computation, so no single party ever holds the full decryption key.\n\nKey features of our technology:\n\n- Confidential smart contracts: balances, transfers, bids, votes and other state stay encrypted on a public blockchain, and the results remain verifiable.\n- Solidity-native: developers use encrypted types and operations directly in Solidity, with no cryptography expertise needed.\n- On-chain access control: the ACL contract decides who can compute on or decrypt each encrypted value, including temporary permissions and delegated user decryption.\n- Verified inputs and outputs: encrypted user inputs are checked against coprocessor signatures, and decryption results are checked against KMS threshold signatures before contracts accept them.\n- Threshold key management: KMS signer sets, thresholds and key/CRS generation are managed on-chain through ProtocolConfig and KMSGeneration, and key rotation is coordinated in epochs.\n- Resource limits: HCULimit caps how much FHE computation each transaction and block can request, which protects the coprocessor network from overload.\n- Composable and multi-chain: confidential applications can call each other like ordinary smart contracts. Ethereum is the canonical host chain, and the protocol also runs on other EVM chains.\n- Upgradeable under governance: the host contracts are UUPS proxies upgraded by the Zama Protocol DAO, except PauserSet, which is not upgradeable. The confidential token wrappers and the registry are UUPS proxies, also upgraded by the Zama Protocol DAO.\n\n\n\n__Program Response SLA__ \nZama defines its own response and resolution SLA's as described below:\n\n| Severity | Acknowledgement + Triage SLA | Resolution + Payment SLA (starting from date ack'd by Zama) |\n|---|---|---|\n| Critical | 2 weeks | 5 weeks |\n| High | 2 weeks | 6 weeks |\n| Medium | 2 weeks | 7 weeks |\n| Low | 2 weeks | 8 weeks |",
+  "programType": [
+    "Smart Contract"
+  ],
+  "project": "Zama",
+  "projectType": [
+    "Blockchain",
+    "Defi"
+  ],
+  "rewardsBody": "__Rewards by scenario__\n\n| Scenario | Impacts | Reward (USD) | With a precondition (USD) |\n|---|---|---|---|\n| Decrypt, or compute on, a value the attacker has no right to | Unauthorized decryption; use of a handle without permission | 250,000 | 100,000 |\n| Forged decryption result or input accepted, wrong computation result, change of signers or keys, or contract takeover | Forged decryption result; forged input; signer, threshold, context or epoch change; key or CRS registration; proxy or ACL takeover; wrong FHE result | 250,000 | 100,000 |\n| Brick the protocol permanently (only an upgrade restores it) | Permanent bricking | 50,000 | 25,000 |\n| Protocol-wide DoS, or temporary freezing of funds held in a wrapper in scope, of 24 hours or more that ends without an upgrade | Protocol-wide DoS or temporary freezing (High) | 10,000 | 5,000 |\n| Any other High impact with no funds at risk | Other High impacts | 25,000 | 10,000 |\n\nThe \"Reward\" column applies when the attack needs nothing from the victim beyond normal use, as defined below. The \"With a precondition\" column applies when the attack also needs an uncommon but legitimate action by the victim, a delegation or permission the victim would not grant in normal use, a protocol state that only follows a routine or expected admin operation (for example, collecting fees), or up to one fewer than the threshold of KMS nodes or coprocessors acting maliciously. Attacks that need the threshold or more are out of scope. The same conditions apply to funds impacts: with a precondition, a funds impact pays 10% of the funds directly affected, up to USD 100,000 for Critical and USD 10,000 for High.\n\nRewards follow the impact that a runnable PoC demonstrates, using the reward table and the scenario table. Impacts that put funds at risk pay 10% of the funds directly affected, within the range of their severity. The Critical Reward Calculation shown with the reward table (10% of the funds directly affected, from USD 25,000 to USD 250,000) applies only to these funds impacts, and with the limits set in this section: up to USD 100,000 with a precondition, and the permanent bricking row for permanent freezing whose root cause is in a host contract. Every other Critical impact pays the scenario table amount. The amount at risk sets the severity of a funds impact, as shown in the impacts table: USD 250,000 or more for Critical, USD 20,000 to 249,999 for High, and less than USD 20,000 for Medium. A Medium funds impact pays the flat Medium reward. This applies only to loss-of-funds impacts. Funds at risk are the funds the PoC shows can be stolen or permanently frozen. They are counted in underlying tokens at the block of the report's submission and valued in USD at that time using the CoinGecko price of the underlying token; an underlying token with no CoinGecko price, such as a vault share, is valued at the assets it redeems for at that block. Balances are encrypted, so funds at risk are counted from public data at that block. When one run of the attack can reach every holder's balance, they are all the underlying tokens the wrapper holds. Otherwise they are the underlying tokens that public data ties to the holders one run reaches (what they wrapped minus what they unwrapped, or the amount of a pending unwrap), up to all the underlying tokens the wrapper holds. Amounts moved in a local setup, such as the Foundry setup, show how the attack works and do not set the funds at risk. The funds directly affected, in this section and in the Critical reward calculation, are the funds at risk. When one bug reaches several wrappers, for example because they share an implementation, their funds at risk are added up. Repeats of the same attack follow the repeatable-attack rule: the first attack counts in full, and each repeat within 24 hours of the previous one counts with a 50% reduction (the second at 50%, the third at 25%, and so on). Repeats more than 24 hours apart count in full. An attack that reaches one holder per run is a repeated attack: each run counts the funds of the holder it reaches, under this rule. Moving another user's confidential balance counts as theft of funds held in the wrapper. Theft of funds held in a wrapper, and permanent freezing of those funds caused by a bug in a wrapper or the registry, are paid only as funds impacts, at 10% of the funds at risk within the range of their severity, whatever the mechanism: using a handle the attacker has no right to, making a wrapper accept an unverified decryption result, or producing a wrong computation result. These mechanisms are not separate impacts when they happen in a wrapper or the registry. A scenario table amount is paid for such a report only when its PoC also shows an impact of that row other than moving or freezing funds: the attacker decrypting a value they have no right to, or an impact whose root cause is in a host contract, for example a permission the ACL grants because of a bug in the ACL, a wrong result from FHEVMExecutor, or a forged decryption result accepted by KMSVerifier. The report is then paid the higher of that amount and the funds impact. This rule applies before the rule that a report is paid for its highest-reward impact.\n\nImpacts that break confidentiality, integrity, verification or key management, and High impacts with no funds at risk, pay the amounts in the scenario table, whatever the value of the data involved. Learning part of a value counts as decrypting it when the method can be repeated to recover the whole value. Inference from information that is public by design never counts. A partial leak (one bit, a range, an equality check) pays the \"With a precondition\" amount of its row, unless the method can be repeated to recover the whole value. This applies also when the attacker gets the partial leak by computing on a handle they have no right to: the computation is not paid separately.\n\nA precondition lowers the amount, not the severity. Normal use is what a user does to use the protocol as its documentation describes: wrapping, unwrapping and transferring confidential tokens, granting permissions to the applications they use, and requesting decryptions. An uncommon but legitimate action is any other action a user can take through the contracts in scope that does not hand the attacker their funds, keys or permissions. Phishing and other social engineering are out of scope, not downgraded. Attacks that need an admin to collude, to be compromised or to hand a privileged role to the attacker are out of scope. Bugs that no unprivileged caller can reach are not security issues and are not eligible. For this rule, KMS nodes and coprocessors count as unprivileged callers: a bug that needs up to one fewer than the threshold of them to act maliciously is eligible and paid in the \"With a precondition\" column. A wrong revert, view output or event payload that any caller gets is eligible as the Low impact \"A contract fails to deliver what it promises\", unless an honest off-chain component acting on it produces a higher impact; that report is paid at the off-chain result, as set out in the Off-chain components section. Attacks that only reach the attacker's own values, or applications the attacker deploys, are not eligible.\n\nA report is paid once. When its PoC demonstrates more than one impact in scope, it is paid for the one with the highest reward. A permission that lasts longer or reaches further than it should is paid at its High impact, not as an unauthorized decryption or use of a handle without permission: a user-decryption delegation used after it expired or was revoked, a decryption signature accepted after invalidateDecryptionSignaturesBefore, or a transient permission that leaks into a later transaction or to another caller. A permanent brick of the protocol is paid at the permanent bricking row, even when it also freezes funds in the wrappers. Permanent freezing of wrapper funds is paid as a funds impact only when its root cause is in a wrapper or the registry. When its root cause is in a host contract, it is paid at the permanent bricking row (USD 50,000, or USD 25,000 with a precondition), even when the protocol is not bricked; this is the most such a report is paid.\n\nScenarios that this page does not map, including reports where it is unclear which row, impact or definition applies, are paid at Zama's discretion within the reward range of the severity of the impact the PoC demonstrates.\n\nRewards are paid in Confidential USDC (cUSDC, 0xe978F22157048E5DB8E5d07971376e86671672B2) on Ethereum, denominated in USD.",
+  "rewardsPool": 0,
+  "primaryPool": 0,
+  "allStarsPool": 0,
+  "podiumPool": 0,
+  "rewardsToken": "cUSDC",
+  "slug": "zama",
+  "tenPercentEconomicRule": false,
+  "updatedDate": "2026-12-08T12:57:02.125Z",
+  "impactsBody": "__Definitions__\n\n- A permission is any access the ACL records for a handle: persistent, transient, delegated, or public decryption.\n- Protocol-wide means every application using the Ethereum deployment is affected, not one application or one user.\n- Permanent means it can't be undone without an upgrade of a contract in scope.\n- A handle the attacker has no right to is one the ACL never granted them, or one the ACL granted them only because of a bug in a contract in scope, for example a confidential token wrapper that grants the attacker access to another user's balance.\n- Impacts are assessed on the contracts deployed at the listed addresses and on the confidential token wrappers in scope through the registry. Functions that are not in the deployed code are out of scope.\n\n__Proof of concept__\n\n1. Every report needs a runnable PoC. Reports without one are closed.\n2. Run the PoC locally, never on mainnet, a public testnet, or against the live KMS or relayer. Use a fork of Ethereum mainnet, or Zama's Foundry setup (https://github.com/zama-ai/forge-fhevm), which mocks the coprocessors and the KMS. On a fork of Ethereum mainnet, the PoC runs the deployed contracts and prints the version of each host contract it uses (getVersion). If the Foundry setup ships host contract versions other than those deployed, older or newer, a PoC built on it prints the versions it runs and shows that the code it exercises is the same in the version deployed at the listed address. A PoC that deploys wrapper or registry code into it shows that it is the code of the implementation the affected proxy points to.\n3. A fork has no KMS nodes or coprocessors, so nothing on it can produce their signatures. When a PoC on a fork needs them, its test setup may swap the deployed signer keys for mock keys that stand in for the honest nodes. On a fork this is done by impersonating the ACL owner (0xb6d69d5f334d8b97b194617b53c6ab62f8681ef3), which the host contracts check for signer changes. The setup changes only the keys and keeps the deployed number of signers and threshold. The mock keys sign only what honest nodes would, except for up to one fewer than the threshold of them when the attack relies on malicious nodes. This setup reproduces what the honest network does on mainnet and is not part of the attack. It is the only use of a privileged role a PoC may make: a report in which any step of the attack uses the ACL owner, the Protocol DAO, a pauser or any other privileged role is out of scope.\n4. When the impact completes off-chain, show on-chain the state or event an honest off-chain component would act on. For example, the ACL records a permission it should not grant, or verifyDecryptionEIP712KMSSignatures accepts fewer valid signatures than the threshold.\n5. For decryption impacts on a fork of Ethereum mainnet, show the on-chain state or event an honest KMS acts on, as the documentation describes it, for example the ACL recording a permission for the attacker on a handle they have no right to. With the Foundry setup, also show that the value the attacker recovers equals the protected value.\n6. Mock KMS and coprocessor keys are fine for verification bugs: the PoC must show that the contract accepts what it should reject.\n\n__Known issues and audits__\nReports of known issues are not eligible for a reward. An issue is known if Zama knew about it before the report was submitted and can show it, including when a fix exists but is not deployed yet:\n- it is listed in the Known Issues section of this page;\n- it is a finding in an audit report published at https://github.com/zama-ai/security-audits for a contract in scope;\n- OpenZeppelin disclosed it in a security advisory (for example https://github.com/OpenZeppelin/openzeppelin-confidential-contracts/security/advisories); or\n- Zama documented it privately.\n\nZama may keep known issues private for disclosure reasons. When Zama closes a report as a private known issue, it shares with Immunefi a dated record from before the report that shows the exploit and its impact were understood, such as an internal ticket, a pull request, an email or a chat message. Immunefi verifies it. A researcher who disagrees with the closure can request mediation.\n\nA report that shows the exploit still works against a fix that is already deployed at the listed addresses is not a known issue.",
+  "websiteUrl": "https://www.zama.org/",
+  "githubUrl": "https://github.com/zama-ai",
+  "eligibilityCriteria": [
+    "no_ofac_sdn",
+    "no_official_contributor",
+    "no_employee",
+    "no_auditor"
+  ],
+  "responsiblePublicationCategory": "category_3",
+  "description": "Zama Protocol offers on-chain compliant privacy using confidential smart contracts on public blockchains using Fully Homomorphic Encryption (FHE). Contracts compute on encrypted data without ever decrypting it, with decryption secured by a threshold Key Management Service. This program covers the FHEVM host contracts on Ethereum, which enforce access control, input and decryption verification, and key management for the protocol. It also covers the confidential token wrappers registered in the ConfidentialTokenWrappersRegistry on the implementations listed in the Assets section, and the registry itself.",
+  "knownIssues": [],
+  "defaultOutOfScopeBlockchain": null,
+  "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+  "defaultOutOfScopeWebAndApplications": null,
+  "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
+  "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
+  "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
+  "customOutOfScopeInformation": "__Off-chain components__\n\nZama Protocol uses off-chain components: coprocessors, KMS nodes, the relayer and the Gateway chain. They are not in scope.\n\n1. A valid report shows a root cause in an in-scope contract. Reports that need a bug in or a misconfiguration of an off-chain component, or a threshold of KMS nodes or coprocessors acting maliciously, are out of scope.\n2. Off-chain components are assumed to behave as described in the Zama Protocol documentation (https://docs.zama.org/protocol/protocol/overview/kms, https://docs.zama.org/protocol/protocol/overview/coprocessor and https://docs.zama.org/protocol/protocol/overview/gateway), as published when the report is submitted. Reports quote the passage they rely on. Up to one fewer than the threshold of KMS nodes or coprocessors may act maliciously.\n3. A bug in an in-scope contract is in scope even when its impact completes off-chain. For example, the ACL grants a permission it should not, so an honest KMS decrypts a value for an unauthorized address.\n4. For those reports, the PoC does not need to run the off-chain components. It must show, on-chain, the exact state or event an honest off-chain component would act on, and cite the documentation that says how the component acts on it. The PoC runs locally, as set out in the Proof of concept section, never against the live KMS nodes, coprocessors or relayer. Severity follows the off-chain result: for example, a contract bug that leads to an unauthorized decryption is paid at the decryption tier.\n5. Claims about off-chain behaviour that the documentation does not describe are out of scope.\n\n__Out of scope__\n\n- Attacks that need the Protocol DAO, its multisigs, a pauser or any other privileged address to act maliciously, or the threshold or more of KMS nodes or coprocessors to collude. KMS nodes and coprocessors are not privileged addresses for this rule or for the default out-of-scope rule on privileged addresses: attacks that need up to one fewer than the threshold of them to act maliciously are in scope and paid in the \"With a precondition\" column.\n- Applications built on FHEVM, including confidential tokens and token wrappers, unless they are in scope under the Assets section: valid in the registry at the block of the report's submission and on one of the implementations listed there.\n- Griefing: attacks with no gain for the attacker whose only effect is to make other users' transactions fail or cost more, unless they meet an impact listed in scope.\n- A denial of service that lasts only while the attacker keeps paying for gas or spam.\n- Information that is public by design, and anything inferred from it, such as which branch a contract took: handles and what they encode; the caller, operands and results of each FHE operation and the events that record them; ACL grants and delegations; HCU consumption; values marked for public decryption.\n- Behaviour the deployed contracts have on purpose:\n    - permissions granted with allow or allowForDecryption can't be revoked;\n    - a valid decryption proof verifies every time it is submitted, so replay protection is the calling application's job;\n    - proofs from an old KMS context stay valid until governance destroys that context. Proofs without a context follow the current one;\n    - the same input proof can be reused by the same user and contract;\n    - anyone can clear a transaction's transient permissions with cleanTransientStorage;\n    - the deny list only stops a denied account from calling allow, allowForDecryption and allowTransient;\n    - pausing stops permission changes (including creating and revoking user-decryption delegations), FHE operations and input verification, but not decryption verification, signature invalidation or admin actions;\n    - anyone who orders transactions, such as a block producer, can choose which public seed a random request gets, but cannot learn or bias the resulting value.\n- Breaks, issues or any kind of problems of the cryptography itself: TFHE, the zero-knowledge proofs of encrypted inputs, cryptographic primitives and threshold decryption. This program covers the smart contracts in scope, not cryptographic primitives. A listed contract that accepts an invalid proof (a bad signature or threshold check in KMSVerifier or InputVerifier) is in scope.\n- Code not deployed at the listed addresses or in the wrappers in scope: unreleased or undeployed code, mocks, tests and deployment scripts.\n- Known issues, as defined in the Known issues and audits section of this page.",
+  "customProhibitedActivities": [],
+  "impacts": [
+    {
+      "id": 6552,
+      "type": "smart_contract",
+      "severity": "high",
+      "title": "Transient permissions leaking across transactions or callers"
+    },
+    {
+      "id": 6558,
+      "type": "smart_contract",
+      "severity": "low",
+      "title": "A contract fails to deliver what it promises (wrong revert, wrong view output, wrong event payload) without losing value or breaking confidentiality"
+    },
+    {
+      "id": 6554,
+      "type": "smart_contract",
+      "severity": "high",
+      "title": "Bypassing the HCU per-tx, per-depth or per-block limits"
+    },
+    {
+      "id": 6545,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "Registering a key or CRS digest that the KMS quorum didn't produce, or completing or aborting keygen/crsgen without authorization"
+    },
+    {
+      "id": 6559,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "A forged or tampered decryption result accepted by verifyDecryptionEIP712KMSSignatures with fewer valid signatures than the threshold of the KMS context the proof names"
+    },
+    {
+      "id": 6560,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "A forged encrypted input, or one used by another user, contract or chain, accepted by verifyInput without a valid coprocessor signer threshold"
+    },
+    {
+      "id": 6561,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "Any change to KMS or coprocessor signer sets, thresholds, contexts or epochs made without the Protocol DAO or the required signer quorum"
+    },
+    {
+      "id": 6562,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "Unauthorized upgrade, re-initialization or takeover of a proxy or of ACL ownership"
+    },
+    {
+      "id": 6564,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "An in-scope contract bug that makes honest coprocessors compute, or the protocol accept, a result different from the specified FHE operation"
+    },
+    {
+      "id": 6568,
+      "type": "smart_contract",
+      "severity": "high",
+      "title": "Bypassing pause: allow or compute while the ACL is paused, or an unauthorized pause or unpause"
+    },
+    {
+      "id": 6569,
+      "type": "smart_contract",
+      "severity": "high",
+      "title": "Bypassing the deny list: a denied account successfully calls allow, allowForDecryption or allowTransient"
+    },
+    {
+      "id": 6570,
+      "type": "smart_contract",
+      "severity": "high",
+      "title": "Using a user-decryption delegation after it expired or was revoked, or bypassing invalidateDecryptionSignaturesBefore"
+    },
+    {
+      "id": 6571,
+      "type": "smart_contract",
+      "severity": "high",
+      "title": "Signatures from a destroyed KMS context still being accepted"
+    },
+    {
+      "id": 6572,
+      "type": "smart_contract",
+      "severity": "medium",
+      "title": "Making the FHEVM contracts emit FHE operations that were not accounted for by HCULimit without being allowlisted to do so"
+    },
+    {
+      "id": 6573,
+      "type": "smart_contract",
+      "severity": "low",
+      "title": "Unbounded gas consumption"
+    },
+    {
+      "id": 6633,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "Unauthorized decryption or disclosure of a confidential value: getting an off-chain decryption of a handle the attacker has no right to, through public decryption, user decryption or delegation"
+    },
+    {
+      "id": 6634,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "Direct theft or permanent freezing of funds held in a confidential token wrapper in scope, with USD 250,000 or more at risk"
+    },
+    {
+      "id": 6635,
+      "type": "smart_contract",
+      "severity": "high",
+      "title": "Direct theft or permanent freezing of funds held in a confidential token wrapper in scope, with USD 20,000 to 249,999 at risk"
+    },
+    {
+      "id": 6636,
+      "type": "smart_contract",
+      "severity": "medium",
+      "title": "Direct theft or permanent freezing of funds held in a confidential token wrapper in scope, with less than USD 20,000 at risk"
+    },
+    {
+      "id": 6639,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "Using a ciphertext handle the attacker has no right to in FHE computation"
+    },
+    {
+      "id": 6640,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "Permanently bricking the protocol so no decryption, input verification or key/context rotation can succeed again. The root cause must be in a listed contract; a bug in how an application integrates with FHEVM is out of scope, even if it locks that application's funds. Permanent means it can't be undone without an upgrade of a contract in scope"
+    },
+    {
+      "id": 6642,
+      "type": "smart_contract",
+      "severity": "high",
+      "title": "Temporary freezing of funds held in a confidential token wrapper in scope, or a protocol-wide DoS of decryption or input verification, lasting 24 hours or more, caused by a logic bug that keeps it down with no further spending by the attacker and that ends without a contract upgrade. An authorized pause is not a DoS"
+    }
+  ],
+  "rewards": [
+    {
+      "id": 54237,
+      "primacy": null,
+      "severity": "critical",
+      "assetType": "smart_contract",
+      "maxReward": 250000,
+      "minReward": 25000,
+      "rewardModel": "range",
+      "rewardCalculationPercentage": 10
+    },
+    {
+      "id": 54238,
+      "primacy": null,
+      "severity": "high",
+      "assetType": "smart_contract",
+      "maxReward": 25000,
+      "minReward": 2000,
+      "rewardModel": "range"
+    },
+    {
+      "id": 54239,
+      "primacy": null,
+      "severity": "medium",
+      "assetType": "smart_contract",
+      "maxReward": 2000,
+      "minReward": 1000,
+      "fixedReward": 2000,
+      "rewardModel": "fixed"
+    },
+    {
+      "id": 54240,
+      "primacy": null,
+      "severity": "low",
+      "assetType": "smart_contract",
+      "fixedReward": 1000,
+      "rewardModel": "fixed"
+    }
+  ],
+  "audits": []
+}
