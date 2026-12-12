@@ -381,6 +381,20 @@
       "description": "When someone creates a motion, its snapshot block is set to the current block.number. While, theoretically, it's totally correct and reasonable, there is a possibility to take a flashloan of the Lido governance token (LDO) and object the motion multiple times from different accounts until the objection threshold is reached.",
       "lastUpdatedAt": "2026-05-30T07:15:44.605Z",
       "relatedImpactInScope": "smart_contract"
+    },
+    {
+      "id": 1626,
+      "link": "https://github.com/lidofinance/lido-improvement-proposals/blob/31e557599413804f582804d6a46ceaca029c1c22/LIPS/lip-30.md#62-spam-attack-on-tw-limits-trying-to-censorship-usefull-twr",
+      "description": "The Triggerable Withdrawals Gateway counts each accepted exit request against a shared quota. A later request for the same validator consumes another unit. When the quota runs out, other execution-layer exit requests must wait until capacity becomes available.",
+      "lastUpdatedAt": "2026-12-12T12:13:24.112Z",
+      "relatedImpactInScope": "smart_contract"
+    },
+    {
+      "id": 1627,
+      "link": "https://github.com/lidofinance/core/issues/1953#issuecomment-5477564932",
+      "description": "A voluntary stVault disconnection requires full payment of Lido fees through the last oracle report applied to the vault. Lido does not charge fees for the reporting period in which the disconnection completes.",
+      "lastUpdatedAt": "2026-12-12T12:15:01.547Z",
+      "relatedImpactInScope": "smart_contract"
     }
   ],
   "defaultOutOfScopeBlockchain": null,
