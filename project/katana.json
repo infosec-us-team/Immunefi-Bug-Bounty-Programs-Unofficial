@@ -275,7 +275,7 @@
   ],
   "project": "Katana",
   "projectType": [],
-  "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on the [Immunefi Vulnerability Severity Classification System V2.3. ](https://immunefi.com/immunefi-vulnerability-severity-classification-system-v2-3/)\n\n__Reward Calculation for Critical Level Reports__\n\nFor critical smart contract bugs, the reward amount is 10% of the funds directly affected up to a maximum of **USD 80 000**. The calculation of the amount of funds at risk is based on the time and date the bug report is submitted. However, a minimum reward of **USD 20 000** is to be rewarded in order to incentivize security researchers against withholding a critical bug report.\n\n__Repeatable Attack Limitations__\n\n- If the smart contract where the vulnerability exists can be upgraded or paused, only the initial attack will be considered for a reward. \n- The amount of funds at risk will be calculated with the impact of the first attack being at **100%** and then a reduction of **25%** from the amount of the first attack for every **[300 blocks]** the attack needs for subsequent attacks from the first attack, rounded down. \n\n__Reward Calculation for High Level Reports__\n\nHigh vulnerabilities concerning theft/permanent freezing of unclaimed yield/royalties are rewarded within a range of **USD 3 000 to USD 15 000** with the reward calculated based on **100%** of the funds at risk, though capped at the maximum high reward\nIn the event of temporary freezing, the reward doubles from the full frozen value for every additional 24h that the funds are temporarily frozen, up until a max cap of the high reward. \n\n__Reward Payment Terms__\n\nPayouts are handled by the Katana team directly and are denominated in USD. However, payments are done in USDC on Ethereum.\n\nThe calculation of the net amount rewarded is based on the average price between CoinMarketCap.com and CoinGecko.com at the time the bug report was submitted. No adjustments are made based on liquidity availability.",
+  "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on the [Immunefi Vulnerability Severity Classification System V2.3. ](https://immunefi.com/immunefi-vulnerability-severity-classification-system-v2-3/)\n\n__Reward Calculation for Critical Level Reports__\n\nFor critical smart contract bugs, the reward amount is 10% of the funds directly affected up to a maximum of **USD 80 000**. The calculation of the amount of funds at risk is based on the time and date the bug report is submitted. However, a minimum reward of **USD 20 000** is to be rewarded in order to incentivize security researchers against withholding a critical bug report.\n\n__Repeatable Attack Limitations__\n\n- If the smart contract where the vulnerability exists can be upgraded or paused, only the initial attack will be considered for a reward. \n- The amount of funds at risk will be calculated with the impact of the first attack being at **100%** and then a reduction of **50%** from the amount of the first attack for every **2 hours** the attack needs for subsequent attacks from the first attack, rounded down. \n\n__Reward Calculation for High Level Reports__\n\nHigh vulnerabilities concerning theft/permanent freezing of unclaimed yield/royalties are rewarded within a range of **USD 3 000 to USD 15 000** with the reward calculated based on **100%** of the funds at risk, though capped at the maximum high reward\nIn the event of temporary freezing, 10% of frozen funds for the first 24 hours, doubling every additional 24 hours up to the high maximum; freezes below $1,000 or 24 hours are out of scope.\n\n__Reward Payment Terms__\n\nPayouts are handled by the Katana team directly and are denominated in USD. However, payments are done in USDC on Ethereum.\n\nThe calculation of the net amount rewarded is based on the average price between CoinMarketCap.com and CoinGecko.com at the time the bug report was submitted. No adjustments are made based on liquidity availability.",
   "rewardsPool": 0,
   "primaryPool": 0,
   "allStarsPool": 0,
@@ -283,7 +283,7 @@
   "rewardsToken": "USDC",
   "slug": "katana",
   "tenPercentEconomicRule": false,
-  "updatedDate": "2026-12-04T13:58:15.388Z",
+  "updatedDate": "2026-12-14T07:39:18.516Z",
   "impactsBody": null,
   "websiteUrl": "https://katana.network/",
   "githubUrl": "https://github.com/katana-network",
@@ -395,7 +395,7 @@
   ],
   "rewards": [
     {
-      "id": 54148,
+      "id": 54331,
       "primacy": null,
       "severity": "critical",
       "assetType": "smart_contract",
@@ -405,7 +405,7 @@
       "rewardCalculationPercentage": 10
     },
     {
-      "id": 54149,
+      "id": 54332,
       "primacy": null,
       "severity": "high",
       "assetType": "smart_contract",
@@ -414,7 +414,7 @@
       "rewardModel": "range"
     },
     {
-      "id": 54150,
+      "id": 54333,
       "primacy": null,
       "severity": "medium",
       "assetType": "smart_contract",
@@ -422,7 +422,7 @@
       "rewardModel": "fixed"
     },
     {
-      "id": 54151,
+      "id": 54334,
       "primacy": null,
       "severity": "low",
       "assetType": "smart_contract",
