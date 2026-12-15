@@ -2617,6 +2617,13 @@
       "description": "Swap Occurs Without Market Update (M-04 finding in the Guardian report)",
       "lastUpdatedAt": "2026-09-14T03:11:13.946Z",
       "relatedImpactInScope": "smart_contract"
+    },
+    {
+      "id": 1636,
+      "link": "https://github.com/gmx-io/gmx-interface/commit/ee8d7de55f81466b9323ef9f8295ca0b1847a853",
+      "description": "Editing the size of a TP/SL order that stores a collateral withdrawal (for example, one created with Keep leverage) changes only the size, because updateOrder cannot change initialCollateralDeltaAmount. The order keeps the withdrawal sized for the original close, which can leave the remaining position at a higher leverage than expected, and the Order Editor did not show this.",
+      "lastUpdatedAt": "2026-12-15T16:27:07.931Z",
+      "relatedImpactInScope": "websites_and_applications"
     }
   ],
   "defaultOutOfScopeBlockchain": null,
