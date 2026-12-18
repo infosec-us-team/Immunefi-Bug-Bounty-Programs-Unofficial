@@ -176,17 +176,17 @@
       "type": "smart_contract",
       "addedAt": "2023-12-04T13:07:45.543Z",
       "revision": 0,
-      "description": null,
+      "description": "AAVE.e",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
     {
       "id": "6xnlVXQjtTW4z6FDrJyJet",
-      "url": "https://github.com/ava-labs/avalanchego",
+      "url": "https://github.com/ava-labs/avalanchego/tree/v1.15.4",
       "type": "blockchain_dlt",
       "addedAt": "2023-12-04T13:06:09.121Z",
       "revision": 0,
-      "description": " AvalancheGo",
+      "description": "AvalancheGo, including vms/evm and graft/coreth (C-Chain) and graft/subnet-evm. Release v1.15.4",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
@@ -196,7 +196,7 @@
       "type": "smart_contract",
       "addedAt": "2023-12-04T13:14:42.648Z",
       "revision": 0,
-      "description": " ZRX.e",
+      "description": "ZRX.e",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
@@ -222,11 +222,11 @@
     },
     {
       "id": "7rj46oO8zhV0cjm0bXrntM",
-      "url": "https://github.com/ava-labs/libevm",
+      "url": "https://github.com/ava-labs/libevm/tree/a335c2ecf4df9fbd8460ae09c615860a27504c40",
       "type": "blockchain_dlt",
       "addedAt": "2025-12-08T08:06:46.385Z",
       "revision": 0,
-      "description": "libevm",
+      "description": "libevm. Commit a335c2ecf4df, the version AvalancheGo v1.15.4 uses",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
@@ -236,7 +236,7 @@
       "type": "smart_contract",
       "addedAt": "2023-12-04T13:07:29.210Z",
       "revision": 0,
-      "description": "1inch.e",
+      "description": "1INCH.e",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
@@ -272,16 +272,16 @@
     },
     {
       "id": "99882",
-      "url": "https://github.com/ava-labs/icm-services/tree/main/icm-contracts",
+      "url": "https://github.com/ava-labs/icm-services/tree/validator-manager-v2.1.0/contracts",
       "type": "smart_contract",
       "addedAt": "2026-06-01T17:26:44.535Z",
       "revision": 0,
-      "description": "ICM Contracts",
+      "description": "ICM contracts: Validator Manager, Teleporter and ICTT. Release validator-manager-v2.1.0",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     }
   ],
-  "assetsBodyV2": "Ava Labs’s codebase can be found at [https://github.com/ava-labs](https://github.com/ava-labs). Documentation and further resources can be found on [https://docs.avax.network/](https://docs.avax.network/). For details on standing up a local test network, sees [https://docs.avax.network/tooling/network-runner](https://docs.avax.network/tooling/network-runner).\n\n**libevm and avalanchego/graft**\n- If a bug is publicly disclosed in [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum), that bug is considered out-of-scope in this program.\n- The following issues are considered out of scope:\n    - Network-level Denial-of-Service (TCP/IP/P2P)\n    - Misconfigurations of AvalancheGo nodes currently running on the Avalanche Network\n    - Denial-of-Service, OOM, or panic on any API exposed by AvalancheGo\n    - Any usage of the node's HTTP API through intended mediums. Intended mediums include usage:\n        - requiring direct machine access\n        - through explicitly opened RPC ports\n        - This includes the ability to send HTTP requests that cause node panics, OOMs, increased disk usage, or causing the node to become unhealthy.\n    - Consensus liveness failure requiring network control.\n    - Ex: BGP hijacking attacks\n    - Preventing a node from properly connecting to the P2P network due to brute force networking DoS vectors.\n    - Ex: Syn attacking a specific node with a botnet.\n    - Unintended node behavior caused by local disk failures.\n    - Unintended node behavior caused by unusual node configuration deviating from best practices for node configurations\n    - Compile time or runtime errors due to using unsupported hardware or operating systems.\n    - Inability to automatically perform NAT-hole punching on specific router hardware.\n\nEven if a bug is considered out-of-scope but you feel it should be disclosed privately, we appreciate any and all informational disclosures through this portal. Thanks for your responsible disclosure! \n\nBlockchain/DLT - ICM Services: Excluding tests",
+  "assetsBodyV2": "In scope is the version listed for each asset.\n\n- For AvalancheGo, that includes the C-Chain code in vms/evm and graft/coreth, and the Subnet-EVM code in graft/subnet-evm. Ava Labs updates the pinned release when a new AvalancheGo release activates on mainnet.\n- Code that is only on master, in releases not listed here, in tests, mocks, examples or scripts is out of scope.\n- ICM contracts are in scope only at the release tags listed.\n- Smart contracts that third parties deploy on Avalanche are out of scope. Only the contracts listed here are covered.",
   "boostedIntroEvaluating": "",
   "boostedIntroFinished": "",
   "boostedIntroLive": "",
@@ -296,7 +296,8 @@
     "Pay to Mediate",
     "Pay to Submit",
     "Pay to Mediate - No Free Mediations",
-    "Payout Flow"
+    "Payout Flow",
+    "Managed Triage: Expert Assessment"
   ],
   "hideAssetsInScope": null,
   "immunefiStandard": true,
@@ -308,7 +309,7 @@
   "pausedAt": "2026-10-07T08:14:03.843Z",
   "pausedMessage": "Paused while working on a policy update",
   "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/5fRxILLIATvLUm99ia2pOU.png",
-  "maxBounty": 100000,
+  "maxBounty": 30000,
   "outOfScopeAndRules": ".",
   "pocPerTypeAndSeverity": [
     "blockchain_dlt - critical",
@@ -325,24 +326,24 @@
     "L1",
     "Services"
   ],
-  "programOverview": "Ava Labs __Avalanche Protocol__\n\nAva Labs makes it simple to deploy high-performance solutions for Web3, led by innovations on Avalanche. The company was founded by Cornell computer scientists, who partnered with Wall Street veterans and early Web3 leaders to execute a promising vision for redefining the way people build and use open, permissionless networks. Ava Labs is redefining the way people create value with Web3.\n\nFor more information about Ava Labs, please visit [https://www.avalabs.org/](https://www.avalabs.org/)\n\nAva Labs provides rewards in __USDC__ and locked __AVAX__, denominated in __USD__. For more details about the payment process, please view the Rewards by Threat Level section further below. \n\n__KYC Requirement__\n\nAva Labs will be requesting KYC information in order to pay for successful bug submissions. The following information will be required:\n\n  - Full name \n  - Date of birth\n  - Proof of address (either a redacted bank statement with address or a recent utility bill)\n  - Copy of Passport or other Government issued ID\n\n\n__Primacy of Impact vs Primacy of Rules__\n\nAva Labs adheres to the Primacy of Rules, which means that the whole bug bounty program is run strictly under the terms stated in this page.\n\n__Proof of Concept (PoC) Requirements__\n\nA PoC, demonstrating the bug's impact, is required for this program and has to comply with the [Immunefi PoC Guidelines and Rules](https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules).\n\n__Previous Audits__\n\nAva Labs’s completed audit reports can be found in the following link:\n\n  - [https://github.com/ava-labs/audits](https://github.com/ava-labs/audits)\n\n\n__Immunefi Standard Badge__\n\nBy adhering to Immunefi’s best practice recommendations, Ava Labs has satisfied the requirements for the [Immunefi Standard Badge](https://immunefisupport.zendesk.com/hc/en-us/articles/15006865432209).",
+  "programOverview": "Avalanche is a smart contract platform built on the Avalanche consensus protocol. Its Primary Network runs three chains: the P-Chain, which coordinates validators and Avalanche L1s; the X-Chain, which creates and exchanges assets; and the C-Chain, which runs the Ethereum Virtual Machine. AvalancheGo is the node software that runs them all.\n\nThis program covers:\n\n- AvalancheGo, including its C-Chain and Subnet-EVM execution code;\n- libevm, the go-ethereum fork that AvalancheGo builds on;\n- the ICM contracts that L1s use to send messages and tokens to each other and to manage their validators;\n- the Avalanche Bridge token contracts on the C-Chain.\n\nWe want to find bugs that:\n\n- halt or split the network;\n- let anyone take or freeze funds;\n- expose a node's staking keys;\n- let a peer without stake obtain the resources or influence that only stake should buy.\n\nResearchers should focus on:\n\n- consensus and block production (Snowman and ProposerVM);\n- P2P message handling and its throttling;\n- P-Chain validator and L1 management;\n- the C-Chain EVM;\n- Warp and ICM messaging.\n\n__KYC Requirement__\n\nAva Labs runs its own KYC before paying a reward. It asks for:\n\n- your full name;\n- your date of birth;\n- proof of address (a redacted bank statement or a recent utility bill);\n- a copy of your passport or other government ID.\n\n__Primacy of Rules__\n\nThis program runs under Primacy of Rules. Only the assets and impacts listed on this page are in scope.\n\n__Proof of Concept (PoC)__\n\nEvery report needs a proof of concept that meets the proof of concept requirements in the Impacts in Scope section and [Immunefi's PoC Guidelines and Rules](https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules).\n\n__Responsible Publication__\n\nThis program follows Category 3 of Immunefi's Responsible Publication Policy. You may not publish anything about a report without Ava Labs' written approval in the report thread.\n\n__Audits__\n\nAva Labs' audit reports are at [https://github.com/ava-labs/audits](https://github.com/ava-labs/audits).",
   "programType": [
     "Smart Contract",
     "Blockchain/DLT"
   ],
   "project": "Ava Labs Avalanche",
   "projectType": [],
-  "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on the [Immunefi Vulnerability Severity Classification System V2.3](https://immunefi.com/immunefi-vulnerability-severity-classification-system-v2-3/). \n\nFor critical Blockchain/DLT bugs, the reward amount is 10% of the funds directly affected, capped at the maximum critical reward USD $100,000.\nFor critical Blockchain/DLT bugs with a non-funds-at risk impact, the reward will be paid out as follows: \n\n  - Network not being able to confirm new transactions (total network shutdown)\nUSD $100,000\n  - Unintended permanent chain split requiring hard fork (network partition requiring hard fork)\nUSD $100,000\n  - Permanent freezing of funds (fix requires hardfork)\nUSD $100,000\n\nFor high Blockchain/DLT non-funds-at risk impacts, the reward will be paid out as follows: \n\n  - Causing network processing nodes to process transactions from the mempool beyond set parameters\nUSD $5,000\n\nFor critical smart contract bugs, the reward amount is 10% of the funds directly affected up to a maximum of USD 100 000. The calculation of the amount of funds at risk is based on the time and date the bug report is submitted. However, a minimum reward of USD 10 000 is to be rewarded in order to incentivize security researchers against withholding a critical bug report.\n\nNOTE: Smart contracts deployed by third-parties on Avalanche are EXPLICITLY OUT OF SCOPE. This bug bounty ONLY includes the smart contracts listed as in scope below.\n\n__Repeatable Attack Limitations__\n\n  - If the smart contract where the vulnerability exists can be upgraded or paused, only the initial attacks within the first hour will be considered for a reward. This is because the project can mitigate the risk of further exploitation by upgrading or pausing the component where the vulnerability exists. The reward amount will depend on the severity of the impact and the funds at risk. \n\n  - For critical repeatable attacks on smart contracts that cannot be upgraded or paused, the project will consider the cumulative impact of the repeatable attacks for a reward. This is because the project cannot prevent the attacker from repeatedly exploiting the vulnerability until all funds are drained and/or other irreversible damage is done. Therefore, this warrants a reward equivalent to 10% of funds at risk, capped at the maximum critical reward. \n\n__Reward Calculation for High Level Reports__\n\n  - High vulnerabilities concerning theft/permanent freezing of unclaimed yield/royalties are considered at the full amount of funds at risk, capped at the maximum high reward. This is to incentivize security researchers to uncover and responsibly disclose vulnerabilities that may have not have significant monetary value today, but could still be damaging to the project if it goes unaddressed.   \n\n  - In the event of temporary freezing, the reward increases at a multiplier of two from the full frozen value for every additional 24h that the funds are temporarily frozen, up until a max cap of the high reward. This is because as the duration of the freezing lenghents, the potential for greater damage and subsequent reputational harm intensifies. Thus, by increasing the reward proportionally with the frozen duration, the project ensures stronger incentives for bug disclosure of this nature.    \n\n__Reward Payment Terms__\n\nPayouts are handled by the __Ava Labs__ team directly and are denominated in __USD__.\n\nPlease note: In cases where the size of the reward exceeds an equivalent of 10 000 USD, Ava Labs is entitled to make the payment in one-year locked AVAX at the rate calculated based on the VWAP of AVAX during 90 calendar days preceding the date of the respective validated report.",
+  "rewardsBody": "__Rewards by impact (Blockchain/DLT)__\n\nEach impact is listed at its highest severity. Where a downgrade condition applies, the lower amount or severity replaces the listed one.\n\n| Impact | Severity | Reward and downgrade conditions |\n| --- | --- | --- |\n| Ability to exfiltrate a node's staking keys (TLS or BLS) without direct machine access | Critical | USD 30,000 |\n| Direct loss of funds | Critical | 10% of the funds directly affected, minimum USD 10,000, maximum USD 30,000 |\n| Permanent freezing of funds (fix requires hardfork) | Critical | 10% of the funds directly affected, minimum USD 10,000, maximum USD 30,000 |\n| Unintended permanent chain split requiring hard fork (network partition requiring hard fork) | Critical | USD 30,000 |\n| Network not being able to confirm new transactions (total network shutdown) | Critical | USD 30,000 when the shutdown spreads on its own and recovery requires a patch or network upgrade. Downgrade conditions: USD 20,000 when the attacker must target nodes one by one and recovery requires a patch or network upgrade; USD 15,000 when nodes recover on their own but the attacker keeps the network down by repeating the attack; USD 10,000 when a single attacker action halts the network, nodes recover on their own, and the attack cannot be repeated |\n| A peer without stake obtains resources reserved for validators, or exceeds the aggregate caps on non-validator peers | High | USD 5,000 to 10,000 |\n| Sustained degradation of consensus on a Primary Network validator that remains online | High | USD 5,000 to 10,000 |\n| Influence over block production, timing or proposer selection of at least 5 times one's stake share | High | USD 5,000 to 10,000. Downgrade conditions: from 2 to under 5 times one's stake share, Low (USD 1,000); under 2 times, informational with no reward |\n| Unintended chain split (network partition) | High | USD 5,000 to 10,000 |\n| Causing network processing nodes to process transactions from the mempool beyond set parameters | High | USD 5,000 |\n| Ability to display arbitrary logs to users | Medium | USD 5,000 |\n| A bug in the respective layer 1 network code that results in unintended smart contract behavior with no concrete funds at direct risk | Medium | USD 5,000 |\n| Shutdown of a target or set of target nodes without brute force actions, but does not shut down the network | Medium | USD 5,000 |\n| Modification of transaction fees outside of design parameters | Low | USD 1,000 |\n\n__How rewards are calculated__\n\n- **Funds at risk.**\n  - Critical impacts that put funds at risk pay 10% of the funds directly affected, with a minimum of USD 10,000 and a maximum of USD 30,000. This covers direct loss and permanent freezing on Blockchain/DLT assets, and theft, permanent freezing and insolvency on smart contracts.\n  - The funds are valued at the time the report is submitted.\n  - A report needs at least USD 100,000 of funds directly affected to be paid as Critical. Below that, it is paid as High: 10% of the funds directly affected, with a minimum of USD 5,000 and a maximum of USD 10,000.\n  - Example: a bug that can take USD 250,000 pays USD 25,000; one that can take USD 60,000 is paid as High, USD 6,000.\n  - The minimum exists so that a researcher has no reason to hold a Critical bug until more funds are at risk. It is paid even when the funds affected are low, as long as they meet the threshold above.\n- **Impacts with no funds at risk.** They pay the amounts in the table above.\n- **Temporary freezing of funds (smart contracts).**\n  - The reward is 10% of the frozen funds for the first 24 hours, and doubles for every additional 24 hours the funds stay frozen (20% at 48 hours, 40% at 72 hours).\n  - The frozen value is calculated at the time the report is submitted.\n  - The reward is never below USD 5,000 and never above USD 10,000.\n- **Repeatable attacks.**\n  - If the smart contract where the vulnerability exists can be upgraded or paused, the funds at risk count the first attack at 100%, then 25% less for every 24 hours each later attack needs after the first, rounded down.\n  - For a contract that cannot be upgraded or paused, the cumulative impact of the repeated attacks counts, up to the Critical maximum.\n- **Payment.**\n  - Ava Labs pays rewards directly, in USDC on Ethereum or the Avalanche C-Chain, after the KYC described in the Program Overview.\n  - Rewards are denominated in USD.",
   "rewardsPool": 0,
   "primaryPool": 0,
   "allStarsPool": 0,
   "podiumPool": 0,
-  "rewardsToken": "AVAX",
+  "rewardsToken": "USDC",
   "slug": "avalanche",
   "tenPercentEconomicRule": false,
-  "updatedDate": "2026-11-24T12:22:41.374Z",
-  "impactsBody": "**Expected resource-intensive operations including but not limited to:**\n- Node synchronization after being offline or behind on block height\n- Initial blockchain sync or historical data loading\n- Large database migrations or reindexing operations\n- Batch processing of accumulated transactions or events\n\n**Valid DoS vulnerabilities must demonstrate:**\n- An exploitable vulnerability beyond normal resource consumption\n- Malicious input or actions that cause disproportionate resource usage\n- A realistic attack scenario that differs from standard operational load\n- Impact that prevents legitimate users from accessing the service beyond expected operational delays\n- Disproportionate resource consumption relative to the cost paid (e.g., spending $1 in gas to cause $1000 in computational cost)",
-  "websiteUrl": null,
+  "updatedDate": "2026-12-17T16:40:11.836Z",
+  "impactsBody": "Only the assets and impacts listed on this page are in scope.\n\n## Definitions\n\n- **Default node.** An AvalancheGo node built from the pinned in-scope release and run with mainnet defaults, plus only the reference overrides listed under \"Test network for network-level impacts\" below. Any other flag or setting makes it a non-default node.\n- **Safeguards.** The protections enabled on a default node:\n  - the inbound message throttler and its per-peer message buffer;\n  - bandwidth and message-count limits;\n  - per-peer CPU metering, which covers decompression and the message handler;\n  - the CPU targeter;\n  - the decoder memory and concurrency limits;\n  - sybil protection;\n  - the P-Chain limits described in EXP-4 in the Out of Scope section.\n- **Sybil attack.** An attack whose impact does not occur with a single peer identity, whatever the number of identities the proof of concept uses. Exceeding the aggregate caps on non-validator peers is not a Sybil attack under this definition, because those caps exist to bound many identities together.\n- **Network-level impacts.**\n  - Total network shutdown.\n  - Shutdown of a target or set of target nodes.\n  - Sustained degradation of consensus.\n  - A peer without stake obtaining resources reserved for validators.\n  - Influence over block production beyond one's stake share.\n  - Processing mempool transactions beyond set parameters.\n- **Sustained.** An effect that lasts for at least 15 minutes while the load profile of the test network runs.\n- **Recover on their own.** A node recovers on its own when it resumes normal operation after a restart by its operator, with no change to code or configuration.\n- **Funds directly affected.** The value an attacker can take or freeze with the reported bug, at the time the report is submitted.\n\n## How impacts are assessed\n\n- **IMP-1. Delays that consensus recovers from.** A delay that consensus recovers from without intervention is not permanent freezing of funds or a chain split. For example, when validators disagree on the timing of a transaction, ProposerVM rotates to a new proposer and the transaction becomes valid once its time window passes.\n- **IMP-2. Measured end effect.**\n  - A report on a network-level impact must measure its end effect at the observer node of the test network described below, using one of these measures:\n    - which nodes shut down, and whether they recover on their own;\n    - the period without confirmed transactions;\n    - the votes and blocks a validator misses;\n    - the resources or blocks obtained, compared with the stake share;\n    - the mempool processing beyond the set parameter.\n  - The effect is compared with the same network running the same load profile without the attack.\n  - Resource use disproportionate to what the attacker sends is required, but it is not enough on its own. A transient peak, a message ordering or a per-message amplification ratio is not an end effect.\n- **IMP-3. Degradation of consensus.** A validator's consensus is degraded when, compared with the same network without the attack, it misses votes or blocks it would otherwise produce, for a sustained period.\n- For impacts involving total network shutdown, this requires that a single attack keep the network down without an automatic restart bringing it back.\n\n## Known issues and audits\n\nTo close a report as a known issue, Ava Labs needs evidence that the issue was documented before the report arrived. Both routes can be used:\n\n- **Public list.** Each entry has a link (audit report, GitHub issue or documentation), the asset and the date of discovery.\n- **Private known issues.** Shared with Immunefi privately, or added in the Immunefi dashboard before the report arrives. Researchers don't see them.\n\nAudits: [https://github.com/ava-labs/audits](https://github.com/ava-labs/audits). Unfixed findings in a published audit report count as known issues, even when they are not on the public list.\n\n## Proof of concept requirements\n\nEvery report needs a proof of concept, in addition to Immunefi's general PoC guidelines. Reports on network-level impacts must also run on the test network described below.\n\n### All reports\n\n- **POC-1. Real code, no mocks.** The proof of concept must call the real in-scope code. Tests that replace in-scope components with mocks or stubs, and calculations that never call project code, do not prove an impact. For ICM contracts, use the tagged release or the deployed contracts.\n- **POC-2. Starting state reachable on mainnet.**\n  - The starting state must be reachable on current mainnet by an unprivileged actor using valid transactions, and the report must describe the steps that reach it.\n  - States that the protocol's rules make unreachable are not accepted. Examples: a path that no longer exists after a network upgrade; a value the protocol guarantees is non-zero; honest nodes that are already split at one block height.\n- **POC-3. Unmodified code.**\n  - AvalancheGo proofs of concept must run unmodified code from the pinned in-scope release on default nodes, with every safeguard enabled.\n  - Observation-only additions, such as extra metrics, are allowed when the report lists each one. Debug or trace log levels are not.\n  - Any change that alters behavior, such as removing a throttler, using a harness without the safeguards or changing a constant, makes the proof of concept invalid.\n  - State the release, the commit hash, the flags used and every change made.\n- **POC-4. Runnable code.** The proof of concept must be runnable code with exact commands. A prose description of test changes is not accepted.\n- **POC-5. Local testing only.** Never test on mainnet or a public testnet. Use a local network or a local fork.\n\n### Test network for network-level impacts\n\n- At least 11 validators, 1 attacker node and 1 observer node (a non-validating RPC node).\n- One AvalancheGo instance per machine or Kubernetes node. No two in-scope nodes share a host, and no node peers over loopback.\n- Each validator has at least 4 cores, 16 GB of memory and an SSD, the documented Primary Network low-stake minimum, enforced by VM size or Kubernetes resource limits. The attacker node may be larger, and the report states its specification.\n- Inter-node latency of 50 ms round trip with 10 ms of jitter, injected with tc netem or an equivalent tool, or nodes spread across at least 3 cloud regions.\n- Settings:\n  - mainnet defaults for the pinned release;\n  - plus only these reference overrides: network ID and genesis; the settings that connect the nodes (bootstrap IPs and IDs, public IP, ports, staking key files); an upgrade file, staking parameters and fee parameters that match mainnet; logging at info level; metrics enabled; and, only for a bug in graft/subnet-evm, the settings to track the L1 and the Subnet-EVM plugin built from the same release;\n  - not allowed: proposervm-min-block-delay=0s, proposervm-use-current-height, debug or trace log levels, disabled sybil protection, the admin API, and any throttler override.\n- A load profile running for the whole test:\n  - C-Chain transfers and contract calls at 40 transactions per second, using tests/load;\n  - P-Chain and X-Chain transactions at 5 transactions per second, from the Antithesis workload generator.\n- The attacker node acts as an unprivileged peer, and reaches validators only the way any peer can on mainnet. POC-3 does not apply to it: the attacker node can run modified code. Where the attack needs stake, as in influence over block production, it is a validator, and the report states its stake share.\n- Where an impact requires a sustained effect, the test runs long enough to show it, as defined under \"Definitions\" above.",
+  "websiteUrl": "https://www.avalabs.org/",
   "githubUrl": null,
   "eligibilityCriteria": [
     "no_ofac_sdn",
@@ -351,90 +352,22 @@
     "no_auditor"
   ],
   "responsiblePublicationCategory": "category_3",
-  "description": "Ava Labs makes it simple to deploy high-performance solutions for Web3, led by innovations on Avalanche. The company was founded by Cornell computer scientists, who partnered with Wall Street veterans and early Web3 leaders to execute a promising vision for redefining the way people build and use open, permissionless networks.",
-  "knownIssues": [
-    {
-      "id": 1354,
-      "link": "https://github.com/ava-labs/avalanchego-internal/pull/2964",
-      "description": "The Diff.Apply Ordering issue is known from #71513 we have a PR for the fix of this in the works since April 1st",
-      "lastUpdatedAt": "2026-06-23T00:54:23.277Z",
-      "relatedImpactInScope": "blockchain_dlt"
-    }
-  ],
+  "description": "Avalanche is a smart contract platform built on the Avalanche consensus protocol. This program covers AvalancheGo, the node software of the Avalanche Primary Network, the libevm library it builds on, the Avalanche Interchain Messaging (ICM) contracts and the Avalanche Bridge token contracts on the C-Chain.",
+  "knownIssues": [],
   "defaultOutOfScopeBlockchain": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
   "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
   "defaultOutOfScopeWebAndApplications": null,
   "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
   "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
   "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
-  "customOutOfScopeInformation": "- If a bug is publicly disclosed (in the repo of an \"asset in scope\" or otherwise), that bug is considered out-of-scope in this program.\n  - If a bug is publicly disclosed in a dependency of any of the \"assets in scope\", that bug is considered out-of-scope in this program.\n\n__Coreth/Subnet-EVM__\n\n- If a bug is publicly disclosed in https://github.com/ethereum/go-ethereum, that bug is considered out-of-scope in this program.\n- If a bug is publicly disclosed in https://github.com/ava-labs/subnet-evm that affects https://github.com/ava-labs/coreth (or vice-versa), that bug is considered out-of-scope in this program.\n\n  - Network-level Denial-of-Service (TCP/IP/P2P)\n  - Misconfigurations of AvalancheGo nodes currently running on the Avalanche Network\n  - Denial-of-Service, OOM, or panic on any API exposed by AvalancheGo\n  - Any usage of the node's HTTP API through intended mediums. Intended mediums include usage:\n    - requiring direct machine access\n    - through explicitly opened RPC ports\n    - This includes the ability to send HTTP requests that cause node panics, OOMs, increased disk usage, or causing the node to become unhealthy.\n  - Consensus liveness failure requiring network control.\n  - Ex: BGP hijacking attacks\n  - Preventing a node from properly connecting to the P2P network due to brute force networking DoS vectors.\n    - Ex: Syn attacking a specific node with a botnet.\n  - Unintended node behavior caused by local disk failures.\n  - Unintended node behavior caused by unusual node configuration deviating from best practices for node configurations\n  - Compile time or runtime errors due to using unsupported hardware or operating systems.\n  - Inability to automatically perform NAT-hole punching on specific router hardware.\n\nEven if a bug is considered out-of-scope but you feel it should be disclosed privately, we appreciate any and all informational disclosures through this portal. Thanks for your responsible disclosure!",
+  "customOutOfScopeInformation": "These rules add to Immunefi's default out-of-scope list.\n\n## Out of scope\n\n- **OOS-1. Network-level floods.**\n  - Network-level denial of service against the P2P layer is out of scope: connection floods, message floods, and any attack that exhausts file descriptors, memory or bandwidth by sending a large volume of traffic.\n  - This includes preventing a node from connecting to the P2P network through brute-force networking attacks, such as a SYN flood from a botnet.\n  - A crash caused by a single malformed message is not a flood. It is assessed against the impacts in scope.\n- **OOS-2. Sybil attacks.** Sybil attacks, as defined in the Impacts in Scope section, are out of scope on every asset. Exceeding the aggregate caps on non-validator peers is assessed under the High impact in scope.\n- **OOS-3. Node APIs.**\n  - Denial of service, OOM or panic on any HTTP or RPC API exposed by AvalancheGo is out of scope. This includes any use of the node's HTTP API through its intended mediums: with direct machine access, or through explicitly opened RPC ports.\n  - It covers HTTP requests that cause a node panic, an OOM, increased disk usage or an unhealthy node.\n  - APIs that are disabled or local-only under mainnet defaults, such as the Warp API and the admin API, are out of scope when an operator enables or exposes them.\n- **OOS-4. Node configuration and operation.** The following are out of scope:\n  - misconfigurations of AvalancheGo nodes running on the Avalanche Network;\n  - impacts that occur only on a non-default node;\n  - a change an operator makes to its own node's configuration after a network upgrade has activated, which affects only that node, even when it then rejects valid blocks;\n  - node behavior caused by local disk failures;\n  - compile-time or runtime errors on unsupported hardware or operating systems;\n  - failure to perform NAT hole punching on specific router hardware.\n- **OOS-5. Control of network infrastructure.** Consensus liveness failures that require control of network infrastructure, such as BGP hijacking, are out of scope.\n- **OOS-6. Disclosed bugs and dependencies.**\n  - A bug publicly disclosed in an asset in scope, or in one of its dependencies, is out of scope.\n  - For Coreth, Subnet-EVM and libevm, this includes bugs publicly disclosed in go-ethereum, and bugs publicly disclosed in Subnet-EVM that affect Coreth, or the reverse.\n  - A vulnerability in a third-party library that has not been publicly disclosed remains in scope when it is reachable through in-scope code and produces a listed impact on a default node.\n- **OOS-7. Features not activated on mainnet.** Code paths for features that are not activated on Avalanche mainnet are out of scope until activation, unless Ava Labs has publicly stated that the code will be activated without further changes.\n- **OOS-8. Example and untagged ICM contracts.**\n  - Contracts that carry the header \"THIS IS AN EXAMPLE CONTRACT THAT USES UN-AUDITED CODE. DO NOT USE THIS CODE IN PRODUCTION\" are out of scope.\n  - ICM contracts are in scope only at the release tags listed in Assets in Scope. Code without a release tag is in scope only if Ava Labs has publicly stated that it will be deployed without further changes.\n- **OOS-9. Other Ava Labs products.**\n  - Only the assets listed in Assets in Scope are covered by this program. Other Ava Labs products and repositories are not, including the Core wallet (browser extension and mobile app) and ava-labs/Simplex.\n  - Report issues in Core and other products to the separate Ava Labs program on Immunefi.\n- **OOS-10. Actors harming only themselves, and privileged roles.**\n  - An attack in which a validator, relayer or genesis allocation holder harms only its own stake, funds or rewards is out of scope. For example, a relayer that sets its own reward address to the zero address.\n  - Attacks that require a privileged role, such as the FeeManager admin, are out of scope under [Immunefi's standard for privileged addresses](https://immunefisupport.zendesk.com/hc/en-us/articles/27383440951313), with two exceptions:\n    - a vulnerability that lets an account without the role obtain it;\n    - a logic error in a privileged function that causes a listed impact.\n  - A value that a privileged function accepts but that crashes the nodes processing it is a logic error.\n- **OOS-11. Losses only the user causes.** Losses that fall only on the user who made the transaction or setup, and that no other party can cause or induce, are out of scope. For example, sending funds to an address whose private key nobody holds.\n- **OOS-12. Delegation risk.** Delegators accept that the validator they delegate to can block its own removal, for example through a reverting owner contract or a reverting refund, and that this delays or prevents the return of their stake. Reports on this mechanism are out of scope.\n- **OOS-13. Proofs of concept below the requirements.** Reports on network-level impacts whose proof of concept does not meet the requirements in the Impacts in Scope section are out of scope.\n- **OOS-14. Third-party contracts.** Smart contracts that third parties deploy on Avalanche are out of scope, including L1s and applications built with the ICM contracts. A vulnerability in a listed ICM contract remains in scope when a third-party deployment exposes it.\n\n## Expected behavior\n\nThe behavior below is expected and is not a vulnerability on its own. A report that shows one of these mechanisms reaching a listed impact, under the PoC requirements in the Impacts in Scope section, remains in scope.\n\n- **EXP-1. Resource-intensive operations.** These are expected resource use:\n  - node synchronization after being offline or behind;\n  - initial blockchain sync or historical data loading;\n  - large database migrations or reindexing;\n  - batch processing of accumulated transactions or events.\n- **EXP-2. P2P message accounting and decompression.**\n  - Each inbound P2P message is charged against per-peer budgets for bandwidth, message count, buffered messages and CPU. Charging a message by its compressed size is expected.\n  - Decompressing, parsing and verifying a highly compressed message within the configured size limits is expected resource use, and its CPU time is charged to the peer that sent it.\n  - A report on this mechanism must meet IMP-2. One that shows a peer without stake obtaining resources reserved for validators meets the High impact in scope.\n- **EXP-3. Stake-weighted CPU fairness.**\n  - Peers with no stake receive a 1/N share of CPU time. After a non-validator peer has used its share, its further messages are deferred behind those of other peers, while validators keep a stake-proportional share.\n  - Deferring messages from non-validator peers is expected.\n- **EXP-4. P-Chain safeguards.**\n  - The P-Chain bounds the cost of transactions and validator state changes with these safeguards:\n    - a maximum transaction size of 64 KiB;\n    - dynamic gas pricing that raises the gas price while usage is above target;\n    - removal of underfunded L1 validators after every block, which consumes no gas;\n    - caching of parsed blocks, so signature recovery runs once per unique block.\n  - A new validator starts with an uptime of zero.\n  - A deleted validator cannot be re-added in the same state.\n- **EXP-5. ICM signature aggregation and relayers.**\n  - Signature aggregation needs only a quorum of validators, so a single slow or unresponsive validator or relayer degrades only its own path.\n  - Each peer has its own inbound message slots, which are not shared with other peers.\n  - Duplicate Teleporter messages are ignored, and the message handler blocks resubmission.\n- **EXP-6. ICTT decimal scaling and the genesis reserve.**\n  - Decimal scaling lets a token with fewer decimals, such as 6-decimal USDC, serve as the 18-decimal native gas token of an L1. The contracts enforce only that the amount is non-zero, and deployers choose the decimals. The amount lost to scaling is less than one unit of the smallest denomination of the token with fewer decimals.\n  - The initial reserve collateral of a native token remote is permanent backing and cannot be redeemed.\n  - The redemption quota counts only tokens that were sent to a remote chain, so redeeming genesis-minted native tokens reverts by design. The ICTT test suite asserts this revert.\n- **EXP-7. ICM validator manager upgrades.**\n  - Upgrading a PoS validator manager from V1 to V2 is not a supported path (see MigratingFromV1.md in the ICM repository). Only PoA V1 is supported, and its nonces are always 0.\n  - A nonce mismatch can be corrected with completeValidatorWeightUpdate.\n  - migrateFromV1 is permissionless by design, and extensions may override it.\n- **EXP-8. Protocol design choices.**\n  - Under [ACP-77](https://github.com/avalanche-foundation/ACPs), an L1 validator registered with a zero balance adds weight that cannot sign. This affects that L1's connected stake and Warp quorum, and is expected because any party can increase the validator's balance on the P-Chain.\n  - Under ACP-181, the P-Chain block height is pinned per 5-minute epoch, so P-Chain height cache misses occur once per epoch.\n  - The minimum block delay moves toward the stake-weighted median of validator preferences.\n- **EXP-9. API Host header.** As documented in the node configuration flags, API requests whose Host field is empty or an IP address are always accepted.",
   "customProhibitedActivities": [],
   "impacts": [
-    {
-      "id": 4648,
-      "type": "blockchain_dlt",
-      "severity": "high",
-      "title": "Ability to produce a disproportionate number of blocks compared to the amount of controlled stake (High) Assuming the blockchain is using the Snowman++ congestion control mechanism."
-    },
     {
       "id": 4651,
       "type": "blockchain_dlt",
       "severity": "medium",
       "title": "Ability to display arbitrary logs to users"
-    },
-    {
-      "id": 4652,
-      "type": "blockchain_dlt",
-      "severity": "medium",
-      "title": "A bug in the respective layer 1 network code that results in unintended smart contract behavior with no concrete funds at direct risk"
-    },
-    {
-      "id": 4653,
-      "type": "blockchain_dlt",
-      "severity": "critical",
-      "title": "Ability to exfiltrate a node's staking keys (TLS or BLS) without direct machine access"
-    },
-    {
-      "id": 3,
-      "type": "blockchain_dlt",
-      "severity": "critical",
-      "title": "Direct loss of funds"
-    },
-    {
-      "id": 4,
-      "type": "blockchain_dlt",
-      "severity": "critical",
-      "title": "Permanent freezing of funds (fix requires hardfork)"
-    },
-    {
-      "id": 10,
-      "type": "blockchain_dlt",
-      "severity": "medium",
-      "title": "Shutdown of greater than or equal to 30% of network processing nodes without brute force actions, but does not shut down the network"
-    },
-    {
-      "id": 13,
-      "type": "blockchain_dlt",
-      "severity": "low",
-      "title": "Modification of transaction fees outside of design parameters"
-    },
-    {
-      "id": 15,
-      "type": "smart_contract",
-      "severity": "critical",
-      "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
-    },
-    {
-      "id": 17,
-      "type": "smart_contract",
-      "severity": "critical",
-      "title": "Permanent freezing of funds"
-    },
-    {
-      "id": 22,
-      "type": "smart_contract",
-      "severity": "critical",
-      "title": "Protocol insolvency"
     },
     {
       "id": 27,
@@ -473,31 +406,103 @@
       "title": "Unintended permanent chain split requiring hard fork (network partition requiring hard fork)"
     },
     {
-      "id": 5,
-      "type": "blockchain_dlt",
-      "severity": "high",
-      "title": "Unintended chain split (network partition)"
-    },
-    {
       "id": 7,
       "type": "blockchain_dlt",
       "severity": "high",
       "title": "Causing network processing nodes to process transactions from the mempool beyond set parameters"
+    },
+    {
+      "id": 3,
+      "type": "blockchain_dlt",
+      "severity": "critical",
+      "title": "Direct loss of funds"
+    },
+    {
+      "id": 4,
+      "type": "blockchain_dlt",
+      "severity": "critical",
+      "title": "Permanent freezing of funds (fix requires hardfork)"
+    },
+    {
+      "id": 13,
+      "type": "blockchain_dlt",
+      "severity": "low",
+      "title": "Modification of transaction fees outside of design parameters"
+    },
+    {
+      "id": 15,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
+    },
+    {
+      "id": 17,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "Permanent freezing of funds"
+    },
+    {
+      "id": 22,
+      "type": "smart_contract",
+      "severity": "critical",
+      "title": "Protocol insolvency"
+    },
+    {
+      "id": 4652,
+      "type": "blockchain_dlt",
+      "severity": "medium",
+      "title": "A bug in the respective layer 1 network code that results in unintended smart contract behavior with no concrete funds at direct risk"
+    },
+    {
+      "id": 4653,
+      "type": "blockchain_dlt",
+      "severity": "critical",
+      "title": "Ability to exfiltrate a node's staking keys (TLS or BLS) without direct machine access"
+    },
+    {
+      "id": 6718,
+      "type": "blockchain_dlt",
+      "severity": "high",
+      "title": "A peer without stake obtains resources reserved for validators (validator byte allocation, validator CPU allocation or validator priority in the message queues), or exceeds the aggregate caps on non-validator peers, by any means other than acquiring stake"
+    },
+    {
+      "id": 6719,
+      "type": "blockchain_dlt",
+      "severity": "high",
+      "title": "Sustained degradation of consensus on a Primary Network validator that remains online, caused by unprivileged peers"
+    },
+    {
+      "id": 6720,
+      "type": "blockchain_dlt",
+      "severity": "high",
+      "title": "Influence over block production, timing or proposer selection of at least 5 times one's stake share"
+    },
+    {
+      "id": 6721,
+      "type": "blockchain_dlt",
+      "severity": "medium",
+      "title": "Shutdown of a target or set of target nodes without brute force actions, but does not shut down the network"
+    },
+    {
+      "id": 6722,
+      "type": "blockchain_dlt",
+      "severity": "high",
+      "title": "Unintended chain split (network partition)"
     }
   ],
   "rewards": [
     {
-      "id": 53067,
+      "id": 54523,
       "primacy": null,
       "severity": "critical",
       "assetType": "blockchain_dlt",
-      "maxReward": 100000,
+      "maxReward": 30000,
       "minReward": 10000,
       "rewardModel": "range",
-      "rewardCalculationPercentage": 10
+      "rewardCalculationPercentage": 0
     },
     {
-      "id": 53068,
+      "id": 54524,
       "primacy": null,
       "severity": "high",
       "assetType": "blockchain_dlt",
@@ -506,7 +511,7 @@
       "rewardModel": "range"
     },
     {
-      "id": 53069,
+      "id": 54525,
       "primacy": null,
       "severity": "medium",
       "assetType": "blockchain_dlt",
@@ -514,7 +519,7 @@
       "rewardModel": "fixed"
     },
     {
-      "id": 53070,
+      "id": 54526,
       "primacy": null,
       "severity": "low",
       "assetType": "blockchain_dlt",
@@ -522,17 +527,17 @@
       "rewardModel": "fixed"
     },
     {
-      "id": 53071,
+      "id": 54527,
       "primacy": null,
       "severity": "critical",
       "assetType": "smart_contract",
-      "maxReward": 100000,
+      "maxReward": 30000,
       "minReward": 10000,
       "rewardModel": "range",
       "rewardCalculationPercentage": 10
     },
     {
-      "id": 53072,
+      "id": 54528,
       "primacy": null,
       "severity": "high",
       "assetType": "smart_contract",
@@ -541,7 +546,7 @@
       "rewardModel": "range"
     },
     {
-      "id": 53073,
+      "id": 54529,
       "primacy": null,
       "severity": "medium",
       "assetType": "smart_contract",
