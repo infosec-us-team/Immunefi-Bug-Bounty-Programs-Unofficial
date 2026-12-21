@@ -2,6 +2,1639 @@
   {
     "assets": [
       {
+        "id": "102399",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketBase.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Base contract inherited by all network contracts, providing RocketStorage access and access-control modifiers",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102400",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketStorage.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Central eternal storage contract holding all network state and contract address registrations",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102401",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketVault.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Vault holding ETH, RPL and rETH balances on behalf of network contracts, isolated from upgrades",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102402",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/auction/RocketAuctionManager.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Auction manager for selling slashed RPL for ETH",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102403",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/RocketDAOProposal.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Shared proposal management (creation, voting, execution) for the oDAO and Security Council",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102404",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrusted.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO (oDAO) membership and state",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102405",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedActions.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO member actions (join, leave, challenge, bond handling)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102406",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedProposals.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO proposal types and execution",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102407",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedUpgrade.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO network contract upgrade management, with Security Council veto",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102408",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettings.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Base contract for Oracle DAO settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102409",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMembers.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO member settings (quorum, bond, challenge parameters)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102410",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMinipool.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO minipool settings (scrub period, cancellation quorum)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102411",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsProposals.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO proposal settings (cooldown, vote and execution windows)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102412",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsRewards.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO rewards settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102413",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocol.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO (pDAO) entry point and bootstrap mode",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102414",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolActions.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO actions",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102415",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolProposal.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO on-chain proposal lifecycle and voting",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102416",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolProposals.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO proposal types and execution (settings, treasury, Security Council)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102417",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolVerifier.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Optimistic fraud-proof verification of Protocol DAO voting power trees",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102418",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettings.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Base contract for Protocol DAO settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102419",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsAuction.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO auction settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102420",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsDeposit.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO deposit pool settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102421",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsInflation.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO RPL inflation settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102422",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMegapool.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO megapool settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102423",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMinipool.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO minipool settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102424",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNetwork.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO network settings (balances, prices, fees, commission)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102425",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNode.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO node operator settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102426",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsProposals.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO proposal settings (vote phases, quorum, bonds)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102427",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsRewards.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO rewards settings (claimer percentages, interval)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102428",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsSecurity.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO Security Council settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102429",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurity.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Security Council membership and state",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102430",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurityActions.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Security Council member actions (join, leave, kick)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102431",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurityProposals.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Security Council proposal types and execution",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102432",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurityUpgrade.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Security Council contract upgrade proposals and veto",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102433",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/deposit/RocketDepositPool.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Deposit pool accepting user ETH deposits and assigning ETH to the validator queue",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102434",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolDelegate.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Megapool delegate implementing node operator validator management, distribution and exits",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102435",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolDelegateBase.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Base contract for megapool delegate implementations",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102436",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolFactory.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Factory deploying per-node megapool proxy contracts",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102437",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolManager.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Megapool manager for validator registration and beacon state proof submission",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102438",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolPenalties.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO-applied megapool penalties",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102439",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolProxy.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Per-node megapool proxy forwarding calls to the megapool delegate",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102440",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolStorageLayout.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Shared storage layout for megapool proxy and delegate",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102441",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolBase.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Minipool proxy base forwarding calls to the minipool delegate",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102442",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolBondReducer.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Minipool bond reduction process",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102443",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolDelegate.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Minipool delegate implementing legacy minipool validator logic",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102444",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolFactory.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Factory deploying minipool contracts",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102445",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolManager.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Minipool registry and lifecycle management",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102446",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolPenalty.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Minipool penalty rates",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102447",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolQueue.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Legacy minipool deposit queue",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102448",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolStorageLayout.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Shared storage layout for minipool base and delegate",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102449",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkBalances.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO submission of network ETH and rETH balances",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102450",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkFees.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Network node commission fee calculation",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102451",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkPenalties.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO submission of network penalties",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102452",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkPrices.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Oracle DAO submission of the RPL price",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102453",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkRevenues.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Network revenue split between node operators, rETH holders and the pDAO",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102454",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkSnapshots.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Block-number based snapshot storage for historical values",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102455",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkSnapshotsTime.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Timestamp based snapshot storage for historical values",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102456",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkVoting.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Voting power and delegation for the Protocol DAO",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102457",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDeposit.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Node operator ETH deposits for creating validators and credit handling",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102458",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributor.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Per-node fee distributor proxy",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102459",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributorDelegate.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Fee distributor delegate splitting execution layer rewards between node and rETH",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102460",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributorFactory.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Factory deploying per-node fee distributor proxies",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102461",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributorStorageLayout.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Shared storage layout for fee distributor proxy and delegate",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102462",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeManager.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Node operator registration and node settings",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102463",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeStaking.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Node operator RPL staking, unstaking and withdrawal",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102464",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketClaimDAO.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Protocol DAO treasury and recurring payment contracts",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102465",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketMerkleDistributorMainnet.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Merkle distributor for node operator RPL and ETH reward claims",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102466",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketRewardsPool.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Rewards interval submission and distribution of RPL inflation and smoothing pool rewards",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102467",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketSmoothingPool.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Smoothing pool holding pooled execution layer rewards",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102468",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/token/RocketTokenRETH.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "rETH liquid staking token",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102469",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/token/RocketTokenRPL.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "RPL token with inflation",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102470",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/AddressQueueStorage.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Address queue storage helper for RocketStorage data",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102471",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/AddressSetStorage.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Address set storage helper for RocketStorage data",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102472",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/BeaconStateVerifier.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Verifier for beacon state proofs",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102473",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/LinkedListStorage.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "A linked list storage helper for the deposit requests queue data",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102474",
+        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/SSZ.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-21T06:18:37.089Z",
+        "revision": 0,
+        "description": "Set of utilities for working with SSZ serialisation and merkleisation",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      }
+    ],
+    "assetsBodyV2": "The Rocket Pool explainer series provides information about how Rocket Pool works; purpose, general concepts, actors, and interactions:\n\n__Part 1 - Overview and users of the protocol__\n[https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-1-8be4859e5fbd](https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-1-8be4859e5fbd)\n\n__Part 2 - The Protocol and Oracle Node DAO's__\n[https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-2-e0d346911fe1](https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-2-e0d346911fe1)\n\n __Part 3 - RPL & Tokenomics__\n[ https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-3-3029afb57d4c](https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-3-3029afb57d4c)\n\nRocket Pool also has quick-start guides for:\n\n__Stakers__ [(https://medium.com/rocket-pool/rocket-pool-stakers-guide-2c5c324b1749)](https://medium.com/rocket-pool/rocket-pool-stakers-guide-2c5c324b1749) \n\n__Node Operators__ [(https://medium.com/rocket-pool/rocket-pool-node-quickstart-guide-d40bc3d0de6d)](https://medium.com/rocket-pool/rocket-pool-node-quickstart-guide-d40bc3d0de6d) \n\nComprehensive documentation can be found here: [https://docs.rocketpool.net/guides/](https://docs.rocketpool.net/guides/) \n\nFor additional reference, please view their GitHub here - [https://github.com/rocket-pool/rocketpool/tree/master.](https://github.com/rocket-pool/rocketpool/tree/master)",
+    "boostedIntroEvaluating": "",
+    "boostedIntroFinished": "",
+    "boostedIntroLive": "",
+    "boostedIntroStartingIn": "",
+    "boostedLeaderboard": [],
+    "boostedSummaryReport": null,
+    "ecosystem": [
+      "ETH"
+    ],
+    "endDate": null,
+    "evaluationEndDate": null,
+    "features": [
+      "Pay to Mediate",
+      "Pay to Submit",
+      "Pay to Mediate - No Free Mediations",
+      "Payout Flow"
+    ],
+    "hideAssetsInScope": null,
+    "immunefiStandard": true,
+    "inviteOnly": false,
+    "kyc": true,
+    "language": [
+      "Solidity"
+    ],
+    "launchDate": "2021-09-08T14:00:00.000Z",
+    "isPaused": false,
+    "pausedAt": null,
+    "pausedMessage": null,
+    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/14418-DXFyXv__MxF7LZmviqmzR.png",
+    "maxBounty": 150000,
+    "outOfScopeAndRules": ".",
+    "pocPerTypeAndSeverity": [
+      "smart_contract - critical",
+      "smart_contract - high",
+      "smart_contract - medium"
+    ],
+    "primaryPaymentWallet": "EVM",
+    "prioritizedVulnerabilities": "_blank_",
+    "productType": [
+      "Staking"
+    ],
+    "programOverview": "Rocket Pool is a decentralised, non-custodial, and community owned staking protocol for Ethereum. Rocket Pool aligns the interests of two user groups; those that wish to participate in tokenised liquid staking; and those that wish to stake ETH and run a node.                                                                    \t \n  - Liquid staking - in exchange for staking ETH with Rocket Pool, users receive our liquid staking token, which is fully composable in the DeFi landscape, while accruing value from ETH rewards generated in Ethereum's Beacon Chain.\n\n  - Node operators - running a node with Rocket Pool only requires 16 ETH per validator vs 32 ETH outside the protocol. Node operators earn greater returns in Rocket Pool than solo satking; they earn rewards on their own ETH, a commission on the protocol's ETH, and RPL rewards.\n\nFor more information about Rocket Pool, please visit [https://www.rocketpool.net/](https://www.rocketpool.net/).   \n\nThis bug bounty program is focused on their smart contracts and is focused on preventing the following impacts:\n\n  - Theft/loss of user funds\n  - Exploits leading to the protocol not honouring its commitment to liquid staking token holders and node operators",
+    "programType": [
+      "Smart Contract"
+    ],
+    "project": "Rocket Pool",
+    "projectType": [
+      "Defi",
+      "Infrastructure"
+    ],
+    "rewardsBody": "Payouts are handled by the __Rocket Pool__ team directly and are denominated in USD. However, payouts are done in __RPL__.\n\n#### Reward Calculation for Critical Level Reports\n\nFor critical smart contract bugs, the reward amount is 10% of the funds directly affected up to a maximum of **USD $150,000**. The calculation of the amount of funds at risk is based on the time and date the bug report is submitted. However, a minimum reward of **USD $15,000** is to be rewarded in order to incentivize security researchers against withholding a critical bug report.\n\n#### Repeatable Attack Limitations\n\n* If the smart contract where the vulnerability exists can be upgraded or paused, only the initial attack will be considered for a reward.   \n* The amount of funds at risk will be calculated with the impact of the first attack being at **100%** and then a reduction of **25%** from the amount of the first attack for every \\[**300 blocks\\]** the attack needs for subsequent attacks from the first attack, rounded down.\n\n#### Reward Calculation for High Level Reports\n\nHigh impacts concerning theft/permanent freezing of unclaimed yield/royalties are rewarded within a range of **$5,000** to **$15,000**.  with the reward calculated based on **100%** of the funds at risk, though capped at the maximum high reward.",
+    "rewardsPool": 0,
+    "primaryPool": 0,
+    "allStarsPool": 0,
+    "podiumPool": 0,
+    "rewardsToken": "RPL",
+    "slug": "rocketpool",
+    "tenPercentEconomicRule": false,
+    "updatedDate": "2026-12-21T06:18:37.356Z",
+    "impactsBody": null,
+    "websiteUrl": "https://rocketpool.net",
+    "githubUrl": "https://github.com/rocket-pool",
+    "eligibilityCriteria": [],
+    "responsiblePublicationCategory": null,
+    "description": "Rocket Pool is a decentralised, non-custodial, and community owned staking protocol for Ethereum. Rocket Pool aligns the interests of two user groups; those that wish to participate in tokenised liquid staking; and those that wish to stake ETH and run a node.",
+    "knownIssues": [
+      {
+        "id": 1497,
+        "link": "https://rocketpool.net/protocol/security#known-issues",
+        "description": "Known Issues",
+        "lastUpdatedAt": "2026-09-01T14:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      }
+    ],
+    "defaultOutOfScopeBlockchain": null,
+    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+    "defaultOutOfScopeWebAndApplications": null,
+    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
+    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
+    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
+    "customOutOfScopeInformation": "Any submissions that match our known issues (https://rocketpool.net/protocol/security#known-issues) will be marked as spam.",
+    "customProhibitedActivities": [],
+    "impacts": [
+      {
+        "id": 6018,
+        "type": "smart_contract",
+        "severity": "low",
+        "title": "Griefing (e.g. no profit motive for an attacker, but damage to the users or the protocol)"
+      },
+      {
+        "id": 6019,
+        "type": "smart_contract",
+        "severity": "low",
+        "title": "Manipulation to gain unfair yield or commission advantage"
+      },
+      {
+        "id": 6020,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Manipulation of governance voting result deviating from voted outcome"
+      },
+      {
+        "id": 6021,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Temporary freezing of funds"
+      },
+      {
+        "id": 6029,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Direct theft of principal user funds with value < $50,000 (excluding unclaimed yield), whether at-rest or in-motion"
+      },
+      {
+        "id": 6022,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Manipulation of governance voting result deviating from voted outcome with cost impact"
+      },
+      {
+        "id": 6023,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Direct theft of unclaimed yield, whether at-rest or in-motion"
+      },
+      {
+        "id": 6028,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Direct theft of principal user funds with value > $50,000 and <$150,000 (excluding unclaimed yield), whether at-rest or in-motion"
+      },
+      {
+        "id": 6027,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Direct theft of principal user funds exceeding $150,000 (excluding unclaimed yield), whether at-rest or in-motion"
+      },
+      {
+        "id": 6024,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Permanent freezing of funds (cannot be rescued)"
+      }
+    ],
+    "rewards": [
+      {
+        "id": 54549,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "smart_contract",
+        "maxReward": 150000,
+        "minReward": 15000,
+        "rewardModel": "range",
+        "rewardCalculationPercentage": 10
+      },
+      {
+        "id": 54550,
+        "primacy": null,
+        "severity": "high",
+        "assetType": "smart_contract",
+        "maxReward": 15000,
+        "minReward": 5000,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54551,
+        "primacy": null,
+        "severity": "medium",
+        "assetType": "smart_contract",
+        "maxReward": 5000,
+        "rewardModel": "up_to"
+      },
+      {
+        "id": 54552,
+        "primacy": null,
+        "severity": "low",
+        "assetType": "smart_contract",
+        "maxReward": 1000,
+        "rewardModel": "up_to"
+      }
+    ],
+    "audits": [
+      {
+        "id": "1281",
+        "url": "https://github.com/trailofbits/publications/blob/master/reviews/RocketPool.pdf",
+        "auditor": "Trail of Bits",
+        "date": "2021-04-30T00:00:00.000Z"
+      },
+      {
+        "id": "1282",
+        "url": "https://rocketpool.net/files/audits/chainsafe-audit-houston.pdf",
+        "auditor": "ChainSafe",
+        "date": "2024-03-31T00:00:00.000Z"
+      },
+      {
+        "id": "1283",
+        "url": "https://consensys.net/diligence/audits/2021/04/rocketpool/",
+        "auditor": "Consensys Diligence",
+        "date": "2021-04-30T00:00:00.000Z"
+      },
+      {
+        "id": "1284",
+        "url": "https://rocketpool.net/files/audits/consensys-audit-redstone.pdf",
+        "auditor": "Consensys Diligence",
+        "date": "2022-05-31T00:00:00.000Z"
+      },
+      {
+        "id": "1285",
+        "url": "https://rocketpool.net/files/audits/consensys-audit-atlas.pdf",
+        "auditor": "Consensys Diligence",
+        "date": "2022-12-31T00:00:00.000Z"
+      },
+      {
+        "id": "1286",
+        "url": "https://consensys.io/diligence/audits/2023/12/rocket-pool-houston/",
+        "auditor": "Consensys Diligence",
+        "date": "2023-11-30T00:00:00.000Z"
+      },
+      {
+        "id": "1287",
+        "url": "https://rocketpool.net/files/audits/sigma-prime-audit.pdf",
+        "auditor": "Sigma Prime",
+        "date": "2021-04-30T00:00:00.000Z"
+      },
+      {
+        "id": "1288",
+        "url": "https://rocketpool.net/files/audits/sigma-prime-fix-review.pdf",
+        "auditor": "Sigma Prime",
+        "date": "2021-10-31T00:00:00.000Z"
+      },
+      {
+        "id": "1289",
+        "url": "https://rocketpool.net/files/audits/sigma-prime-audit-redstone.pdf",
+        "auditor": "Sigma Prime",
+        "date": "2022-05-31T00:00:00.000Z"
+      },
+      {
+        "id": "1290",
+        "url": "https://rocketpool.net/files/audits/sigma-prime-audit-atlas.pdf",
+        "auditor": "Sigma Prime",
+        "date": "2022-11-30T00:00:00.000Z"
+      },
+      {
+        "id": "1291",
+        "url": "https://rocketpool.net/files/audits/sigma-prime-audit-houston.pdf",
+        "auditor": "Sigma Prime",
+        "date": "2024-02-29T00:00:00.000Z"
+      },
+      {
+        "id": "1292",
+        "url": "https://rocketpool.net/files/audits/sigma-prime-houston-hotfix-review.pdf",
+        "auditor": "Sigma Prime",
+        "date": "2024-08-31T00:00:00.000Z"
+      },
+      {
+        "id": "1293",
+        "url": "https://rocketpool.net/files/audits/sigma-prime-audit-saturn-1.pdf",
+        "auditor": "Sigma Prime",
+        "date": "2026-02-05T00:00:00.000Z"
+      },
+      {
+        "id": "1294",
+        "url": "https://rocketpool.net/files/audits/bailsec-audit-saturn-1.pdf",
+        "auditor": "Bailsec",
+        "date": "2026-01-29T00:00:00.000Z"
+      },
+      {
+        "id": "1295",
+        "url": "https://rocketpool.net/files/audits/cantina-audit-saturn-1.pdf",
+        "auditor": "Cantina",
+        "date": "2025-12-22T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "assets": [
+      {
+        "id": "db_5ce349e5-9313-4776-9b9a-35a32054657b",
+        "url": "https://katanascan.com/address/0x7f1f4b4b29f5058fa32cc7a97141b8d7e5abdc2d",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:06:08.748Z",
+        "revision": 0,
+        "description": "KAT",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_157c6a86-4590-46b0-8dff-b2e1e5529b4d",
+        "url": "https://katanascan.com/address/0xEE7D8BCFb72bC1880D0Cf19822eB0A2e6577aB62",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:06:23.440Z",
+        "revision": 0,
+        "description": "WETH (aka vbETH)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_16151d33-2ced-4a6d-bbb6-015395e5b04e",
+        "url": "https://katanascan.com/address/0x0913DA6Da4b42f538B445599b46Bb4622342Cf52",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:06:38.318Z",
+        "revision": 0,
+        "description": "WBTC (aka vbWBTC)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_612a2640-8632-41df-a1ce-3439211bbed3",
+        "url": "https://katanascan.com/address/0x203A662b0BD271A6ed5a60EdFbd04bFce608FD36",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:06:54.660Z",
+        "revision": 0,
+        "description": "USDC (aka vbUSDC)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_b939507d-582c-4887-b56c-b1d16a86c95d",
+        "url": "https://katanascan.com/address/0x2DCa96907fde857dd3D816880A0df407eeB2D2F2",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:07:11.610Z",
+        "revision": 0,
+        "description": "USDT (aka vbUSDT)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_cd10b2e1-ac3c-47ac-95c0-fead8c7c143e",
+        "url": "https://katanascan.com/address/0x62D6A123E8D19d06d68cf0d2294F9A3A0362c6b3",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:07:31.739Z",
+        "revision": 0,
+        "description": "USDS (aka vbUSDS)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_192149a9-2333-4ad3-9b1b-47719512d6ea",
+        "url": "https://katanascan.com/address/0xa6b0db1293144ebe9478b6a84f75dd651e45914a",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:09:40.058Z",
+        "revision": 0,
+        "description": "NativeConverter vbETH",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_e14b77c4-1240-497f-be0e-a9e20dd0cec4",
+        "url": "https://katanascan.com/address/0x97a3500083348A147F419b8a65717909762c389f",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:09:54.805Z",
+        "revision": 0,
+        "description": "NativeConverter vbUSDC",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_9085002d-38fa-49b8-9b08-06e805f466a7",
+        "url": "https://katanascan.com/address/0x053FA9b934b83E1E0ffc7e98a41aAdc3640bB462",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:10:09.129Z",
+        "revision": 0,
+        "description": "NativeConverter vbUSDT",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_c43a287c-8a77-4418-b9be-9669f06b453c",
+        "url": "https://katanascan.com/address/0xb00aa68b87256E2F22058fB2Ba3246EEc54A44fc",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:10:22.102Z",
+        "revision": 0,
+        "description": "NativeConverter vbWBTC",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_a52bc139-a9fd-4633-9708-c5bcfb7d1557",
+        "url": "https://katanascan.com/address/0x639f13D5f30B47c792b6851238c05D0b623C77DE",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T09:10:40.696Z",
+        "revision": 0,
+        "description": "NativeConverter",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "db_e257abdb-7f50-4b2e-83d1-c016f775a0e9",
+        "url": "https://immunefi.com/bug-bounty/katana/information/",
+        "type": "smart_contract",
+        "addedAt": "2026-02-11T17:00:18.715Z",
+        "revision": 0,
+        "description": "Primacy of Impact",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "99380",
+        "url": "https://katana.network/",
+        "type": "smart_contract",
+        "addedAt": "2026-03-27T10:52:01.973Z",
+        "revision": 0,
+        "description": "Primacy of Impact",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": true
+      },
+      {
+        "id": "100647",
+        "url": "https://katanascan.com/address/0x2a3DD3EB832aF982ec71669E178424b10Dca2EDe",
+        "type": "smart_contract",
+        "addedAt": "2026-07-24T10:38:46.705Z",
+        "revision": 0,
+        "description": "Agglayer Bridge",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100648",
+        "url": "https://katanascan.com/address/0x7231dbaCdFc968E07656D12389AB20De82FbfCeB",
+        "type": "smart_contract",
+        "addedAt": "2026-07-24T10:38:46.705Z",
+        "revision": 0,
+        "description": "avKAT",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100649",
+        "url": "https://katanascan.com/address/0x6C16E26013f2431e8B2e1Ba7067ECCcad0Db6C52",
+        "type": "smart_contract",
+        "addedAt": "2026-07-24T10:38:46.705Z",
+        "revision": 0,
+        "description": "Jitosol OFT",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100650",
+        "url": "https://katanascan.com/address/0x8f051ca72a3440d83b18e71c3e59676203ab8f91",
+        "type": "smart_contract",
+        "addedAt": "2026-07-24T10:38:46.705Z",
+        "revision": 0,
+        "description": "KAT OFT Adapter",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100651",
+        "url": "https://etherscan.io/address/0x8F051Ca72a3440d83B18E71C3E59676203aB8f91",
+        "type": "smart_contract",
+        "addedAt": "2026-07-24T10:38:46.705Z",
+        "revision": 0,
+        "description": "KAT OFT",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100652",
+        "url": "https://basescan.org/address/0xD5390300c5DB71F80d46f0fA9983Fc72D4d1e3da",
+        "type": "smart_contract",
+        "addedAt": "2026-07-24T10:38:46.705Z",
+        "revision": 0,
+        "description": "KAT OFT",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100653",
+        "url": "https://katanascan.com/address/0x4d6fC15Ca6258b168225D283262743C623c13Ead",
+        "type": "smart_contract",
+        "addedAt": "2026-07-24T10:38:46.705Z",
+        "revision": 0,
+        "description": "vKAT escrow",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100654",
+        "url": "https://etherscan.io/address/0x250D30c523104bf0a06825e7eAdE4Dc46EdfE40E",
+        "type": "smart_contract",
+        "addedAt": "2026-07-24T10:38:46.705Z",
+        "revision": 0,
+        "description": "OptimismPortal",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100655",
+        "url": "https://etherscan.io/address/0x100d3ca4f97776a40a7d93db4abf0fea34230666",
+        "type": "smart_contract",
+        "addedAt": "2026-07-24T10:38:46.705Z",
+        "revision": 0,
+        "description": "Aggchain FEP",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100656",
+        "url": "https://katanascan.com/address/0x106F7D67Ea25Cb9eFf5064CF604ebf6259Ff296d",
+        "type": "smart_contract",
+        "addedAt": "2026-07-24T10:38:46.705Z",
+        "revision": 0,
+        "description": "vKAT",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102173",
+        "url": "https://etherscan.io/address/0x53E82ABbb12638F09d9e624578ccB666217a765e",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbUSDC",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102174",
+        "url": "https://etherscan.io/address/0x6d4f9f9f8f0155509ecd6Ac6c544fF27999845CC",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbUSDT",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102175",
+        "url": "https://etherscan.io/address/0x2DC70fb75b88d2eB4715bc06E1595E6D97c34DFF",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbETH",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102176",
+        "url": "https://etherscan.io/address/0x2C24B57e2CCd1f273045Af6A5f632504C432374F",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbWBTC",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102177",
+        "url": "https://etherscan.io/address/0x417d01B64Ea30C4E163873f3a1f77b727c689e02",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "Vault Bridge MigrationManager",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102178",
+        "url": "https://etherscan.io/address/0xb5bADA33542a05395d504a25885e02503A957Bb3",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbUSDC LayerZero Share OFT Adapter",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102179",
+        "url": "https://etherscan.io/address/0x839dC0cFF5e263F56C9810560adF8Ea40E95Ab82",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbUSDT LayerZero Share OFT Adapter",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102180",
+        "url": "https://etherscan.io/address/0x8F45F7ACD4b9FC0B446902790F304d444dfF949b",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbETH LayerZero Share OFT Adapter",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102181",
+        "url": "https://etherscan.io/address/0x8d09C41229F07AD098ffB5faD239Dd87D2c131D4",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbWBTC LayerZero Share OFT Adapter",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102182",
+        "url": "https://katanascan.com/address/0x807275727Dd3E640c5F2b5DE7d1eC72B4Dd293C0",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbUSDC LayerZero MintBurn OFT Adapter",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102183",
+        "url": "https://katanascan.com/address/0x4690f346337eD8737BeA462ac71Ff16Ef95B985E",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbUSDT LayerZero MintBurn OFT Adapter",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102184",
+        "url": "https://katanascan.com/address/0x694d1697F6909361775139357d99fb60b5caB683",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbETH LayerZero MintBurn OFT Adapter",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102185",
+        "url": "https://katanascan.com/address/0x8169e532Bc781985e155037db1F96c267a520DFC",
+        "type": "smart_contract",
+        "addedAt": "2026-12-14T15:24:29.927Z",
+        "revision": 0,
+        "description": "vbWBTC LayerZero MintBurn OFT Adapter",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      }
+    ],
+    "assetsBodyV2": null,
+    "boostedIntroEvaluating": "",
+    "boostedIntroFinished": "",
+    "boostedIntroLive": "",
+    "boostedIntroStartingIn": "",
+    "boostedLeaderboard": [],
+    "boostedSummaryReport": null,
+    "ecosystem": [],
+    "endDate": null,
+    "evaluationEndDate": null,
+    "features": [
+      "Subscription Plan: Essential",
+      "Managed Triage: Time Saver",
+      "Pay to Mediate",
+      "Payout Flow",
+      "Pay to Submit",
+      "Pay to Mediate - No Free Mediations"
+    ],
+    "hideAssetsInScope": null,
+    "immunefiStandard": true,
+    "inviteOnly": false,
+    "kyc": true,
+    "language": [],
+    "launchDate": "2026-02-11T14:57:23.000Z",
+    "isPaused": false,
+    "pausedAt": null,
+    "pausedMessage": null,
+    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/program-logos/phuongn%40immunefi.com-IIZaco2x4WFmJ9SSnn33a-UJclQl91ZY5ZpTKCtaGRU7vOEw1kn9.png",
+    "maxBounty": 80000,
+    "outOfScopeAndRules": null,
+    "pocPerTypeAndSeverity": [
+      "smart_contract - critical",
+      "smart_contract - high",
+      "smart_contract - medium"
+    ],
+    "primaryPaymentWallet": "EVM",
+    "prioritizedVulnerabilities": "_blank_",
+    "productType": [],
+    "programOverview": "Katana is a chain designed specifically for DeFi. It rethinks DeFi to offer what users care about most: deeper liquidity and higher yields, all in a sustainable way. This happens through mechanisms to ensure that all liquidity on Katana is absorbed in only one lending protocol (Morpho), one spot DEX (Sushi), which are the core applications on Katana with hundreds of applications building on top of them. This is achieved with a unique approach to maximizing yield that can be used as incentives on the core applications, including from Vault Bridge, sequencer fees, and Agora USD revenue.\n\nKatana has deeply embedded, user-focused interoperability, using Agglayer for all users to onboard seamlessly. Katana uses ZK proofs to validate state transitions, allowing users to exit the chain without long wait periods.\n\nFor more information about Katana, please visit [https://katana.network/](https://katana.network/)\n\nKatana provides rewards in USDC on Ethereum, denominated in USD. For more details about the payment process, please view the Rewards by Threat Level section further below.\n\n__Responsible Publication__\n\nKatana adheres to **Category 3: Approval Required**. This Policy determines what information researchers are allowed to make public from their submitted bug reports. For more information about the category selected, please refer to our [Responsible Publication](https://immunefi.com/responsible-publication/) page.\n\n__Primacy of Impact vs Primacy of Rules__\n\nKatana adheres to the Primacy of Impact for the following impacts:\n- Smart Contract  —  Critical\n- Smart Contract  —  High\n- Smart Contract  —  Medium\n\nPrimacy of Impact means that the impact is prioritized rather than a specific asset. This encourages security researchers to report on all bugs with an in-scope impact, even if the affected assets are not in scope. \n\nFor more information, please see [Best Practices: Primacy of Impact ](https://immunefisupport.zendesk.com/hc/en-us/articles/12340245635089-Best-Practices-Primacy-of-Impact)\n\nWhen submitting a report on Immunefi’s dashboard, the security researcher should select the Primacy of Impact asset placeholder. If the team behind this project has multiple programs, those other programs are not covered under Primacy of Impact for this program. Instead, check if those other projects have a bug bounty program on Immunefi.\n\nIf the project has any testnet and/or mock files, those will not be covered under Primacy of Impact.\n\nAll other impacts are considered under the Primacy of Rules, which means that they are bound by the terms and conditions set within this program.\n\n__Proof of Concept (PoC) Requirements__\n\nA PoC, demonstrating the bug's impact, is required for this program and has to comply with the [Immunefi PoC Guidelines and Rules](https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules).\n\n__Previous Audits__\n\nKatana’s completed audit reports can be found here:\n\n- [https://github.com/katana-network/kat-token/tree/main/audit](https://github.com/katana-network/kat-token/tree/main/audit)\n- [https://github.com/agglayer/vault-bridge/tree/v1.0.0/audit](https://github.com/agglayer/vault-bridge/tree/v1.0.0/audit)\n- [https://github.com/yearn/yearn-vaults-v3/tree/master/audits](https://github.com/yearn/yearn-vaults-v3/tree/master/audits)\n- [https://github.com/agglayer/lxly-bridge-and-call/tree/main/audit](https://github.com/agglayer/lxly-bridge-and-call/tree/main/audit)\n- [https://github.com/agglayer/ulxly-contracts/tree/develop/audits](https://github.com/agglayer/ulxly-contracts/tree/develop/audits)\n\nAny unfixed vulnerabilities mentioned in these reports are not eligible for a reward.",
+    "programType": [
+      "Smart Contract"
+    ],
+    "project": "Katana",
+    "projectType": [],
+    "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on the [Immunefi Vulnerability Severity Classification System V2.3. ](https://immunefi.com/immunefi-vulnerability-severity-classification-system-v2-3/)\n\n__Reward Calculation for Critical Level Reports__\n\nFor critical smart contract bugs, the reward amount is 10% of the funds directly affected up to a maximum of **USD 80 000**. The calculation of the amount of funds at risk is based on the time and date the bug report is submitted. However, a minimum reward of **USD 20 000** is to be rewarded in order to incentivize security researchers against withholding a critical bug report.\n\n__Repeatable Attack Limitations__\n\n- If the smart contract where the vulnerability exists can be upgraded or paused, only the initial attack will be considered for a reward. \n- The amount of funds at risk will be calculated with the impact of the first attack being at **100%** and then a reduction of **50%** from the amount of the first attack for every **2 hours** the attack needs for subsequent attacks from the first attack, rounded down. \n\n__Reward Calculation for High Level Reports__\n\nHigh vulnerabilities concerning theft/permanent freezing of unclaimed yield/royalties are rewarded within a range of **USD 3 000 to USD 15 000** with the reward calculated based on **100%** of the funds at risk, though capped at the maximum high reward\nIn the event of temporary freezing, 10% of frozen funds for the first 24 hours, doubling every additional 24 hours up to the high maximum; freezes below $1,000 or 24 hours are out of scope.\n\n__Reward Payment Terms__\n\nPayouts are handled by the Katana team directly and are denominated in USD. However, payments are done in USDC on Ethereum.\n\nThe calculation of the net amount rewarded is based on the average price between CoinMarketCap.com and CoinGecko.com at the time the bug report was submitted. No adjustments are made based on liquidity availability.",
+    "rewardsPool": 0,
+    "primaryPool": 0,
+    "allStarsPool": 0,
+    "podiumPool": 0,
+    "rewardsToken": "USDC",
+    "slug": "katana",
+    "tenPercentEconomicRule": false,
+    "updatedDate": "2026-12-20T09:35:39.809Z",
+    "impactsBody": null,
+    "websiteUrl": "https://katana.network/",
+    "githubUrl": "https://github.com/katana-network",
+    "eligibilityCriteria": [
+      "no_ofac_sdn",
+      "no_official_contributor",
+      "no_employee",
+      "no_auditor"
+    ],
+    "responsiblePublicationCategory": "category_3",
+    "description": "Katana is a chain designed specifically for DeFi. It rethinks DeFi to offer what users care about most: deeper liquidity and higher yields, all in a sustainable way. This happens through mechanisms to ensure that all liquidity on Katana is absorbed in only one lending protocol (Morpho), one spot DEX (Sushi), which are the core applications on Katana with hundreds of applications building on top of them. This is achieved with a unique approach to maximizing yield that can be used as incentives on the core applications, including from Vault Bridge, sequencer fees, and Agora USD revenue.",
+    "knownIssues": [
+      {
+        "id": 1315,
+        "link": "https://github.com/agglayer/lxly-bridge-and-call/tree/3826c37ea7be36eaeba8decae8ef1479203f71e7/src",
+        "description": "Issue that talks about Destination Address = address(0) AggLayer bridge exploit path relying on where the destinationAddress is set to zero , this is considered OOS.",
+        "lastUpdatedAt": "2026-02-11T00:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      },
+      {
+        "id": 1314,
+        "link": "https://github.com/agglayer/lxly-bridge-and-call/tree/3826c37ea7be36eaeba8decae8ef1479203f71e7/src",
+        "description": "JumpPoint Behavior: Issues that occur within the bridge-and-call logic that lead to funds being \"stuck\" at a JumpPoint contract only.",
+        "lastUpdatedAt": "2026-02-11T00:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      }
+    ],
+    "defaultOutOfScopeBlockchain": null,
+    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+    "defaultOutOfScopeWebAndApplications": null,
+    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
+    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
+    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
+    "customOutOfScopeInformation": "- Any vulnerability originating in the AggLayer bridge contracts is out of scope unless it results in direct, irreversible loss of funds from the Vault Bridge contracts.",
+    "customProhibitedActivities": [],
+    "impacts": [
+      {
+        "id": 29,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "Smart contract unable to operate due to lack of token funds"
+      },
+      {
+        "id": 27,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Temporary freezing of funds"
+      },
+      {
+        "id": 5894,
+        "type": "smart_contract",
+        "severity": "low",
+        "title": "Griefing (e.g. no profit motive for an attacker, but damage to the users or the protocol)"
+      },
+      {
+        "id": 14,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Manipulation of governance voting result deviating from voted outcome and resulting in a direct change from intended effect of original results"
+      },
+      {
+        "id": 15,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
+      },
+      {
+        "id": 17,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Permanent freezing of funds"
+      },
+      {
+        "id": 21,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Unintended alteration of what the NFT represents (e.g. token URI, payload, artistic content)"
+      },
+      {
+        "id": 22,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Protocol insolvency"
+      },
+      {
+        "id": 23,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Theft of unclaimed yield"
+      },
+      {
+        "id": 25,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Permanent freezing of unclaimed yield"
+      },
+      {
+        "id": 5895,
+        "type": "smart_contract",
+        "severity": "low",
+        "title": "Theft of gas"
+      },
+      {
+        "id": 5896,
+        "type": "smart_contract",
+        "severity": "low",
+        "title": "Unbounded gas consumption"
+      }
+    ],
+    "rewards": [
+      {
+        "id": 54545,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "smart_contract",
+        "maxReward": 80000,
+        "minReward": 20000,
+        "rewardModel": "range",
+        "rewardCalculationPercentage": 10
+      },
+      {
+        "id": 54546,
+        "primacy": null,
+        "severity": "high",
+        "assetType": "smart_contract",
+        "maxReward": 15000,
+        "minReward": 3000,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54547,
+        "primacy": null,
+        "severity": "medium",
+        "assetType": "smart_contract",
+        "fixedReward": 2000,
+        "rewardModel": "fixed"
+      },
+      {
+        "id": 54548,
+        "primacy": null,
+        "severity": "low",
+        "assetType": "smart_contract",
+        "fixedReward": 1000,
+        "rewardModel": "fixed"
+      }
+    ],
+    "audits": [
+      {
+        "id": "db_19beb347-e609-4468-92fe-042a97729bea",
+        "url": "https://github.com/katana-network/kat-token/tree/main/audit",
+        "auditor": "Audit",
+        "date": "2026-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "db_d7531560-5c09-4fc9-8624-3400c462c971",
+        "url": "https://github.com/agglayer/vault-bridge/tree/v1.0.0/audit",
+        "auditor": "Audit",
+        "date": "2026-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "db_58a93c34-618d-4617-af68-8cf22d8e70c9",
+        "url": "https://github.com/yearn/yearn-vaults-v3/tree/master/audits",
+        "auditor": "Audit",
+        "date": "2026-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "db_2581d05d-ff2b-4f83-bb92-b804945c08cf",
+        "url": "https://github.com/agglayer/lxly-bridge-and-call/tree/main/audit",
+        "auditor": "Audit",
+        "date": "2026-02-11T00:00:00.000Z"
+      },
+      {
+        "id": "db_425b3aa3-ee36-4661-95ae-3a0235c2fba7",
+        "url": "https://github.com/agglayer/ulxly-contracts/tree/develop/audits",
+        "auditor": "Audit",
+        "date": "2026-02-11T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "assets": [
+      {
         "id": "1HWax05ZGVCUGhWL0sNHQM",
         "url": "https://snowtrace.io/address/0xd586e7f844cea2f87f50152665bcbc2c279d8d70",
         "type": "smart_contract",
@@ -10039,621 +11672,6 @@
       }
     ],
     "audits": []
-  },
-  {
-    "assets": [
-      {
-        "id": "db_5ce349e5-9313-4776-9b9a-35a32054657b",
-        "url": "https://katanascan.com/address/0x7f1f4b4b29f5058fa32cc7a97141b8d7e5abdc2d",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:06:08.748Z",
-        "revision": 0,
-        "description": "KAT",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_157c6a86-4590-46b0-8dff-b2e1e5529b4d",
-        "url": "https://katanascan.com/address/0xEE7D8BCFb72bC1880D0Cf19822eB0A2e6577aB62",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:06:23.440Z",
-        "revision": 0,
-        "description": "WETH (aka vbETH)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_16151d33-2ced-4a6d-bbb6-015395e5b04e",
-        "url": "https://katanascan.com/address/0x0913DA6Da4b42f538B445599b46Bb4622342Cf52",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:06:38.318Z",
-        "revision": 0,
-        "description": "WBTC (aka vbWBTC)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_612a2640-8632-41df-a1ce-3439211bbed3",
-        "url": "https://katanascan.com/address/0x203A662b0BD271A6ed5a60EdFbd04bFce608FD36",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:06:54.660Z",
-        "revision": 0,
-        "description": "USDC (aka vbUSDC)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_b939507d-582c-4887-b56c-b1d16a86c95d",
-        "url": "https://katanascan.com/address/0x2DCa96907fde857dd3D816880A0df407eeB2D2F2",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:07:11.610Z",
-        "revision": 0,
-        "description": "USDT (aka vbUSDT)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_cd10b2e1-ac3c-47ac-95c0-fead8c7c143e",
-        "url": "https://katanascan.com/address/0x62D6A123E8D19d06d68cf0d2294F9A3A0362c6b3",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:07:31.739Z",
-        "revision": 0,
-        "description": "USDS (aka vbUSDS)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_192149a9-2333-4ad3-9b1b-47719512d6ea",
-        "url": "https://katanascan.com/address/0xa6b0db1293144ebe9478b6a84f75dd651e45914a",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:09:40.058Z",
-        "revision": 0,
-        "description": "NativeConverter vbETH",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_e14b77c4-1240-497f-be0e-a9e20dd0cec4",
-        "url": "https://katanascan.com/address/0x97a3500083348A147F419b8a65717909762c389f",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:09:54.805Z",
-        "revision": 0,
-        "description": "NativeConverter vbUSDC",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_9085002d-38fa-49b8-9b08-06e805f466a7",
-        "url": "https://katanascan.com/address/0x053FA9b934b83E1E0ffc7e98a41aAdc3640bB462",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:10:09.129Z",
-        "revision": 0,
-        "description": "NativeConverter vbUSDT",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_c43a287c-8a77-4418-b9be-9669f06b453c",
-        "url": "https://katanascan.com/address/0xb00aa68b87256E2F22058fB2Ba3246EEc54A44fc",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:10:22.102Z",
-        "revision": 0,
-        "description": "NativeConverter vbWBTC",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_a52bc139-a9fd-4633-9708-c5bcfb7d1557",
-        "url": "https://katanascan.com/address/0x639f13D5f30B47c792b6851238c05D0b623C77DE",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T09:10:40.696Z",
-        "revision": 0,
-        "description": "NativeConverter",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "db_e257abdb-7f50-4b2e-83d1-c016f775a0e9",
-        "url": "https://immunefi.com/bug-bounty/katana/information/",
-        "type": "smart_contract",
-        "addedAt": "2026-02-11T17:00:18.715Z",
-        "revision": 0,
-        "description": "Primacy of Impact",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "99380",
-        "url": "https://katana.network/",
-        "type": "smart_contract",
-        "addedAt": "2026-03-27T10:52:01.973Z",
-        "revision": 0,
-        "description": "Primacy of Impact",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": true
-      },
-      {
-        "id": "100647",
-        "url": "https://katanascan.com/address/0x2a3DD3EB832aF982ec71669E178424b10Dca2EDe",
-        "type": "smart_contract",
-        "addedAt": "2026-07-24T10:38:46.705Z",
-        "revision": 0,
-        "description": "Agglayer Bridge",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100648",
-        "url": "https://katanascan.com/address/0x7231dbaCdFc968E07656D12389AB20De82FbfCeB",
-        "type": "smart_contract",
-        "addedAt": "2026-07-24T10:38:46.705Z",
-        "revision": 0,
-        "description": "avKAT",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100649",
-        "url": "https://katanascan.com/address/0x6C16E26013f2431e8B2e1Ba7067ECCcad0Db6C52",
-        "type": "smart_contract",
-        "addedAt": "2026-07-24T10:38:46.705Z",
-        "revision": 0,
-        "description": "Jitosol OFT",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100650",
-        "url": "https://katanascan.com/address/0x8f051ca72a3440d83b18e71c3e59676203ab8f91",
-        "type": "smart_contract",
-        "addedAt": "2026-07-24T10:38:46.705Z",
-        "revision": 0,
-        "description": "KAT OFT Adapter",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100651",
-        "url": "https://etherscan.io/address/0x8F051Ca72a3440d83B18E71C3E59676203aB8f91",
-        "type": "smart_contract",
-        "addedAt": "2026-07-24T10:38:46.705Z",
-        "revision": 0,
-        "description": "KAT OFT",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100652",
-        "url": "https://basescan.org/address/0xD5390300c5DB71F80d46f0fA9983Fc72D4d1e3da",
-        "type": "smart_contract",
-        "addedAt": "2026-07-24T10:38:46.705Z",
-        "revision": 0,
-        "description": "KAT OFT",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100653",
-        "url": "https://katanascan.com/address/0x4d6fC15Ca6258b168225D283262743C623c13Ead",
-        "type": "smart_contract",
-        "addedAt": "2026-07-24T10:38:46.705Z",
-        "revision": 0,
-        "description": "vKAT escrow",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100654",
-        "url": "https://etherscan.io/address/0x250D30c523104bf0a06825e7eAdE4Dc46EdfE40E",
-        "type": "smart_contract",
-        "addedAt": "2026-07-24T10:38:46.705Z",
-        "revision": 0,
-        "description": "OptimismPortal",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100655",
-        "url": "https://etherscan.io/address/0x100d3ca4f97776a40a7d93db4abf0fea34230666",
-        "type": "smart_contract",
-        "addedAt": "2026-07-24T10:38:46.705Z",
-        "revision": 0,
-        "description": "Aggchain FEP",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100656",
-        "url": "https://katanascan.com/address/0x106F7D67Ea25Cb9eFf5064CF604ebf6259Ff296d",
-        "type": "smart_contract",
-        "addedAt": "2026-07-24T10:38:46.705Z",
-        "revision": 0,
-        "description": "vKAT",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102173",
-        "url": "https://etherscan.io/address/0x53E82ABbb12638F09d9e624578ccB666217a765e",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbUSDC",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102174",
-        "url": "https://etherscan.io/address/0x6d4f9f9f8f0155509ecd6Ac6c544fF27999845CC",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbUSDT",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102175",
-        "url": "https://etherscan.io/address/0x2DC70fb75b88d2eB4715bc06E1595E6D97c34DFF",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbETH",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102176",
-        "url": "https://etherscan.io/address/0x2C24B57e2CCd1f273045Af6A5f632504C432374F",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbWBTC",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102177",
-        "url": "https://etherscan.io/address/0x417d01B64Ea30C4E163873f3a1f77b727c689e02",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "Vault Bridge MigrationManager",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102178",
-        "url": "https://etherscan.io/address/0xb5bADA33542a05395d504a25885e02503A957Bb3",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbUSDC LayerZero Share OFT Adapter",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102179",
-        "url": "https://etherscan.io/address/0x839dC0cFF5e263F56C9810560adF8Ea40E95Ab82",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbUSDT LayerZero Share OFT Adapter",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102180",
-        "url": "https://etherscan.io/address/0x8F45F7ACD4b9FC0B446902790F304d444dfF949b",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbETH LayerZero Share OFT Adapter",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102181",
-        "url": "https://etherscan.io/address/0x8d09C41229F07AD098ffB5faD239Dd87D2c131D4",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbWBTC LayerZero Share OFT Adapter",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102182",
-        "url": "https://katanascan.com/address/0x807275727Dd3E640c5F2b5DE7d1eC72B4Dd293C0",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbUSDC LayerZero MintBurn OFT Adapter",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102183",
-        "url": "https://katanascan.com/address/0x4690f346337eD8737BeA462ac71Ff16Ef95B985E",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbUSDT LayerZero MintBurn OFT Adapter",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102184",
-        "url": "https://katanascan.com/address/0x694d1697F6909361775139357d99fb60b5caB683",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbETH LayerZero MintBurn OFT Adapter",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102185",
-        "url": "https://katanascan.com/address/0x8169e532Bc781985e155037db1F96c267a520DFC",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbWBTC LayerZero MintBurn OFT Adapter",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102186",
-        "url": "https://etherscan.io/address/0x8A35897fda9E024d2aC20a937193e099679eC477",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbUSDC OVault Composer",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "102187",
-        "url": "https://etherscan.io/address/0x7b6Dd022E7ed1daBCf0c3537f710eb5C8f2566E9",
-        "type": "smart_contract",
-        "addedAt": "2026-12-14T15:24:29.927Z",
-        "revision": 0,
-        "description": "vbUSDT OVault Composer",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      }
-    ],
-    "assetsBodyV2": null,
-    "boostedIntroEvaluating": "",
-    "boostedIntroFinished": "",
-    "boostedIntroLive": "",
-    "boostedIntroStartingIn": "",
-    "boostedLeaderboard": [],
-    "boostedSummaryReport": null,
-    "ecosystem": [],
-    "endDate": null,
-    "evaluationEndDate": null,
-    "features": [
-      "Subscription Plan: Essential",
-      "Managed Triage: Time Saver",
-      "Pay to Mediate",
-      "Payout Flow",
-      "Pay to Submit",
-      "Pay to Mediate - No Free Mediations"
-    ],
-    "hideAssetsInScope": null,
-    "immunefiStandard": true,
-    "inviteOnly": false,
-    "kyc": true,
-    "language": [],
-    "launchDate": "2026-02-11T14:57:23.000Z",
-    "isPaused": false,
-    "pausedAt": null,
-    "pausedMessage": null,
-    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/program-logos/phuongn%40immunefi.com-IIZaco2x4WFmJ9SSnn33a-UJclQl91ZY5ZpTKCtaGRU7vOEw1kn9.png",
-    "maxBounty": 80000,
-    "outOfScopeAndRules": null,
-    "pocPerTypeAndSeverity": [
-      "smart_contract - critical",
-      "smart_contract - high",
-      "smart_contract - medium"
-    ],
-    "primaryPaymentWallet": "EVM",
-    "prioritizedVulnerabilities": "_blank_",
-    "productType": [],
-    "programOverview": "Katana is a chain designed specifically for DeFi. It rethinks DeFi to offer what users care about most: deeper liquidity and higher yields, all in a sustainable way. This happens through mechanisms to ensure that all liquidity on Katana is absorbed in only one lending protocol (Morpho), one spot DEX (Sushi), which are the core applications on Katana with hundreds of applications building on top of them. This is achieved with a unique approach to maximizing yield that can be used as incentives on the core applications, including from Vault Bridge, sequencer fees, and Agora USD revenue.\n\nKatana has deeply embedded, user-focused interoperability, using Agglayer for all users to onboard seamlessly. Katana uses ZK proofs to validate state transitions, allowing users to exit the chain without long wait periods.\n\nFor more information about Katana, please visit [https://katana.network/](https://katana.network/)\n\nKatana provides rewards in USDC on Ethereum, denominated in USD. For more details about the payment process, please view the Rewards by Threat Level section further below.\n\n__Responsible Publication__\n\nKatana adheres to **Category 3: Approval Required**. This Policy determines what information researchers are allowed to make public from their submitted bug reports. For more information about the category selected, please refer to our [Responsible Publication](https://immunefi.com/responsible-publication/) page.\n\n__Primacy of Impact vs Primacy of Rules__\n\nKatana adheres to the Primacy of Impact for the following impacts:\n- Smart Contract  —  Critical\n- Smart Contract  —  High\n- Smart Contract  —  Medium\n\nPrimacy of Impact means that the impact is prioritized rather than a specific asset. This encourages security researchers to report on all bugs with an in-scope impact, even if the affected assets are not in scope. \n\nFor more information, please see [Best Practices: Primacy of Impact ](https://immunefisupport.zendesk.com/hc/en-us/articles/12340245635089-Best-Practices-Primacy-of-Impact)\n\nWhen submitting a report on Immunefi’s dashboard, the security researcher should select the Primacy of Impact asset placeholder. If the team behind this project has multiple programs, those other programs are not covered under Primacy of Impact for this program. Instead, check if those other projects have a bug bounty program on Immunefi.\n\nIf the project has any testnet and/or mock files, those will not be covered under Primacy of Impact.\n\nAll other impacts are considered under the Primacy of Rules, which means that they are bound by the terms and conditions set within this program.\n\n__Proof of Concept (PoC) Requirements__\n\nA PoC, demonstrating the bug's impact, is required for this program and has to comply with the [Immunefi PoC Guidelines and Rules](https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules).\n\n__Previous Audits__\n\nKatana’s completed audit reports can be found here:\n\n- [https://github.com/katana-network/kat-token/tree/main/audit](https://github.com/katana-network/kat-token/tree/main/audit)\n- [https://github.com/agglayer/vault-bridge/tree/v1.0.0/audit](https://github.com/agglayer/vault-bridge/tree/v1.0.0/audit)\n- [https://github.com/yearn/yearn-vaults-v3/tree/master/audits](https://github.com/yearn/yearn-vaults-v3/tree/master/audits)\n- [https://github.com/agglayer/lxly-bridge-and-call/tree/main/audit](https://github.com/agglayer/lxly-bridge-and-call/tree/main/audit)\n- [https://github.com/agglayer/ulxly-contracts/tree/develop/audits](https://github.com/agglayer/ulxly-contracts/tree/develop/audits)\n\nAny unfixed vulnerabilities mentioned in these reports are not eligible for a reward.",
-    "programType": [
-      "Smart Contract"
-    ],
-    "project": "Katana",
-    "projectType": [],
-    "rewardsBody": "Rewards are distributed according to the impact of the vulnerability based on the [Immunefi Vulnerability Severity Classification System V2.3. ](https://immunefi.com/immunefi-vulnerability-severity-classification-system-v2-3/)\n\n__Reward Calculation for Critical Level Reports__\n\nFor critical smart contract bugs, the reward amount is 10% of the funds directly affected up to a maximum of **USD 80 000**. The calculation of the amount of funds at risk is based on the time and date the bug report is submitted. However, a minimum reward of **USD 20 000** is to be rewarded in order to incentivize security researchers against withholding a critical bug report.\n\n__Repeatable Attack Limitations__\n\n- If the smart contract where the vulnerability exists can be upgraded or paused, only the initial attack will be considered for a reward. \n- The amount of funds at risk will be calculated with the impact of the first attack being at **100%** and then a reduction of **50%** from the amount of the first attack for every **2 hours** the attack needs for subsequent attacks from the first attack, rounded down. \n\n__Reward Calculation for High Level Reports__\n\nHigh vulnerabilities concerning theft/permanent freezing of unclaimed yield/royalties are rewarded within a range of **USD 3 000 to USD 15 000** with the reward calculated based on **100%** of the funds at risk, though capped at the maximum high reward\nIn the event of temporary freezing, 10% of frozen funds for the first 24 hours, doubling every additional 24 hours up to the high maximum; freezes below $1,000 or 24 hours are out of scope.\n\n__Reward Payment Terms__\n\nPayouts are handled by the Katana team directly and are denominated in USD. However, payments are done in USDC on Ethereum.\n\nThe calculation of the net amount rewarded is based on the average price between CoinMarketCap.com and CoinGecko.com at the time the bug report was submitted. No adjustments are made based on liquidity availability.",
-    "rewardsPool": 0,
-    "primaryPool": 0,
-    "allStarsPool": 0,
-    "podiumPool": 0,
-    "rewardsToken": "USDC",
-    "slug": "katana",
-    "tenPercentEconomicRule": false,
-    "updatedDate": "2026-12-14T15:24:30.093Z",
-    "impactsBody": null,
-    "websiteUrl": "https://katana.network/",
-    "githubUrl": "https://github.com/katana-network",
-    "eligibilityCriteria": [
-      "no_ofac_sdn",
-      "no_official_contributor",
-      "no_employee",
-      "no_auditor"
-    ],
-    "responsiblePublicationCategory": "category_3",
-    "description": "Katana is a chain designed specifically for DeFi. It rethinks DeFi to offer what users care about most: deeper liquidity and higher yields, all in a sustainable way. This happens through mechanisms to ensure that all liquidity on Katana is absorbed in only one lending protocol (Morpho), one spot DEX (Sushi), which are the core applications on Katana with hundreds of applications building on top of them. This is achieved with a unique approach to maximizing yield that can be used as incentives on the core applications, including from Vault Bridge, sequencer fees, and Agora USD revenue.",
-    "knownIssues": [
-      {
-        "id": 1315,
-        "link": "https://github.com/agglayer/lxly-bridge-and-call/tree/3826c37ea7be36eaeba8decae8ef1479203f71e7/src",
-        "description": "Issue that talks about Destination Address = address(0) AggLayer bridge exploit path relying on where the destinationAddress is set to zero , this is considered OOS.",
-        "lastUpdatedAt": "2026-02-11T00:00:00.000Z",
-        "relatedImpactInScope": "smart_contract"
-      },
-      {
-        "id": 1314,
-        "link": "https://github.com/agglayer/lxly-bridge-and-call/tree/3826c37ea7be36eaeba8decae8ef1479203f71e7/src",
-        "description": "JumpPoint Behavior: Issues that occur within the bridge-and-call logic that lead to funds being \"stuck\" at a JumpPoint contract only.",
-        "lastUpdatedAt": "2026-02-11T00:00:00.000Z",
-        "relatedImpactInScope": "smart_contract"
-      }
-    ],
-    "defaultOutOfScopeBlockchain": null,
-    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
-    "defaultOutOfScopeWebAndApplications": null,
-    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
-    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
-    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
-    "customOutOfScopeInformation": "- Any vulnerability originating in the AggLayer bridge contracts is out of scope unless it results in direct, irreversible loss of funds from the Vault Bridge contracts.",
-    "customProhibitedActivities": [],
-    "impacts": [
-      {
-        "id": 29,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Smart contract unable to operate due to lack of token funds"
-      },
-      {
-        "id": 27,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Temporary freezing of funds"
-      },
-      {
-        "id": 5894,
-        "type": "smart_contract",
-        "severity": "low",
-        "title": "Griefing (e.g. no profit motive for an attacker, but damage to the users or the protocol)"
-      },
-      {
-        "id": 14,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Manipulation of governance voting result deviating from voted outcome and resulting in a direct change from intended effect of original results"
-      },
-      {
-        "id": 15,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
-      },
-      {
-        "id": 17,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Permanent freezing of funds"
-      },
-      {
-        "id": 21,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Unintended alteration of what the NFT represents (e.g. token URI, payload, artistic content)"
-      },
-      {
-        "id": 22,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Protocol insolvency"
-      },
-      {
-        "id": 23,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Theft of unclaimed yield"
-      },
-      {
-        "id": 25,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Permanent freezing of unclaimed yield"
-      },
-      {
-        "id": 5895,
-        "type": "smart_contract",
-        "severity": "low",
-        "title": "Theft of gas"
-      },
-      {
-        "id": 5896,
-        "type": "smart_contract",
-        "severity": "low",
-        "title": "Unbounded gas consumption"
-      }
-    ],
-    "rewards": [
-      {
-        "id": 54360,
-        "primacy": null,
-        "severity": "critical",
-        "assetType": "smart_contract",
-        "maxReward": 80000,
-        "minReward": 20000,
-        "rewardModel": "range",
-        "rewardCalculationPercentage": 10
-      },
-      {
-        "id": 54361,
-        "primacy": null,
-        "severity": "high",
-        "assetType": "smart_contract",
-        "maxReward": 15000,
-        "minReward": 3000,
-        "rewardModel": "range"
-      },
-      {
-        "id": 54362,
-        "primacy": null,
-        "severity": "medium",
-        "assetType": "smart_contract",
-        "fixedReward": 2000,
-        "rewardModel": "fixed"
-      },
-      {
-        "id": 54363,
-        "primacy": null,
-        "severity": "low",
-        "assetType": "smart_contract",
-        "fixedReward": 1000,
-        "rewardModel": "fixed"
-      }
-    ],
-    "audits": [
-      {
-        "id": "db_19beb347-e609-4468-92fe-042a97729bea",
-        "url": "https://github.com/katana-network/kat-token/tree/main/audit",
-        "auditor": "Audit",
-        "date": "2026-02-11T00:00:00.000Z"
-      },
-      {
-        "id": "db_d7531560-5c09-4fc9-8624-3400c462c971",
-        "url": "https://github.com/agglayer/vault-bridge/tree/v1.0.0/audit",
-        "auditor": "Audit",
-        "date": "2026-02-11T00:00:00.000Z"
-      },
-      {
-        "id": "db_58a93c34-618d-4617-af68-8cf22d8e70c9",
-        "url": "https://github.com/yearn/yearn-vaults-v3/tree/master/audits",
-        "auditor": "Audit",
-        "date": "2026-02-11T00:00:00.000Z"
-      },
-      {
-        "id": "db_2581d05d-ff2b-4f83-bb92-b804945c08cf",
-        "url": "https://github.com/agglayer/lxly-bridge-and-call/tree/main/audit",
-        "auditor": "Audit",
-        "date": "2026-02-11T00:00:00.000Z"
-      },
-      {
-        "id": "db_425b3aa3-ee36-4661-95ae-3a0235c2fba7",
-        "url": "https://github.com/agglayer/ulxly-contracts/tree/develop/audits",
-        "auditor": "Audit",
-        "date": "2026-02-11T00:00:00.000Z"
-      }
-    ]
   },
   {
     "assets": [
@@ -78462,1054 +79480,6 @@
         "url": "https://docs.parallel.best/security/audits",
         "auditor": "All Audits",
         "date": "2026-04-10T00:00:00.000Z"
-      }
-    ]
-  },
-  {
-    "assets": [
-      {
-        "id": "98904",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/SSZ.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Set of utilities for working with SSZ serialisation and merklelisation",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98905",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/LinkedListStorageHelper.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "A linked list storage helper to test internal functions",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98906",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/LinkedListStorage.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "A linked list storage helper for the deposit requests queue data",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98907",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/BeaconStateVerifier.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Verifier for beacon state proofs",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98908",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/AddressSetStorage.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Address set storage helper for RocketStorage data",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98909",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/AddressQueueStorage.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Address queue storage helper for RocketStorage data ",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98910",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/token/RocketTokenRPL.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "RPL token contract",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98911",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/token/RocketTokenRETH.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "rETH liquid staking token contract",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98912",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/RocketVault.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The RocketVault contract must not be upgraded",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98913",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/RocketStorage.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The primary persistent storage for Rocket Pool",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98914",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/RocketBase.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Base settings / modifiers for each contract in Rocket Pool",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98915",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketSmoothingPool.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Receives priority fees and MEV via fee_recipient",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98916",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketRewardsPool.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Holds RPL and ETH generated by the network for distribution each reward cycle",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98917",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketMerkleDistributorMainnet.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Mainnet merkle reward claim distributor",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98918",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketClaimDAO.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Recipient of pDAO RPL from inflation. Performs treasury spends and handles recurring payments.",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98919",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeStaking.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Handles staking of RPL by node operators",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98920",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeManager.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Node registration and management",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98921",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributorStorageLayout.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "RocketNodeDistributor storage layout",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98922",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributorFactory.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "RocketNodeDistributor Create2 factory",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98923",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributorDelegate.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Contains the logic for RocketNodeDistributors",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98924",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributor.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Execution layer reward fee recipient for non-smoothing pool minipool operators",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98925",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDeposit.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Entry point for node operators to perform deposits for the creation of new validators on the network",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98926",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkVoting.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Accounting for snapshotting of governance related values based on block numbers",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98927",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkSnapshotsTime.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Accounting for snapshotting of values based on block timestamps",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98928",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkSnapshots.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Accounting for snapshotting of values based on block numbers",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98929",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkRevenues.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Handles the calculations of revenue splits for the protocol's Universal Adjustable Revenue Split",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98930",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkPrices.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Oracle contract for network token price data",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98931",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkPenalties.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Applies penalties to minipools for MEV theft",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98932",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkFees.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Network node demand and commission rate",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98933",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkBalances.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Oracle contract for network balance data",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98934",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolStorageLayout.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The RocketMinipool contract storage layout, shared by RocketMinipoolDelegate",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98935",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolQueue.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Minipool queueing for deposit assignment",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98936",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolPenalty.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Non-upgradable contract which gives guardian control over maximum penalty rates",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98937",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolManager.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Minipool creation",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98938",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolFactory.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Performs CREATE2 deployment of minipool contracts",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98939",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolDelegate.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Minipools exclusively DELEGATECALL into this contract it is never called directly",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98940",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolBondReducer.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Handles bond reduction window and trusted node cancellation",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98941",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolBase.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Contains the initialisation and delegate upgrade logic for minipools",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98942",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolStorageLayout.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The RocketMegapool contract storage layout",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98943",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolProxy.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Contains the initialisation and delegate upgrade logic for megapools.",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98944",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolPenalties.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Applies penalties to megapools for MEV theft",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98945",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolManager.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Handles protocol-level megapool functionality",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98946",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolFactory.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Performs deterministic deployment of megapool delegate contracts and handles deprecation of old ones",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98947",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolDelegateBase.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "All megapool delegate contracts must extend this base to include the expected deprecation functionality",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98948",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolDelegate.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "This contract manages multiple validators belonging to an individual node operator.",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98949",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/deposit/RocketDepositPool.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Accepts user deposits and mints rETH; handles assignment of deposited ETH to megapools",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98950",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurityUpgrade.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Proposal contract for the security council upgrade veto powers",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98951",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurityProposals.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Proposal contract for the security council",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98952",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurityActions.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Executes proposals which affect security council members",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98953",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurity.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The Rocket Pool Security Council DAO",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98954",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/RocketDAOProposal.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "A DAO proposal",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98955",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsSecurity.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Protocol parameters relating to the security council",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98956",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsRewards.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Settings relating to RPL reward intervals",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98957",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsProposals.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Settings related to proposals in the protocol DAO",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98958",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNode.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Network auction settings",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98959",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNetwork.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Network auction settings",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98960",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMinipool.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Network minipool settings",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98961",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMegapool.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Network megapool settings",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98962",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsInflation.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "RPL Inflation settings in RP",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98963",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsDeposit.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Network deposit settings",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98964",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsAuction.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Network auction settings",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98965",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettings.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Protocol DAO settings",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98966",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolVerifier.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Implements the protocol DAO optimistic fraud proof proposal system",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98967",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolProposals.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Manages protocol DAO proposals",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98968",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolProposal.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Manages protocol DAO proposals",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98969",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolActions.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The Rocket Pool Network DAO Actions",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98970",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocol.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The Rocket Pool Protocol DAO (pDAO)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98971",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsRewards.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The Trusted Node DAO Rewards settings",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98972",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsProposals.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The Trusted Node DAO Members",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98973",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMinipool.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The Trusted Node DAO Minipool settings",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98974",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMembers.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The Trusted Node DAO Members",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98975",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettings.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Trusted node settings",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98976",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrustedUpgrade.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Handles network contract upgrades",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98977",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrustedProposals.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The Trusted Node DAO Proposals",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98978",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrustedActions.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The Trusted Node DAO Actions",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98979",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrusted.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "The Trusted Node DAO",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "98980",
-        "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/auction/RocketAuctionManager.sol",
-        "type": "smart_contract",
-        "addedAt": "2026-02-17T13:18:36.488Z",
-        "revision": 0,
-        "description": "Facilitates RPL liquidation auctions",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      }
-    ],
-    "assetsBodyV2": "The Rocket Pool explainer series provides information about how Rocket Pool works; purpose, general concepts, actors, and interactions:\n\n__Part 1 - Overview and users of the protocol__\n[https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-1-8be4859e5fbd](https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-1-8be4859e5fbd)\n\n__Part 2 - The Protocol and Oracle Node DAO's__\n[https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-2-e0d346911fe1](https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-2-e0d346911fe1)\n\n __Part 3 - RPL & Tokenomics__\n[ https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-3-3029afb57d4c](https://medium.com/rocket-pool/rocket-pool-staking-protocol-part-3-3029afb57d4c)\n\nRocket Pool also has quick-start guides for:\n\n__Stakers__ [(https://medium.com/rocket-pool/rocket-pool-stakers-guide-2c5c324b1749)](https://medium.com/rocket-pool/rocket-pool-stakers-guide-2c5c324b1749) \n\n__Node Operators__ [(https://medium.com/rocket-pool/rocket-pool-node-quickstart-guide-d40bc3d0de6d)](https://medium.com/rocket-pool/rocket-pool-node-quickstart-guide-d40bc3d0de6d) \n\nComprehensive documentation can be found here: [https://docs.rocketpool.net/guides/](https://docs.rocketpool.net/guides/) \n\nFor additional reference, please view their GitHub here - [https://github.com/rocket-pool/rocketpool/tree/master.](https://github.com/rocket-pool/rocketpool/tree/master)",
-    "boostedIntroEvaluating": "",
-    "boostedIntroFinished": "",
-    "boostedIntroLive": "",
-    "boostedIntroStartingIn": "",
-    "boostedLeaderboard": [],
-    "boostedSummaryReport": null,
-    "ecosystem": [
-      "ETH"
-    ],
-    "endDate": null,
-    "evaluationEndDate": null,
-    "features": [
-      "Pay to Mediate",
-      "Pay to Submit",
-      "Pay to Mediate - No Free Mediations",
-      "Payout Flow"
-    ],
-    "hideAssetsInScope": null,
-    "immunefiStandard": true,
-    "inviteOnly": false,
-    "kyc": true,
-    "language": [
-      "Solidity"
-    ],
-    "launchDate": "2021-09-08T14:00:00.000Z",
-    "isPaused": false,
-    "pausedAt": null,
-    "pausedMessage": null,
-    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/14418-DXFyXv__MxF7LZmviqmzR.png",
-    "maxBounty": 150000,
-    "outOfScopeAndRules": ".",
-    "pocPerTypeAndSeverity": [
-      "smart_contract - critical",
-      "smart_contract - high",
-      "smart_contract - medium"
-    ],
-    "primaryPaymentWallet": "EVM",
-    "prioritizedVulnerabilities": "_blank_",
-    "productType": [
-      "Staking"
-    ],
-    "programOverview": "Rocket Pool is a decentralised, non-custodial, and community owned staking protocol for Ethereum. Rocket Pool aligns the interests of two user groups; those that wish to participate in tokenised liquid staking; and those that wish to stake ETH and run a node.                                                                    \t \n  - Liquid staking - in exchange for staking ETH with Rocket Pool, users receive our liquid staking token, which is fully composable in the DeFi landscape, while accruing value from ETH rewards generated in Ethereum's Beacon Chain.\n\n  - Node operators - running a node with Rocket Pool only requires 16 ETH per validator vs 32 ETH outside the protocol. Node operators earn greater returns in Rocket Pool than solo satking; they earn rewards on their own ETH, a commission on the protocol's ETH, and RPL rewards.\n\nFor more information about Rocket Pool, please visit [https://www.rocketpool.net/](https://www.rocketpool.net/).   \n\nThis bug bounty program is focused on their smart contracts and is focused on preventing the following impacts:\n\n  - Theft/loss of user funds\n  - Exploits leading to the protocol not honouring its commitment to liquid staking token holders and node operators",
-    "programType": [
-      "Smart Contract"
-    ],
-    "project": "Rocket Pool",
-    "projectType": [
-      "Defi",
-      "Infrastructure"
-    ],
-    "rewardsBody": "Payouts are handled by the __Rocket Pool__ team directly and are denominated in USD. However, payouts are done in __RPL__.\n\n#### Reward Calculation for Critical Level Reports\n\nFor critical smart contract bugs, the reward amount is 10% of the funds directly affected up to a maximum of **USD $150,000**. The calculation of the amount of funds at risk is based on the time and date the bug report is submitted. However, a minimum reward of **USD $15,000** is to be rewarded in order to incentivize security researchers against withholding a critical bug report.\n\n#### Repeatable Attack Limitations\n\n* If the smart contract where the vulnerability exists can be upgraded or paused, only the initial attack will be considered for a reward.   \n* The amount of funds at risk will be calculated with the impact of the first attack being at **100%** and then a reduction of **25%** from the amount of the first attack for every \\[**300 blocks\\]** the attack needs for subsequent attacks from the first attack, rounded down.\n\n#### Reward Calculation for High Level Reports\n\nHigh impacts concerning theft/permanent freezing of unclaimed yield/royalties are rewarded within a range of **$5,000** to **$15,000**.  with the reward calculated based on **100%** of the funds at risk, though capped at the maximum high reward.",
-    "rewardsPool": 0,
-    "primaryPool": 0,
-    "allStarsPool": 0,
-    "podiumPool": 0,
-    "rewardsToken": "RPL",
-    "slug": "rocketpool",
-    "tenPercentEconomicRule": false,
-    "updatedDate": "2026-11-24T13:01:35.520Z",
-    "impactsBody": null,
-    "websiteUrl": "https://rocketpool.net",
-    "githubUrl": "https://github.com/rocket-pool",
-    "eligibilityCriteria": [],
-    "responsiblePublicationCategory": null,
-    "description": "Rocket Pool is a decentralised, non-custodial, and community owned staking protocol for Ethereum. Rocket Pool aligns the interests of two user groups; those that wish to participate in tokenised liquid staking; and those that wish to stake ETH and run a node.",
-    "knownIssues": [
-      {
-        "id": 1497,
-        "link": "https://rocketpool.net/protocol/security#known-issues",
-        "description": "Known Issues",
-        "lastUpdatedAt": "2026-09-01T14:00:00.000Z",
-        "relatedImpactInScope": "smart_contract"
-      }
-    ],
-    "defaultOutOfScopeBlockchain": null,
-    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
-    "defaultOutOfScopeWebAndApplications": null,
-    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
-    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
-    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
-    "customOutOfScopeInformation": "Any submissions that match our known issues (https://rocketpool.net/protocol/security#known-issues) will be marked as spam.",
-    "customProhibitedActivities": [],
-    "impacts": [
-      {
-        "id": 6018,
-        "type": "smart_contract",
-        "severity": "low",
-        "title": "Griefing (e.g. no profit motive for an attacker, but damage to the users or the protocol)"
-      },
-      {
-        "id": 6019,
-        "type": "smart_contract",
-        "severity": "low",
-        "title": "Manipulation to gain unfair yield or commission advantage"
-      },
-      {
-        "id": 6020,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Manipulation of governance voting result deviating from voted outcome"
-      },
-      {
-        "id": 6021,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Temporary freezing of funds"
-      },
-      {
-        "id": 6029,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "Direct theft of principal user funds with value < $50,000 (excluding unclaimed yield), whether at-rest or in-motion"
-      },
-      {
-        "id": 6022,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Manipulation of governance voting result deviating from voted outcome with cost impact"
-      },
-      {
-        "id": 6023,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Direct theft of unclaimed yield, whether at-rest or in-motion"
-      },
-      {
-        "id": 6028,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Direct theft of principal user funds with value > $50,000 and <$150,000 (excluding unclaimed yield), whether at-rest or in-motion"
-      },
-      {
-        "id": 6027,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Direct theft of principal user funds exceeding $150,000 (excluding unclaimed yield), whether at-rest or in-motion"
-      },
-      {
-        "id": 6024,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Permanent freezing of funds (cannot be rescued)"
-      }
-    ],
-    "rewards": [
-      {
-        "id": 53219,
-        "primacy": null,
-        "severity": "critical",
-        "assetType": "smart_contract",
-        "maxReward": 150000,
-        "minReward": 15000,
-        "rewardModel": "range",
-        "rewardCalculationPercentage": 10
-      },
-      {
-        "id": 53220,
-        "primacy": null,
-        "severity": "high",
-        "assetType": "smart_contract",
-        "maxReward": 15000,
-        "minReward": 5000,
-        "rewardModel": "range"
-      },
-      {
-        "id": 53221,
-        "primacy": null,
-        "severity": "medium",
-        "assetType": "smart_contract",
-        "maxReward": 5000,
-        "rewardModel": "up_to"
-      },
-      {
-        "id": 53222,
-        "primacy": null,
-        "severity": "low",
-        "assetType": "smart_contract",
-        "maxReward": 1000,
-        "rewardModel": "up_to"
-      }
-    ],
-    "audits": [
-      {
-        "id": "1281",
-        "url": "https://github.com/trailofbits/publications/blob/master/reviews/RocketPool.pdf",
-        "auditor": "Trail of Bits",
-        "date": "2021-04-30T00:00:00.000Z"
-      },
-      {
-        "id": "1282",
-        "url": "https://rocketpool.net/files/audits/chainsafe-audit-houston.pdf",
-        "auditor": "ChainSafe",
-        "date": "2024-03-31T00:00:00.000Z"
-      },
-      {
-        "id": "1283",
-        "url": "https://consensys.net/diligence/audits/2021/04/rocketpool/",
-        "auditor": "Consensys Diligence",
-        "date": "2021-04-30T00:00:00.000Z"
-      },
-      {
-        "id": "1284",
-        "url": "https://rocketpool.net/files/audits/consensys-audit-redstone.pdf",
-        "auditor": "Consensys Diligence",
-        "date": "2022-05-31T00:00:00.000Z"
-      },
-      {
-        "id": "1285",
-        "url": "https://rocketpool.net/files/audits/consensys-audit-atlas.pdf",
-        "auditor": "Consensys Diligence",
-        "date": "2022-12-31T00:00:00.000Z"
-      },
-      {
-        "id": "1286",
-        "url": "https://consensys.io/diligence/audits/2023/12/rocket-pool-houston/",
-        "auditor": "Consensys Diligence",
-        "date": "2023-11-30T00:00:00.000Z"
-      },
-      {
-        "id": "1287",
-        "url": "https://rocketpool.net/files/audits/sigma-prime-audit.pdf",
-        "auditor": "Sigma Prime",
-        "date": "2021-04-30T00:00:00.000Z"
-      },
-      {
-        "id": "1288",
-        "url": "https://rocketpool.net/files/audits/sigma-prime-fix-review.pdf",
-        "auditor": "Sigma Prime",
-        "date": "2021-10-31T00:00:00.000Z"
-      },
-      {
-        "id": "1289",
-        "url": "https://rocketpool.net/files/audits/sigma-prime-audit-redstone.pdf",
-        "auditor": "Sigma Prime",
-        "date": "2022-05-31T00:00:00.000Z"
-      },
-      {
-        "id": "1290",
-        "url": "https://rocketpool.net/files/audits/sigma-prime-audit-atlas.pdf",
-        "auditor": "Sigma Prime",
-        "date": "2022-11-30T00:00:00.000Z"
-      },
-      {
-        "id": "1291",
-        "url": "https://rocketpool.net/files/audits/sigma-prime-audit-houston.pdf",
-        "auditor": "Sigma Prime",
-        "date": "2024-02-29T00:00:00.000Z"
-      },
-      {
-        "id": "1292",
-        "url": "https://rocketpool.net/files/audits/sigma-prime-houston-hotfix-review.pdf",
-        "auditor": "Sigma Prime",
-        "date": "2024-08-31T00:00:00.000Z"
-      },
-      {
-        "id": "1293",
-        "url": "https://rocketpool.net/files/audits/sigma-prime-audit-saturn-1.pdf",
-        "auditor": "Sigma Prime",
-        "date": "2026-02-05T00:00:00.000Z"
-      },
-      {
-        "id": "1294",
-        "url": "https://rocketpool.net/files/audits/bailsec-audit-saturn-1.pdf",
-        "auditor": "Bailsec",
-        "date": "2026-01-29T00:00:00.000Z"
-      },
-      {
-        "id": "1295",
-        "url": "https://rocketpool.net/files/audits/cantina-audit-saturn-1.pdf",
-        "auditor": "Cantina",
-        "date": "2025-12-22T00:00:00.000Z"
       }
     ]
   },

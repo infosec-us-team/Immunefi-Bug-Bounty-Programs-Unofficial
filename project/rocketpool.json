@@ -1,772 +1,762 @@
 {
   "assets": [
     {
-      "id": "98904",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/SSZ.sol",
+      "id": "102399",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketBase.sol",
       "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
+      "addedAt": "2026-12-21T06:18:37.089Z",
       "revision": 0,
-      "description": "Set of utilities for working with SSZ serialisation and merklelisation",
+      "description": "Base contract inherited by all network contracts, providing RocketStorage access and access-control modifiers",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
     {
-      "id": "98905",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/LinkedListStorageHelper.sol",
+      "id": "102400",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketStorage.sol",
       "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
+      "addedAt": "2026-12-21T06:18:37.089Z",
       "revision": 0,
-      "description": "A linked list storage helper to test internal functions",
+      "description": "Central eternal storage contract holding all network state and contract address registrations",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
     {
-      "id": "98906",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/LinkedListStorage.sol",
+      "id": "102401",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketVault.sol",
       "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
+      "addedAt": "2026-12-21T06:18:37.089Z",
       "revision": 0,
-      "description": "A linked list storage helper for the deposit requests queue data",
+      "description": "Vault holding ETH, RPL and rETH balances on behalf of network contracts, isolated from upgrades",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
     {
-      "id": "98907",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/BeaconStateVerifier.sol",
+      "id": "102402",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/auction/RocketAuctionManager.sol",
       "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
+      "addedAt": "2026-12-21T06:18:37.089Z",
       "revision": 0,
-      "description": "Verifier for beacon state proofs",
+      "description": "Auction manager for selling slashed RPL for ETH",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
     {
-      "id": "98908",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/AddressSetStorage.sol",
+      "id": "102403",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/RocketDAOProposal.sol",
       "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Shared proposal management (creation, voting, execution) for the oDAO and Security Council",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102404",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrusted.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO (oDAO) membership and state",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102405",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedActions.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO member actions (join, leave, challenge, bond handling)",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102406",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedProposals.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO proposal types and execution",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102407",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/RocketDAONodeTrustedUpgrade.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO network contract upgrade management, with Security Council veto",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102408",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettings.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Base contract for Oracle DAO settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102409",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMembers.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO member settings (quorum, bond, challenge parameters)",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102410",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMinipool.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO minipool settings (scrub period, cancellation quorum)",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102411",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsProposals.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO proposal settings (cooldown, vote and execution windows)",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102412",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsRewards.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO rewards settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102413",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocol.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO (pDAO) entry point and bootstrap mode",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102414",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolActions.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO actions",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102415",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolProposal.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO on-chain proposal lifecycle and voting",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102416",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolProposals.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO proposal types and execution (settings, treasury, Security Council)",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102417",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/RocketDAOProtocolVerifier.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Optimistic fraud-proof verification of Protocol DAO voting power trees",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102418",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettings.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Base contract for Protocol DAO settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102419",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsAuction.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO auction settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102420",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsDeposit.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO deposit pool settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102421",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsInflation.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO RPL inflation settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102422",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMegapool.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO megapool settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102423",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMinipool.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO minipool settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102424",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNetwork.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO network settings (balances, prices, fees, commission)",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102425",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNode.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO node operator settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102426",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsProposals.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO proposal settings (vote phases, quorum, bonds)",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102427",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsRewards.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO rewards settings (claimer percentages, interval)",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102428",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsSecurity.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO Security Council settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102429",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurity.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Security Council membership and state",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102430",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurityActions.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Security Council member actions (join, leave, kick)",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102431",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurityProposals.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Security Council proposal types and execution",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102432",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/dao/security/RocketDAOSecurityUpgrade.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Security Council contract upgrade proposals and veto",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102433",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/deposit/RocketDepositPool.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Deposit pool accepting user ETH deposits and assigning ETH to the validator queue",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102434",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolDelegate.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Megapool delegate implementing node operator validator management, distribution and exits",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102435",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolDelegateBase.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Base contract for megapool delegate implementations",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102436",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolFactory.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Factory deploying per-node megapool proxy contracts",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102437",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolManager.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Megapool manager for validator registration and beacon state proof submission",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102438",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolPenalties.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO-applied megapool penalties",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102439",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolProxy.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Per-node megapool proxy forwarding calls to the megapool delegate",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102440",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/megapool/RocketMegapoolStorageLayout.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Shared storage layout for megapool proxy and delegate",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102441",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolBase.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Minipool proxy base forwarding calls to the minipool delegate",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102442",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolBondReducer.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Minipool bond reduction process",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102443",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolDelegate.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Minipool delegate implementing legacy minipool validator logic",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102444",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolFactory.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Factory deploying minipool contracts",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102445",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolManager.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Minipool registry and lifecycle management",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102446",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolPenalty.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Minipool penalty rates",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102447",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolQueue.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Legacy minipool deposit queue",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102448",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/minipool/RocketMinipoolStorageLayout.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Shared storage layout for minipool base and delegate",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102449",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkBalances.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO submission of network ETH and rETH balances",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102450",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkFees.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Network node commission fee calculation",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102451",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkPenalties.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO submission of network penalties",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102452",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkPrices.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Oracle DAO submission of the RPL price",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102453",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkRevenues.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Network revenue split between node operators, rETH holders and the pDAO",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102454",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkSnapshots.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Block-number based snapshot storage for historical values",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102455",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkSnapshotsTime.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Timestamp based snapshot storage for historical values",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102456",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/network/RocketNetworkVoting.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Voting power and delegation for the Protocol DAO",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102457",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDeposit.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Node operator ETH deposits for creating validators and credit handling",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102458",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributor.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Per-node fee distributor proxy",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102459",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributorDelegate.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Fee distributor delegate splitting execution layer rewards between node and rETH",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102460",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributorFactory.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Factory deploying per-node fee distributor proxies",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102461",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeDistributorStorageLayout.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Shared storage layout for fee distributor proxy and delegate",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102462",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeManager.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Node operator registration and node settings",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102463",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/node/RocketNodeStaking.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Node operator RPL staking, unstaking and withdrawal",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102464",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketClaimDAO.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Protocol DAO treasury and recurring payment contracts",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102465",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketMerkleDistributorMainnet.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Merkle distributor for node operator RPL and ETH reward claims",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102466",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketRewardsPool.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Rewards interval submission and distribution of RPL inflation and smoothing pool rewards",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102467",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/rewards/RocketSmoothingPool.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Smoothing pool holding pooled execution layer rewards",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102468",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/token/RocketTokenRETH.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "rETH liquid staking token",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102469",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/token/RocketTokenRPL.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "RPL token with inflation",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102470",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/AddressQueueStorage.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
+      "revision": 0,
+      "description": "Address queue storage helper for RocketStorage data",
+      "isSafeHarbor": false,
+      "isPrimacyOfImpact": false
+    },
+    {
+      "id": "102471",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/AddressSetStorage.sol",
+      "type": "smart_contract",
+      "addedAt": "2026-12-21T06:18:37.089Z",
       "revision": 0,
       "description": "Address set storage helper for RocketStorage data",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
     {
-      "id": "98909",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/util/AddressQueueStorage.sol",
+      "id": "102472",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/BeaconStateVerifier.sol",
       "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
+      "addedAt": "2026-12-21T06:18:37.089Z",
       "revision": 0,
-      "description": "Address queue storage helper for RocketStorage data ",
+      "description": "Verifier for beacon state proofs",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
     {
-      "id": "98910",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/token/RocketTokenRPL.sol",
+      "id": "102473",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/LinkedListStorage.sol",
       "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
+      "addedAt": "2026-12-21T06:18:37.089Z",
       "revision": 0,
-      "description": "RPL token contract",
+      "description": "A linked list storage helper for the deposit requests queue data",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     },
     {
-      "id": "98911",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/token/RocketTokenRETH.sol",
+      "id": "102474",
+      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/util/SSZ.sol",
       "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
+      "addedAt": "2026-12-21T06:18:37.089Z",
       "revision": 0,
-      "description": "rETH liquid staking token contract",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98912",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/RocketVault.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The RocketVault contract must not be upgraded",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98913",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/RocketStorage.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The primary persistent storage for Rocket Pool",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98914",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/RocketBase.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Base settings / modifiers for each contract in Rocket Pool",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98915",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketSmoothingPool.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Receives priority fees and MEV via fee_recipient",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98916",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketRewardsPool.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Holds RPL and ETH generated by the network for distribution each reward cycle",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98917",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketMerkleDistributorMainnet.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Mainnet merkle reward claim distributor",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98918",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/rewards/RocketClaimDAO.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Recipient of pDAO RPL from inflation. Performs treasury spends and handles recurring payments.",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98919",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeStaking.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Handles staking of RPL by node operators",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98920",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeManager.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Node registration and management",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98921",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributorStorageLayout.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "RocketNodeDistributor storage layout",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98922",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributorFactory.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "RocketNodeDistributor Create2 factory",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98923",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributorDelegate.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Contains the logic for RocketNodeDistributors",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98924",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDistributor.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Execution layer reward fee recipient for non-smoothing pool minipool operators",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98925",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/node/RocketNodeDeposit.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Entry point for node operators to perform deposits for the creation of new validators on the network",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98926",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkVoting.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Accounting for snapshotting of governance related values based on block numbers",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98927",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkSnapshotsTime.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Accounting for snapshotting of values based on block timestamps",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98928",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkSnapshots.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Accounting for snapshotting of values based on block numbers",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98929",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkRevenues.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Handles the calculations of revenue splits for the protocol's Universal Adjustable Revenue Split",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98930",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkPrices.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Oracle contract for network token price data",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98931",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkPenalties.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Applies penalties to minipools for MEV theft",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98932",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkFees.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Network node demand and commission rate",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98933",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/network/RocketNetworkBalances.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Oracle contract for network balance data",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98934",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolStorageLayout.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The RocketMinipool contract storage layout, shared by RocketMinipoolDelegate",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98935",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolQueue.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Minipool queueing for deposit assignment",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98936",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolPenalty.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Non-upgradable contract which gives guardian control over maximum penalty rates",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98937",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolManager.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Minipool creation",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98938",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolFactory.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Performs CREATE2 deployment of minipool contracts",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98939",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolDelegate.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Minipools exclusively DELEGATECALL into this contract it is never called directly",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98940",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolBondReducer.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Handles bond reduction window and trusted node cancellation",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98941",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/minipool/RocketMinipoolBase.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Contains the initialisation and delegate upgrade logic for minipools",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98942",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolStorageLayout.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The RocketMegapool contract storage layout",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98943",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolProxy.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Contains the initialisation and delegate upgrade logic for megapools.",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98944",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolPenalties.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Applies penalties to megapools for MEV theft",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98945",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolManager.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Handles protocol-level megapool functionality",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98946",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolFactory.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Performs deterministic deployment of megapool delegate contracts and handles deprecation of old ones",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98947",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolDelegateBase.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "All megapool delegate contracts must extend this base to include the expected deprecation functionality",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98948",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/megapool/RocketMegapoolDelegate.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "This contract manages multiple validators belonging to an individual node operator.",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98949",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/deposit/RocketDepositPool.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Accepts user deposits and mints rETH; handles assignment of deposited ETH to megapools",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98950",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurityUpgrade.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Proposal contract for the security council upgrade veto powers",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98951",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurityProposals.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Proposal contract for the security council",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98952",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurityActions.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Executes proposals which affect security council members",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98953",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/security/RocketDAOSecurity.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The Rocket Pool Security Council DAO",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98954",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/RocketDAOProposal.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "A DAO proposal",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98955",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsSecurity.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Protocol parameters relating to the security council",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98956",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsRewards.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Settings relating to RPL reward intervals",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98957",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsProposals.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Settings related to proposals in the protocol DAO",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98958",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNode.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Network auction settings",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98959",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsNetwork.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Network auction settings",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98960",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMinipool.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Network minipool settings",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98961",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsMegapool.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Network megapool settings",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98962",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsInflation.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "RPL Inflation settings in RP",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98963",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsDeposit.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Network deposit settings",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98964",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettingsAuction.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Network auction settings",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98965",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/settings/RocketDAOProtocolSettings.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Protocol DAO settings",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98966",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolVerifier.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Implements the protocol DAO optimistic fraud proof proposal system",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98967",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolProposals.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Manages protocol DAO proposals",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98968",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolProposal.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Manages protocol DAO proposals",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98969",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocolActions.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The Rocket Pool Network DAO Actions",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98970",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/protocol/RocketDAOProtocol.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The Rocket Pool Protocol DAO (pDAO)",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98971",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsRewards.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The Trusted Node DAO Rewards settings",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98972",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsProposals.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The Trusted Node DAO Members",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98973",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMinipool.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The Trusted Node DAO Minipool settings",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98974",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettingsMembers.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The Trusted Node DAO Members",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98975",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/settings/RocketDAONodeTrustedSettings.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Trusted node settings",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98976",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrustedUpgrade.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Handles network contract upgrades",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98977",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrustedProposals.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The Trusted Node DAO Proposals",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98978",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrustedActions.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The Trusted Node DAO Actions",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98979",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/dao/node/RocketDAONodeTrusted.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "The Trusted Node DAO",
-      "isSafeHarbor": false,
-      "isPrimacyOfImpact": false
-    },
-    {
-      "id": "98980",
-      "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4/contracts/contract/auction/RocketAuctionManager.sol",
-      "type": "smart_contract",
-      "addedAt": "2026-02-17T13:18:36.488Z",
-      "revision": 0,
-      "description": "Facilitates RPL liquidation auctions",
+      "description": "Set of utilities for working with SSZ serialisation and merkleisation",
       "isSafeHarbor": false,
       "isPrimacyOfImpact": false
     }
@@ -830,7 +820,7 @@
   "rewardsToken": "RPL",
   "slug": "rocketpool",
   "tenPercentEconomicRule": false,
-  "updatedDate": "2026-11-24T13:01:35.520Z",
+  "updatedDate": "2026-12-21T06:18:37.356Z",
   "impactsBody": null,
   "websiteUrl": "https://rocketpool.net",
   "githubUrl": "https://github.com/rocket-pool",
@@ -918,7 +908,7 @@
   ],
   "rewards": [
     {
-      "id": 53219,
+      "id": 54549,
       "primacy": null,
       "severity": "critical",
       "assetType": "smart_contract",
@@ -928,7 +918,7 @@
       "rewardCalculationPercentage": 10
     },
     {
-      "id": 53220,
+      "id": 54550,
       "primacy": null,
       "severity": "high",
       "assetType": "smart_contract",
@@ -937,7 +927,7 @@
       "rewardModel": "range"
     },
     {
-      "id": 53221,
+      "id": 54551,
       "primacy": null,
       "severity": "medium",
       "assetType": "smart_contract",
@@ -945,7 +935,7 @@
       "rewardModel": "up_to"
     },
     {
-      "id": 53222,
+      "id": 54552,
       "primacy": null,
       "severity": "low",
       "assetType": "smart_contract",
