@@ -2,6 +2,241 @@
   {
     "assets": [
       {
+        "id": "db_75488acf-03d4-4fa6-9e64-83ffe1c76da7",
+        "url": "https://snowtrace.io/address/0x156102CBe1DEA177cF2c5C68CaE5B7837d5C46f3",
+        "type": "smart_contract",
+        "addedAt": "2026-12-10T08:53:01.825Z",
+        "revision": 0,
+        "description": "PortfolioSeal",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102475",
+        "url": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/ForgeVaultV2.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-22T07:05:59.837Z",
+        "revision": 0,
+        "description": "ForgeVaultV2 (not deployed - source at commit)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102476",
+        "url": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/ForgeFactoryV2.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-22T07:05:59.837Z",
+        "revision": 0,
+        "description": "ForgeFactoryV2 and ForgeVaultV2Deployer (not deployed - source at commit)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102477",
+        "url": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/libraries/WaterfallDistributor.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-22T07:05:59.837Z",
+        "revision": 0,
+        "description": "WaterfallDistributor (not deployed - source at commit)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102478",
+        "url": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/libraries/MeridianMath.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-22T07:05:59.837Z",
+        "revision": 0,
+        "description": "MeridianMath (not deployed - source at commit)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "102479",
+        "url": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/interfaces/IPortfolioSealLike.sol",
+        "type": "smart_contract",
+        "addedAt": "2026-12-22T07:05:59.837Z",
+        "revision": 0,
+        "description": "IPortfolioSealLike (not deployed - source at commit)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      }
+    ],
+    "assetsBodyV2": "**Vault contracts.** ForgeVaultV2, its factory and the loss waterfall are not deployed yet. Their source at commit 40d69402835026df50ef90aa95c92cd2aed10d41 of https://github.com/PlyraCode/plyra-protocol is in scope: src/forge/ForgeVaultV2.sol, src/forge/ForgeFactoryV2.sol (with ForgeVaultV2Deployer), src/libraries/WaterfallDistributor.sol, src/libraries/MeridianMath.sol and src/forge/interfaces/IPortfolioSealLike.sol. ForgeVaultV2 has no owner or admin. Plyra will deploy the vault contracts from this commit without further changes. If Plyra adds or changes a vault contract, its commit is added to this page before the contract holds any funds. Reports on them are judged on that source, deployed locally as described under Proof of concept. When the vault contracts are deployed, this page is updated to list the deployed addresses. Until that update is published, the source at the listed commit stays in scope and the deployed contracts are not. From the date of the update, the deployed contracts are in scope instead of the commit. Each report is judged under the program as it was when the report was submitted.\n\nAnything not listed under Assets in Scope is out of scope.",
+    "boostedIntroEvaluating": "",
+    "boostedIntroFinished": "",
+    "boostedIntroLive": "",
+    "boostedIntroStartingIn": "",
+    "boostedLeaderboard": [],
+    "boostedSummaryReport": null,
+    "ecosystem": [
+      "Avalanche"
+    ],
+    "endDate": null,
+    "evaluationEndDate": null,
+    "features": [
+      "Pay to Mediate",
+      "Pay to Submit",
+      "Pay to Mediate - No Free Mediations",
+      "Subscription Plan: Essential"
+    ],
+    "hideAssetsInScope": null,
+    "immunefiStandard": false,
+    "inviteOnly": false,
+    "kyc": true,
+    "language": [
+      "Solidity"
+    ],
+    "launchDate": "2026-12-21T13:30:00.000Z",
+    "isPaused": false,
+    "pausedAt": null,
+    "pausedMessage": null,
+    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/program-logos/mateus.paderes%40immunefi.com-0bVbQBdIGgN01-2IEmOkS.png",
+    "maxBounty": 1000,
+    "outOfScopeAndRules": null,
+    "pocPerTypeAndSeverity": [
+      "smart_contract - critical"
+    ],
+    "primaryPaymentWallet": "EVM",
+    "prioritizedVulnerabilities": "_blank_",
+    "productType": [],
+    "programOverview": "This program covers PortfolioSeal on Avalanche C-Chain and the source code of Plyra's vault contracts before they are deployed.\n\n**PortfolioSeal** is a plain contract, not a proxy: it cannot be upgraded or paused. Its verified source on Snowtrace is the code in scope. It holds no funds. Each tenant (a lender) has a registered publisher key that publishes a seal for each day: the Merkle roots, digests and counts of that day's loan book and receipts. A tenant can also have an institution key that confirms a seal. The owner, a Safe multisig, registers tenants and replaces their keys.",
+    "programType": [
+      "Smart Contract"
+    ],
+    "project": "Plyra",
+    "projectType": [],
+    "rewardsBody": "Every valid Critical report is paid USD 1,000. The reward is a fixed amount and not a share of the funds at risk, for every asset in scope, including the vault contracts after they are deployed, until this section is changed. The reward is fixed: repeating an attack does not change it. Reports that share a root cause and one fix are paid once, as one report, even when the bug reaches several impacts or appears in several contracts. Where each contract needs its own fix, each fix is a separate report. A bug in a shared library, such as MeridianMath, is one report, however many contracts use it. Where the generic reward calculation shown on this page differs, this section applies. This program follows Primacy of Rules: only the impacts listed under Impacts in Scope are eligible for a reward.\n\nRewards are paid in USDC on Avalanche C-Chain.",
+    "rewardsPool": 0,
+    "primaryPool": 0,
+    "allStarsPool": 0,
+    "podiumPool": 0,
+    "rewardsToken": "USDC",
+    "slug": "plyra",
+    "tenPercentEconomicRule": false,
+    "updatedDate": "2026-12-22T07:05:59.927Z",
+    "impactsBody": "__Definitions__\n\n- A seal is what PortfolioSeal records for one tenant and one day: the roots, digests and counts that the publisher sends, with a sequence number. A correction for the same day is a new seal with the next sequence number.\n- The sealed book and the receipts of a seal are the records whose Merkle roots that seal holds.\n- Yield credited to a holder and not yet claimed is the yield ForgeVaultV2 records as claimable by that holder (claimableYield). It counts as funds for both theft and permanent freezing. Coupons owed but not paid (couponArrears) are not funds the vault holds. Tokens sent to a contract with a plain transfer, outside the contract's own functions, are not funds for any impact.\n- Value that a bug moves from one holder or tranche to another, against the terms in src/forge/TRUST.md, counts as theft when the person who triggers the bug can withdraw or claim that value.\n- Impacts on PortfolioSeal are assessed on the contract deployed at the listed address. Impacts on the vault contracts are assessed on the source at the listed commit: the five files listed in Assets in Scope. Other files in the repository, including the deploy script, are not part of this asset; PortfolioSeal is assessed only on the deployed contract.\n- Permanent means it can't be undone by any means, including by redeploying the vault contracts or by an action of a trusted role. For the vault source, this is judged on a deployment of the listed commit: that the code could still be fixed before it is deployed does not make a freeze temporary.\n- A difference caused only by rounding, of at most one smallest unit of the token per operation, is not theft, freezing or insolvency on its own. It is an impact when the report shows that repeating it takes, locks or leaves the pool short of more value than the repeated attack costs in gas, at Avalanche C-Chain prices on the day the report is submitted.\n\n__Proof of concept__\n\n1. Every report needs a runnable proof of concept. Reports without one are closed.\n2. PortfolioSeal: run the proof of concept on a local fork of Avalanche C-Chain mainnet, against the contract deployed at the listed address. Never on mainnet or a public testnet.\n3. Vault contracts: deploy the source at the listed commit on a local anvil chain with the repository's deploy script, script/DeployLocal.s.sol, which uses the production settings (a 6-decimal USD stablecoin, a protocol fee of 0, a minimum loss timelock of one day, and the guardian and treasury set to the owner multisig), and run the proof of concept against it. The script only sets that starting configuration: a bug that exists only in the deploy script, and not in the vault source, is out of scope. Plyra deploys with these settings, so a bug that needs other factory settings, for example a protocol fee above 0, is not eligible. A Foundry test that runs this script is accepted too.\n4. On the fork or local chain, the proof of concept may act as the PortfolioSeal owner, a publisher or an institution, and as the vault factory owner, a pool's originator or guardian, to do what those roles do in normal use, for example registering a test tenant, setting test keys, publishing a seal, creating a pool, drawing or repaying capital, or reporting a real loss. Normal use means an action the role is meant to take, with honest values, as described on this page and in src/forge/TRUST.md. The attacker must not hold any of these roles, and the attack must not need a role to act maliciously or to be compromised, except in the cases that Out of scope says are in scope, for example an originator using a bug to do more than its role allows. For verification bugs, the proof of concept must show that the contract accepts what it should reject.\n5. The proof of concept must call the real in-scope code. Tests that replace in-scope components with mocks or stubs, and calculations that never call project code, do not prove an impact. It must be runnable code with exact commands.\n\n__Known issues and audits__\n\nAn issue is known if Plyra knew about it before the report was submitted and can show it, including when a fix exists but is not deployed yet: issues in the Known Issues list, findings in the listed audits (fixed or not), published advisories that Plyra had recorded as affecting this code, and dated records Plyra shared privately with Immunefi. Known issues are not eligible for a reward.\n\nA report that shows the exploit still works against a fix that is already deployed at the listed address, or, for the vault contracts, against a fix included in the source at the listed commit, is not a known issue.\n\nKnown issues:\n- ForgeVaultV2: idle cash is included in the loss waterfall (Hexens PLYRA1-3, informational, acknowledged, not fixed). Link: https://hexens.io/audit-reports/plyra-protocol-nov-2026. Date: 2 Dec 2026.\n- ForgeVaultV2: deposit() settles yield when it does not need to (Hexens PLYRA1-10, informational, acknowledged, not fixed). Link: https://hexens.io/audit-reports/plyra-protocol-nov-2026. Date: 2 Dec 2026.\n\nAudits:\n- Hexens, Security Review Report for Plyra Protocol, final report 2 December 2026: https://hexens.io/audit-reports/plyra-protocol-nov-2026.",
+    "websiteUrl": "https://plyra.io",
+    "githubUrl": null,
+    "eligibilityCriteria": [
+      "no_ofac_sdn",
+      "no_official_contributor",
+      "no_employee",
+      "no_auditor"
+    ],
+    "responsiblePublicationCategory": "category_2",
+    "description": "Service as software for lenders. Plyra's PortfolioSeal, on Avalanche C-Chain, is a public log of nightly loan-book seals: anyone holding a proof can show that a loan was in the sealed book, without revealing the other loans. The source of Plyra's vault contracts, not deployed yet, is also in scope.",
+    "knownIssues": [
+      {
+        "id": 1638,
+        "link": "https://hexens.io/audit-reports/plyra-protocol-nov-2026",
+        "description": "ForgeVaultV2: deposit() settles yield when it does not need to (Hexens PLYRA1-10, informational, acknowledged, not fixed)",
+        "lastUpdatedAt": "2026-12-02T00:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      },
+      {
+        "id": 1652,
+        "link": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/README.md#known-issues",
+        "description": "ForgeVaultV2: in an Active pool with a tranche short of its allocation of the capital out, the tranches together could release more than the idle cash, so one holder's exit could take another holder's exit window. Reported through this program December 21, 2026; fixed at commit 40d6940.",
+        "lastUpdatedAt": "2026-12-21T07:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      },
+      {
+        "id": 1653,
+        "link": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/README.md#known-issues",
+        "description": "ForgeVaultV2: a tranche's last share could leave while the tranche carried part of a gathered loss, so a later veto or recovery landed on a tranche with no shares and that cash was stuck. Reported through this program December 21, 2026; fixed at commit 40d6940.",
+        "lastUpdatedAt": "2026-12-21T07:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      },
+      {
+        "id": 1637,
+        "link": "https://hexens.io/audit-reports/plyra-protocol-nov-2026",
+        "description": "ForgeVaultV2: idle cash is included in the loss waterfall (Hexens PLYRA1-3, informational, acknowledged, not fixed)",
+        "lastUpdatedAt": "2026-12-02T00:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      }
+    ],
+    "defaultOutOfScopeBlockchain": null,
+    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+    "defaultOutOfScopeWebAndApplications": null,
+    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
+    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
+    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
+    "customOutOfScopeInformation": "__Out of scope__\n\nThese rules add to Immunefi's default out-of-scope list. Where a rule below differs from a default item, the rule below applies to this program.\n\n- Anything not listed under Assets in Scope.\n- The Plyra website and web app.\n- The off-chain service that builds, signs and publishes the seals, and the proof files it produces. A bug in PortfolioSeal is in scope even when its impact completes off-chain.\n- Attacks that need a trusted role to act maliciously or to be compromised: the PortfolioSeal owner (the Safe multisig 0xa34814f8047fefed664dd1ebb4e95b643a79e058 and its signers); each tenant's publisher key and institution key, acting on that tenant's own seals, and the publisher on the performance reports of that tenant's pools, while it is the registered key; the owner of the vault factory (Plyra's Safe multisig) and its signers; and each pool's originator and guardian, acting on their own pool within what src/forge/TRUST.md says the role can do. A bug that lets a pool's originator or guardian do more than that, and so reach a listed impact, is in scope. A bug that lets anyone else act as one of these roles, including another tenant's keys, another pool's originator or guardian, or a key the owner has replaced, is in scope. Changing or deleting a recorded seal, or a recorded institution confirmation, is in scope even when the owner, the tenant's own publisher key or its institution key does it.\n- Code that is not deployed at the listed address, other than the vault source at the listed commit: other branches and commits, tests, mocks and deployment scripts.\n- Known issues, as defined under Known issues and audits.\n\n__Expected behaviour__\n\nThe behaviour below is expected and is not a vulnerability on its own. A report that shows one of these mechanisms reaching a listed impact remains in scope, unless it is a known issue.\n\n- A seal is never overwritten: a correction for a day is a new seal with the next sequence number, and seal(), verifyLoan() and verifyReceipt() read the day's latest seal.\n- A proof made before a correction that changes its Merkle root verifies only through verifyLoanAt() or verifyReceiptAt() with its sequence number.\n- Publishing exactly what the day's latest seal already holds reverts, so a retried job does nothing.\n- The owner can register a tenant and replace its publisher and institution keys at any time, but can never change or remove a seal.\n- Ownership cannot be renounced.\n- Sending a proof on-chain makes that loan's salt and record hash public; a seal alone reveals nothing about any loan.\n- An institution confirmation covers one seal; a correction published after it needs its own confirmation.\n- A publisher can seal any calendar date from 2000 to 2999; the contract does not compare the day with the current date.\n- Vault contracts: the behaviour documented in src/forge/TRUST.md at the listed commit is expected, including the freeze on withdrawals while a reported loss waits out its timelock, and the order of withdrawals in a default. An outcome that TRUST.md itself describes is not a listed impact, even when a holder ends up with less because of it. A loss that TRUST.md does not describe is in scope when it reaches a listed impact.",
+    "customProhibitedActivities": [],
+    "impacts": [
+      {
+        "id": 6692,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Publishing a seal for a tenant without that tenant's registered publisher key."
+      },
+      {
+        "id": 6694,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "A loan or receipt proof accepted by PortfolioSeal for a record that was not in the sealed book or receipts."
+      },
+      {
+        "id": 6695,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Recording an institution confirmation without the institution's key, or on a seal other than the one the institution named."
+      },
+      {
+        "id": 6696,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Registering a tenant or changing a tenant's keys without the owner multisig."
+      },
+      {
+        "id": 6698,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Permanent freezing of funds."
+      },
+      {
+        "id": 6700,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Changing or deleting a seal already recorded, by anyone, including the owner and the tenant's own publisher key: anything sealAt() returns for an existing tenant, day and sequence number, or an institution confirmation once it is recorded. Publishing a correction as a new seal at the next sequence number is expected behaviour and is not a change to a recorded seal, and neither is the institution's first confirmation of a seal."
+      },
+      {
+        "id": 6701,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Direct theft of any user funds, whether at-rest or in-motion, including yield credited to a holder and not yet claimed."
+      },
+      {
+        "id": 6702,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Protocol insolvency: a bug in the vault contracts leaves a pool's token balance below the cash it holds for others: idle cash, yield reserved for holders, accrued fees and residual amounts held (in ForgeVaultV2: idleCash + yieldReserved + feesAccrued + residualHeld), or the tranche NAVs no longer add up to idleCash + deployed. Capital lent to the originator, and a default the loss waterfall writes down as designed, are not insolvency."
+      }
+    ],
+    "rewards": [
+      {
+        "id": 54555,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "smart_contract",
+        "fixedReward": 1000,
+        "rewardModel": "fixed",
+        "rewardCalculationPercentage": 0
+      }
+    ],
+    "audits": [
+      {
+        "id": "db_f1328505-9d76-4d02-b653-61fd9d1e2f31",
+        "url": "https://hexens.io/audit-reports/plyra-protocol-nov-2026",
+        "auditor": "Hexens",
+        "date": "2026-12-02T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "assets": [
+      {
         "id": "102399",
         "url": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketBase.sol",
         "type": "smart_contract",
