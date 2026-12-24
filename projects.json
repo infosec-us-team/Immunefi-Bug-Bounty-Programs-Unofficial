@@ -2,6 +2,991 @@
   {
     "assets": [
       {
+        "id": "100283",
+        "url": "https://github.com/stacks-sbtc/sbtc/tree/main/contracts/contracts",
+        "type": "smart_contract",
+        "addedAt": "2026-07-02T18:54:30.993Z",
+        "revision": 0,
+        "description": "The sBTC smart contracts",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100284",
+        "url": "https://github.com/stacks-sbtc/sbtc/tree/main/emily",
+        "type": "blockchain_dlt",
+        "addedAt": "2026-07-02T18:54:30.993Z",
+        "revision": 0,
+        "description": "The sBTC Emily implementation",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100285",
+        "url": "https://github.com/stacks-sbtc/sbtc/tree/main/signer",
+        "type": "blockchain_dlt",
+        "addedAt": "2026-07-02T18:54:30.993Z",
+        "revision": 0,
+        "description": "The sBTC signer implementation",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100286",
+        "url": "https://github.com/stacks-sbtc/sbtc/tree/main/sbtc",
+        "type": "blockchain_dlt",
+        "addedAt": "2026-07-02T18:54:30.993Z",
+        "revision": 0,
+        "description": "The sBTC deposit library",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "100352",
+        "url": "https://github.com/stacks-sbtc/sbtc/tree/main/wsts",
+        "type": "blockchain_dlt",
+        "addedAt": "2026-07-13T16:12:42.201Z",
+        "revision": 0,
+        "description": "The WSTS library",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      }
+    ],
+    "assetsBodyV2": null,
+    "boostedIntroEvaluating": "",
+    "boostedIntroFinished": "",
+    "boostedIntroLive": "",
+    "boostedIntroStartingIn": "",
+    "boostedLeaderboard": [],
+    "boostedSummaryReport": null,
+    "ecosystem": [
+      "Stacks",
+      "Bitcoin"
+    ],
+    "endDate": null,
+    "evaluationEndDate": null,
+    "features": [
+      "Managed Triage: Expert Assessment",
+      "Pay to Mediate",
+      "Pay to Submit",
+      "Arbitration",
+      "Subscription Plan: Elite",
+      "Pay to Mediate - No Free Mediations",
+      "Payout Flow"
+    ],
+    "hideAssetsInScope": null,
+    "immunefiStandard": false,
+    "inviteOnly": false,
+    "kyc": true,
+    "language": [
+      "Rust",
+      "Clarity",
+      "Bitcoin Script"
+    ],
+    "launchDate": "2026-07-02T13:59:00.000Z",
+    "isPaused": false,
+    "pausedAt": null,
+    "pausedMessage": null,
+    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/83952-KDZr6EBKuDmZsJaPtZ9vZ.png",
+    "maxBounty": 250000,
+    "outOfScopeAndRules": null,
+    "pocPerTypeAndSeverity": [
+      "blockchain_dlt - critical",
+      "smart_contract - critical",
+      "blockchain_dlt - high",
+      "smart_contract - high"
+    ],
+    "primaryPaymentWallet": "Stacks",
+    "prioritizedVulnerabilities": "_blank_",
+    "productType": [
+      "Bridge"
+    ],
+    "programOverview": "Stacks Endowmnent has partnered with ImmuneFi to reward honest researchers who find and responsibly disclose security vulnerabilities in our critical code.\n\n__Program Response SLA__ \nsBTC defines its own response and resolution SLA's as described below:\n\n| Severity | Acknowledgement + Triage SLA | Resolution + Payment SLA (starting from date ack'd by sBTC) |\n|---|---|---|\n| Critical | 2 weeks | 5 weeks |\n| High | 2 weeks | 6 weeks |\n| Medium | 2 weeks | 7 weeks |\n| Low | 2 weeks | 8 weeks |",
+    "programType": [
+      "Smart Contract",
+      "Blockchain/DLT"
+    ],
+    "project": "sBTC",
+    "projectType": [
+      "Infrastructure",
+      "Blockchain"
+    ],
+    "rewardsBody": "Payouts are handled by the Stacks Endowment team directly and are denominated in USD. However, payments will be made in the USD equivalent in the Stacks token (STX).",
+    "rewardsPool": 0,
+    "primaryPool": 0,
+    "allStarsPool": 0,
+    "podiumPool": 0,
+    "rewardsToken": "STX",
+    "slug": "sbtc",
+    "tenPercentEconomicRule": false,
+    "updatedDate": "2026-12-23T09:14:56.999Z",
+    "impactsBody": "Rewards are distributed based on the vulnerability's impact, as defined in the Impacts in Scope section. If there is any discrepancy between the classification in the Impacts in Scope section and the Immunefi Vulnerability Severity Classification System, the classification in the Impacts in Scope section will take precedence.\n\nStipulations: \n- Vulnerabilities that can be objectively determined to affect <1% of users may be downgraded by 1 severity.\n- Impacts that depend on execution involving a malicious signer may be downgraded by 1 severity level.\n- Impacts on availability (e.g., denial-of-service) that depend on execution involving a malicious signer will be downgraded by 1 or more severity levels, to no lower than Low.\n\nMalicious signer threat model: At any point in time, let *n* be the number of sBTC signers that are able to participate in signing, and let *m* be the signing threshold for the key in use. An attacker may operate at most *n − m* of those signers. The attacker controls those signers' legitimate credentials. They may run modified software, deviate from the protocol, and craft, replay, withhold, or reorder messages. Attacks that require the attacker to operate more than *n − m* signers at any point are out of scope.",
+    "websiteUrl": "https://www.stacks.co/sbtc",
+    "githubUrl": "https://github.com/stacks-sbtc/sbtc",
+    "eligibilityCriteria": [
+      "no_ofac_sdn",
+      "no_employee",
+      "no_official_contributor",
+      "no_auditor"
+    ],
+    "responsiblePublicationCategory": "category_3",
+    "description": "sBTC is a 1:1 Bitcoin-backed asset, enabling users to put their BTC to work in DeFi, dApps, and other applications.\n\nsBTC is powered by Stacks.",
+    "knownIssues": [
+      {
+        "id": 1419,
+        "link": "https://reports.immunefi.com/stacks-i-attackathon?utm_source=immunefi",
+        "description": "Stacks I Attackathon",
+        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
+        "relatedImpactInScope": "blockchain_dlt"
+      },
+      {
+        "id": 1418,
+        "link": "https://reports.immunefi.com/stacks-ii-attackathon?utm_source=immunefi",
+        "description": "Stacks II Attackathon",
+        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
+        "relatedImpactInScope": "blockchain_dlt"
+      },
+      {
+        "id": 1417,
+        "link": "https://docs.stacks.co/learn/network-fundamentals/audits",
+        "description": "Audits",
+        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      },
+      {
+        "id": 1416,
+        "link": "https://docs.stacks.co/learn/network-fundamentals/audits",
+        "description": "Audits",
+        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
+        "relatedImpactInScope": "blockchain_dlt"
+      },
+      {
+        "id": 1415,
+        "link": "https://github.com/stacks-sbtc/sbtc/pulls?utm_source=immunefi",
+        "description": "pull requests in the sBTC",
+        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      },
+      {
+        "id": 1414,
+        "link": "https://github.com/stacks-sbtc/sbtc/pulls?utm_source=immunefi",
+        "description": "pull requests in the sBTC",
+        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
+        "relatedImpactInScope": "blockchain_dlt"
+      },
+      {
+        "id": 1412,
+        "link": "https://github.com/stacks-sbtc/sbtc/issues?utm_source=immunefi",
+        "description": "GitHub issues",
+        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      },
+      {
+        "id": 1411,
+        "link": "https://github.com/stacks-sbtc/sbtc/issues?utm_source=immunefi",
+        "description": "GitHub issues",
+        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
+        "relatedImpactInScope": "blockchain_dlt"
+      }
+    ],
+    "defaultOutOfScopeBlockchain": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+    "defaultOutOfScopeWebAndApplications": null,
+    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
+    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
+    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
+    "customOutOfScopeInformation": "- Any attacks on 3rd party services, including but not limited to AWS or Datadog.\n- Any sub-optimal default configuration.\n- Any phishing, social engineering, or related attacks against the Stacks ecosystem or any members thereof.\n- Any reporting of findings that are already public or known to us, including but not limited to: vulnerabilities described or referenced in [GitHub issues](https://github.com/stacks-sbtc/sbtc/issues); vulnerabilities described or referenced in open or closed [pull requests in the sBTC repository](https://github.com/stacks-sbtc/sbtc/pulls); previous findings reported by other researchers; bugs disclosed in CVEs, security advisories, or other public forums; findings discovered during currently-active third-party security assessments; and duplicated results of concluded assessments as posted here: [https://stacks.org/audits](https://stacks.org/audits), [https://reports.immunefi.com/stacks-ii-attackathon](https://reports.immunefi.com/stacks-ii-attackathon), or [https://reports.immunefi.com/stacks-i-attackathon](https://reports.immunefi.com/stacks-i-attackathon). Novel attack methods that lead to an already documented impact are allowed.\n  - Note: If your report demonstrates a materially higher severity impact or a novel exploit path for a known issue, please note this explicitly — such reports may be considered in scope.\n- Any findings requiring access to or the cooperation of a Bitcoin miner.\n- Any theoretical attacks without substantial evidence and supporting documentation.\n- Any automated scanner findings or fuzz test results without an associated functional proof-of-concept.\n- Vulnerabilities whose root cause is in a third-party dependency, meaning code we do not maintain. Please report them to that dependency's maintainers as well.\n  - Exception: the vulnerability is in scope if the report includes a proof of concept showing that it causes a Critical impact listed in this program on an in-scope asset.\n  - If the proof of concept instead shows a lower-severity impact listed in this program, we will assess the report case by case. Whether to pay a reward, and how much, is at our discretion.\n  - This rule does not apply to code in our own repositories, including code copied or adapted from other projects, or to mistakes in how we use a dependency.\n  - All other rules of this program, including the exclusion for findings that are already public or known to us, still apply.",
+    "customProhibitedActivities": [],
+    "impacts": [
+      {
+        "id": 6198,
+        "type": "blockchain_dlt",
+        "severity": "high",
+        "title": "The sBTC signers not being able to confirm new transactions (a sustained total sBTC shutdown)"
+      },
+      {
+        "id": 3,
+        "type": "blockchain_dlt",
+        "severity": "critical",
+        "title": "Direct loss of funds"
+      },
+      {
+        "id": 4,
+        "type": "blockchain_dlt",
+        "severity": "critical",
+        "title": "Permanent freezing of funds (fix requires hardfork)"
+      },
+      {
+        "id": 15,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
+      },
+      {
+        "id": 17,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Permanent freezing of funds"
+      },
+      {
+        "id": 22,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Protocol insolvency"
+      },
+      {
+        "id": 27,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Temporary freezing of funds"
+      }
+    ],
+    "rewards": [
+      {
+        "id": 54616,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "blockchain_dlt",
+        "maxReward": 250000,
+        "minReward": 25000,
+        "rewardModel": "range",
+        "rewardCalculationPercentage": 10
+      },
+      {
+        "id": 54617,
+        "primacy": null,
+        "severity": "high",
+        "assetType": "blockchain_dlt",
+        "maxReward": 25000,
+        "minReward": 5000,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54618,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "smart_contract",
+        "maxReward": 250000,
+        "minReward": 25000,
+        "rewardModel": "range",
+        "rewardCalculationPercentage": 10
+      },
+      {
+        "id": 54619,
+        "primacy": null,
+        "severity": "high",
+        "assetType": "smart_contract",
+        "maxReward": 25000,
+        "minReward": 5000,
+        "rewardModel": "range"
+      }
+    ],
+    "audits": []
+  },
+  {
+    "assets": [
+      {
+        "id": "101487",
+        "url": "https://etherscan.io/address/0xd330145C17fB6EF2a21ACf1275Ce683A305F58BB",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "VerifiableApp (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101489",
+        "url": "https://etherscan.io/address/0xE366CcA474968e33b777E13905829A3b800CFAD3",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "OnchainActionManager (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101491",
+        "url": "https://etherscan.io/address/0x7c743D79C9C595cE332314503d84cBBb4E85FA63",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "WithdrawalOutbox (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101493",
+        "url": "https://etherscan.io/address/0x2e7dF4fAf35a1599979C7E764444e112d936ec42",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "SpotVault (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101495",
+        "url": "https://etherscan.io/address/0xB8B9bE9497811B11B7a7b93Eb446b5e73F8732ff",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "SlowDeposit",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101496",
+        "url": "https://etherscan.io/address/0xFec48bBC648bd2284520d862Ec67fc68F709915e",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "WithdrawFactory",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101497",
+        "url": "https://etherscan.io/address/0x0BE350083E2b8Cd328Ef403DA7a2E6478bcF1Ba8",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "SlowDeposit escrow implementation",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101498",
+        "url": "https://etherscan.io/address/0xA20f87a5443E3Be4925109cA189134c825932560",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "WithdrawFactory escrow implementation",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101499",
+        "url": "https://etherscan.io/address/0x2e3023ca882Ee359EBfa69b740bE318dF1B5cD7c",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "cbBTC hub OFT (OFTToken8) (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101501",
+        "url": "https://basescan.org/address/0x0eCA5fA53b2951F78E916C9B29F45C8D909F1cb2",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "cbBTC adapter (TokenOFTAdapter) (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101503",
+        "url": "https://etherscan.io/address/0xD903EE77c30d435f0d833b084eD878eA0F85737E",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "WETH hub OFT (OFTToken18) (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101505",
+        "url": "https://basescan.org/address/0x591382db5d153BE499e9b9694b4fB43530f2FeE7",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "WETH adapter (TokenOFTAdapter) (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101507",
+        "url": "https://etherscan.io/address/0x0762365e088Fb8D285b295d782BB7b23690713e2",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "HYPE hub OFT (OFTToken18) (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101509",
+        "url": "https://hyperevmscan.io/address/0x1E0470Ef72d029Bdc87D3B8543Fb62fc04db9670",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "HYPE adapter (NativeTokenOFTAdapter) (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101511",
+        "url": "https://etherscan.io/address/0x13FD17b60735Be034b874E31Ef4aeD2cd613c9F9",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "FXRP hub OFT (OFTToken6) (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101513",
+        "url": "https://flare-explorer.flare.network/address/0x8F8c29B0271D4c60435DaF148df4a84edcB21c98",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "FXRP adapter (TokenOFTAdapter) (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101515",
+        "url": "https://etherscan.io/address/0xb5EaD284CD00fD0EB37E84327a4ee781172A07D6",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "wSOL hub OFT (OFTToken9Seeded) (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101517",
+        "url": "https://etherscan.io/address/0xc2908Db337AA16fB22b01bd4e8fF91460b23fF4B",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "jitoSOL hub OFT (OFTToken9Seeded) (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101519",
+        "url": "https://solscan.io/account/46KaqgEC2gkZPQaZF1x71z8G2SiAGyezZ5aTu1dr4tYf",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "Derive OFT program (SOL + jitoSOL)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101520",
+        "url": "https://solscan.io/account/9iPYJoMdWyQsYw5xB2v5heqPNZL2w13xUecaMeRpxRZJ",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "wSOL OFT store",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101521",
+        "url": "https://solscan.io/account/9aeaRHgETzGgd4c7i13eMte5ZMMceRi1n2Veegk3ZEJF",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "jitoSOL OFT store",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101522",
+        "url": "https://etherscan.io/address/0xB1D1eae60EEA9525032a6DCb4c1CE336a1dE71BE",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "DRV on Ethereum (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101524",
+        "url": "https://optimistic.etherscan.io/address/0x33800De7E817A70A694F31476313A7c572BBa100",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "DRV on Optimism (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101526",
+        "url": "https://arbiscan.io/address/0x77b7787a09818502305C95d68A2571F090abb135",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "DRV on Arbitrum (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101528",
+        "url": "https://basescan.org/address/0x9d0E8f5b25384C7310CB8C6aE32C8fbeb645d083",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "DRV on Base (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101530",
+        "url": "https://hyperevmscan.io/address/0x9628BBa16DB41EA7fe1FD84f9CE53bC27c63f59b",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "DRV on HyperEVM (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101532",
+        "url": "https://robin.etherscan.io/address/0x3d1a9Bb61210e2d996D770038Adc9769271f30Bf",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "DRV on Robinhood (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101534",
+        "url": "https://etherscan.io/address/0xD21D1D05a980503c9682C9802860Ea363eFE35cA",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "stDRV (proxy)",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101536",
+        "url": "https://etherscan.io/address/0x515cFd2EaD10c174bA42AbeCf630945FFB27189A",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "DividendsV2",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "101537",
+        "url": "https://etherscan.io/address/0x86e5C346f2F6A221b2bEaE428848FB84AF96F277",
+        "type": "smart_contract",
+        "addedAt": "2026-11-02T23:44:02.637Z",
+        "revision": 0,
+        "description": "WeeklyDrip",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      }
+    ],
+    "assetsBodyV2": null,
+    "boostedIntroEvaluating": "",
+    "boostedIntroFinished": "",
+    "boostedIntroLive": "",
+    "boostedIntroStartingIn": "",
+    "boostedLeaderboard": [],
+    "boostedSummaryReport": null,
+    "ecosystem": [
+      "ETH",
+      "Base",
+      "Solana",
+      "Arbitrum",
+      "LayerZero",
+      "Optimism"
+    ],
+    "endDate": null,
+    "evaluationEndDate": null,
+    "features": [
+      "Pay to Submit",
+      "Pay to Mediate",
+      "Pay to Mediate - No Free Mediations",
+      "Subscription Plan: Essential"
+    ],
+    "hideAssetsInScope": null,
+    "immunefiStandard": false,
+    "inviteOnly": false,
+    "kyc": true,
+    "language": [
+      "Solidity",
+      "Rust"
+    ],
+    "launchDate": "2026-12-17T12:38:00.000Z",
+    "isPaused": false,
+    "pausedAt": null,
+    "pausedMessage": null,
+    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/13945-Ea75qnppQvi3ekNKcA1cp.png",
+    "maxBounty": 250000,
+    "outOfScopeAndRules": null,
+    "pocPerTypeAndSeverity": [
+      "smart_contract - critical",
+      "smart_contract - high",
+      "smart_contract - medium",
+      "smart_contract - low"
+    ],
+    "primaryPaymentWallet": "EVM",
+    "prioritizedVulnerabilities": "_blank_",
+    "productType": [
+      "Derivatives",
+      "DEX",
+      "Options",
+      "Perpetuals",
+      "Bridge",
+      "Zero-Knowledge Proofs",
+      "Staking",
+      "Token"
+    ],
+    "programOverview": "## Overview\n\nThis program covers the Derive v3 mainnet contracts, the custom LayerZero bridges, DRV and stDRV, at the addresses listed in the Scope tab.\n\n- For each proxy, the implementation it points to when the report is submitted is in scope. Issues that are already fixed in an implementation that is deployed, or queued in the Timelock, when the report is submitted are not eligible.\n- Assets are assessed as deployed at the listed addresses; code that exists only in a repository and is not deployed is out of scope.\n- Every asset links to a block explorer where the verified source can be read. The core contracts are closed source. The Solana OFT program's verified build points to the public repository https://github.com/derivexyz/derive-bridges.\n- Derive v3 and the zk program have been audited; the reports are private. Findings Derive acknowledged in those audits before a report is submitted are known issues.\n\n## Architecture\n\n- **Bridges:** Ethereum is the hub. Each asset (cbBTC, WETH, HYPE, FXRP, wSOL, jitoSOL) has a hub OFT on Ethereum and an adapter or OFT store on its origin chain (Base, HyperEVM, Flare, Solana).\n- **DRV:** deployed on Ethereum, Optimism, Arbitrum, Base, HyperEVM and Robinhood.\n- **stDRV:** staking on Ethereum, with DividendsV2 and WeeklyDrip.\n\n## Focus areas\n\nResearchers should focus on scenarios that could result in direct loss or freezing of user funds:\n\n- The VerifiableApp and its zk program\n- Deposits, including SlowDeposit\n- Withdrawals: WithdrawalOutbox and WithdrawFactory\n- SpotVault\n- The LayerZero OFT bridges\n- DRV / stDRV staking and dividends\n\n## Proof of concept and testnet rules\n\n- A PoC is required for all severity levels.\n  1. Contracts: a runnable PoC on a fork of mainnet (or of the origin chain for adapters), against the contracts deployed at the listed addresses. Never on mainnet.\n  2. The zk program: its source is closed, so it is tested as a black box on Derive's testnet (Ethereum Sepolia, chain id 11155111). This is an exception to the default rule against testing on public testnets. For a zk program finding, select the VerifiableApp asset. The PoC is a runnable script (curl commands, or a TypeScript or Python script against https://testnet.api.derive.xyz/v3/ and a Sepolia RPC) that reproduces the actions and checks the result on Sepolia. API responses come from the sequencer, not from the proven state, so they do not prove a finding on their own.\n     - The report must include the transaction hashes and the Sepolia block number at which the issue was found.\n     - The report must include `programVKey()` of the testnet VerifiableApp at that block and of the mainnet VerifiableApp at the same time.\n     - The report must show the on-chain effect that only an accepted state transition can produce: the testnet `submitBatch` transaction whose WithdrawalOutbox `WithdrawalPaid` event pays out funds the recipient was not entitled to, or, for a freeze, the withdrawal that the accepted state never pays out.\n  3. Testnet versions: when the two vkeys match, testnet runs the production program and the finding is eligible. When they differ, testnet runs a version that is not on mainnet yet:\n     - Audited release candidate: the finding is eligible. A version is an audited release candidate if, when the report is submitted, its `programVKey()` is listed as a release candidate in [Derive's changelog](https://docs.derive.xyz/changelog), or is queued in the [Timelock](https://etherscan.io/address/0x12D612647e8bcacec9148e477CAdE67bD07abc78) to be set on the mainnet VerifiableApp.\n     - Any other version is still in testing or audit: the finding is out of scope and not eligible. Check the vkey before submitting. If the same bug later reaches mainnet, the original report becomes eligible.\n     - An accepted finding is rewarded at its mainnet impact. A bug Derive already knew about or had fixed before the report, including a fix not yet deployed, is a known issue.\n  4. The finding must not depend on testnet-only configuration or admin state (feed signers, listed assets, parameters). The report must show that the issue holds with mainnet parameters.\n  5. The PoC must call the real in-scope code. Mocks of in-scope components do not prove an impact.\n- **Never test on mainnet.** Any participant found testing against mainnet will be disqualified from the program.\n\n## Testnet (Sepolia)\n\nTestnet is Ethereum Sepolia (chain id 11155111). It normally runs the same zk program as mainnet, and researchers can test it there as a black box. Submit deposits, orders, withdrawals and other actions, and check what the proven state transitions accept. The rules for testnet reports are in \"Proof of concept and testnet rules\" above.\n\n- **App:** https://testnet.app.derive.xyz\n- **API:** https://testnet.api.derive.xyz/v3/\n\nTest the zk program on testnet. Contract findings need a PoC on a fork, as in item 1 of \"Proof of concept and testnet rules\". Never test on mainnet.\n\n### Testnet contracts\n\n| Contract | Address |\n|---|---|\n| VerifiableApp | [0x1573bde26338A9E6AA358638679A796c81E33246](https://sepolia.etherscan.io/address/0x1573bde26338A9E6AA358638679A796c81E33246) |\n| OnchainActionManager | [0xd3625eCf97E5554C62A48Ac1c9284C9dCeFceB68](https://sepolia.etherscan.io/address/0xd3625eCf97E5554C62A48Ac1c9284C9dCeFceB68) |\n| WithdrawalOutbox | [0xFbB62CE2BbFdFdc8a60DDC22115aC29cf91B4566](https://sepolia.etherscan.io/address/0xFbB62CE2BbFdFdc8a60DDC22115aC29cf91B4566) |\n| SpotVault | [0x3FB79aafCD401CDD19e3d729241545955DDE0D48](https://sepolia.etherscan.io/address/0x3FB79aafCD401CDD19e3d729241545955DDE0D48) |\n| SlowDeposit | [0xA4cDbecB37CDd36535B96A7D287f1f3D3704b442](https://sepolia.etherscan.io/address/0xA4cDbecB37CDd36535B96A7D287f1f3D3704b442) |\n| WithdrawFactory | [0x6A8566c585903E4558A9BE722FFa55f173c719ef](https://sepolia.etherscan.io/address/0x6A8566c585903E4558A9BE722FFa55f173c719ef) |\n\nMainnet VerifiableApp for comparison: 0xd330145C17fB6EF2a21ACf1275Ce683A305F58BB\n\n### No denial of service on testnet\n\nDoS or DDoS of any kind is out of scope on testnet:\n\n- No flooding the testnet with transactions, orders or actions\n- No spamming deposits or withdrawals\n- No overloading the sequencer, prover, RPCs or APIs\n- No attempt to stall batch settlement by volume\n\nKeep traffic to what a proof of concept needs. Testing that degrades testnet for others is not eligible for a reward, and the tester may be banned from the program.",
+    "programType": [
+      "Smart Contract"
+    ],
+    "project": "Derive v3",
+    "projectType": [
+      "Defi",
+      "Exchange",
+      "Infrastructure"
+    ],
+    "rewardsBody": "Critical and High impacts that put funds at risk pay 10% of the funds directly affected, within the range of their severity. The funds directly affected are the funds that can leave the listed contracts before the WithdrawalOutbox throttle and a guardian pause stop them, counting 6 hours from the first malicious transaction to the pause. For freezing impacts, the funds affected are the funds frozen. An attack that Derive's automatic invariant pause would stop before any funds leave is still paid as a Critical, at the Critical minimum (USD 20,000). For a state transition the VerifiableApp should have rejected, the funds affected are those the accepted state transition would let the attacker move or freeze on mainnet when the report is submitted. Funds are counted at the date and time the report is submitted. For repeatable attacks, the first attack counts in full, and each repeat within 24 hours of the previous one counts with a 50% reduction (the second at 50%, the third at 25%, and so on), within the 6 hours above. Rewards are paid in USDC on Ethereum. Where the generic reward calculation shown above differs, this section applies. This program follows the Primacy of Rules: it runs strictly under the terms on this page.",
+    "rewardsPool": 0,
+    "primaryPool": 0,
+    "allStarsPool": 0,
+    "podiumPool": 0,
+    "rewardsToken": "USDC",
+    "slug": "derive-v3",
+    "tenPercentEconomicRule": false,
+    "updatedDate": "2026-12-23T07:55:23.150Z",
+    "impactsBody": "- Funds means assets held by or bridged through the listed contracts, including balances recorded in the VerifiableApp state.\n- Permanent means it can't be undone by any means, even with a contract upgrade or an owner action.\n- Impacts are assessed on the contracts deployed at the listed addresses, and on the zk program whose verification key matches `programVKey()` on the mainnet VerifiableApp. An eligible testnet finding under item 3 of \"Proof of concept and testnet rules\" is assessed as if that version ran on mainnet.",
+    "websiteUrl": "https://derive.xyz",
+    "githubUrl": null,
+    "eligibilityCriteria": [
+      "no_ofac_sdn",
+      "no_employee",
+      "no_auditor",
+      "no_official_contributor"
+    ],
+    "responsiblePublicationCategory": "category_3",
+    "description": "Derive v3 is a zk-proven derivatives exchange settling on Ethereum, with custom LayerZero bridges for some assets, plus the DRV token and stDRV staking.",
+    "knownIssues": [
+      {
+        "id": 1615,
+        "link": "https://docs.derive.xyz/",
+        "description": "The WithdrawalOutbox throttle can be used up by cycling funds, which delays other users' withdrawals until the throttle refills.",
+        "lastUpdatedAt": "2026-11-27T00:00:00.000Z",
+        "relatedImpactInScope": "smart_contract"
+      }
+    ],
+    "defaultOutOfScopeBlockchain": null,
+    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+    "defaultOutOfScopeWebAndApplications": null,
+    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
+    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
+    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
+    "customOutOfScopeInformation": "- Everything on the Derive chain (957), including DRV, stDRV and the legacy Solana receivers there. That chain is cut off from all bridges.\n- Contracts not listed in Assets in Scope are out of scope, including all Derive v2 contracts and the TSA contracts.\n- Third-party contracts: Succinct's SP1 verifier gateway, and the LayerZero endpoints, message libraries, DVNs and executors. Failures of LayerZero or Succinct components are out of scope unless the report shows how the failure puts funds held by the listed contracts at risk, lets Derive reduce that exposure, and is the first notice of the issue.\n- Attacks that need a trusted role to act maliciously or to be compromised are out of scope: the owner (the governance Safes and the Timelock), the guardian and the pausers of the WithdrawalOutbox, the batch submitter, the sequencer, the prover, the keepers, the feed signers and feed providers, the LayerZero OApp owners and delegates (including the DVN configuration they set), the DRV minter roles, the upgrade authority of the Solana OFT program, and the funders of DividendsV2 and WeeklyDrip. A bug that lets anyone else act as one of these roles is in scope.\n- Vault curators are trusted with the funds in the vaults they curate, including curators who created the vault themselves. Losses a curator causes to that vault's depositors are out of scope, for example through bad trades or by manipulating the share price when a deposit or withdrawal is settled. A bug that lets anyone else use a curator's powers, or that puts funds outside that vault at risk, is in scope.\n- Off-chain components are out of scope: the sequencer, prover servers, keepers and frontends. A valid report shows a root cause in a listed contract or in the zk program. A bug in a listed contract or the zk program is in scope even when its impact completes off-chain. The zk program itself is tested through testnet.\n- Findings in a testnet version of the zk program that is neither the mainnet version nor an audited release candidate, as defined in item 3 of \"Proof of concept and testnet rules\" in the Overview.\n- Price moves: reports that rely on price moves must use moves that live markets can produce, shown on a fork of the production system with the deployed feeds. Instantaneous moves of many times the price, or unlimited leverage that the margin rules don't allow, are out of scope.\n- Any denial-of-service (DoS or DDoS) attack on testnet or its infrastructure: transaction, order or action flooding, spam, or load on the sequencer, prover, RPCs or APIs.\n- Any testing on mainnet. Participants found testing against mainnet will be disqualified from the program.\n- Known issues: a bug Derive already knew about or had fixed before the report was submitted, including a fix not yet deployed, when Derive shows dated evidence of it.\n\n__Expected behaviour__\n\nThe behaviour below is expected and is not a vulnerability on its own. A report that shows one of these mechanisms reaching a listed impact remains in scope.\n\n- Liquidation is a Dutch auction (StartAuction and bid ops). Short feed dips can start auctions, and they recover.\n- Withdrawals are blocked for accounts in auction, and any balance change ends the auction.\n- Withdrawals are throttled and queued, payouts can be paused, and the guardian can refill buckets.\n- An L1 withdrawal that fails the risk check, or runs when feeds are missing, is skipped and the funds stay in the account.\n- Transfers between risk universes go through an insolvency gate.\n- Owner powers: setRoot, setVKey, setVerifier, setBatchSubmitter and setSubmitterStallTimeout (up to 28 days).\n- The submitter stall timeout is 28 days. After clearBatchSubmitter, a batch still needs a valid proof. The availability of a prover is not a contract bug.\n- Rounding dust.\n- Supply, borrow and open-interest caps. A cap that is reached, including by an attacker depositing or opening positions with their own funds, blocks more deposits or positions until capacity is free, and is not the Medium griefing impact. A bug in how a cap is counted remains in scope. A universe freeze and loss socialization also block or reduce withdrawals by design.",
+    "customProhibitedActivities": [
+      "Exception to the default rules: black-box testing of the zk program on Derive's Sepolia testnet is allowed, without denial of service. This applies only to the six testnet contracts listed in the Overview and to the testnet API. All other testing must be done on local forks."
+    ],
+    "impacts": [
+      {
+        "id": 6622,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Permanent freezing of user funds: a deposit, withdrawal or bridge transfer that can't be recovered by any means, even with a contract upgrade or an owner action"
+      },
+      {
+        "id": 6625,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Bridged tokens or DRV minted or released on one chain without the matching lock or burn on the other"
+      },
+      {
+        "id": 6627,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Theft of stDRV dividends (DividendsV2) or WeeklyDrip rewards by an address not entitled to them"
+      },
+      {
+        "id": 6628,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "stDRV dividends or WeeklyDrip rewards that can't be claimed without a contract upgrade or an owner action"
+      },
+      {
+        "id": 6631,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "A function users need to deposit, withdraw, bridge or claim runs out of gas because of data an attacker can grow"
+      },
+      {
+        "id": 6668,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "The zk program proves, and the VerifiableApp accepts, a state transition that moves or freezes another user's funds, or creates a balance, without the signed action or deposit that authorises it. A transition that breaks a protocol rule without one of these effects is not a Critical under this impact."
+      },
+      {
+        "id": 6670,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "Temporary freezing of user funds: deposits, withdrawals or bridge transfers blocked for at least 7 days. A block that only a contract upgrade or an owner action can lift counts as at least 7 days. A guardian pause, a guardian bucket refill and the WithdrawalOutbox throttle working as designed are not a freeze."
+      },
+      {
+        "id": 6671,
+        "type": "smart_contract",
+        "severity": "high",
+        "title": "A bug in a listed contract stops users from queueing a forced withdrawal (an L1 withdrawal through OnchainActionManager), or stops clearBatchSubmitter from opening batch submission after the submitter stall timeout, for at least 14 days."
+      },
+      {
+        "id": 6672,
+        "type": "smart_contract",
+        "severity": "medium",
+        "title": "An attacker, with no profit, blocks other users' deposits, withdrawals, bridge transfers or claims for at least 24 hours and less than 7 days. A transaction that fails once and succeeds on retry is not in scope."
+      },
+      {
+        "id": 6673,
+        "type": "smart_contract",
+        "severity": "low",
+        "title": "stDRV, DividendsV2 or WeeklyDrip pay a user less than the amount the contract's own accounting gives that user, without loss of principal"
+      },
+      {
+        "id": 6703,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Direct theft of user funds held in SpotVault, the deposit or withdrawal escrows, or the OFT adapters and stores, or of balances recorded in the VerifiableApp state, other than unclaimed yield. Losses that result from risk parameter choices (margin, haircuts, caps, auction parameters, feed configuration) or from trading and liquidation working as designed are not theft. A report must show a bug in a listed contract or in the zk program."
+      },
+      {
+        "id": 6704,
+        "type": "smart_contract",
+        "severity": "critical",
+        "title": "Protocol insolvency: because of a bug, SpotVault holds less of an asset than the protocol's own accounting requires for the accepted VerifiableApp state. Losses handled by the liquidation and insolvency process (Expected behaviour) are not insolvency. Rounding dust, and deposits or withdrawals still in flight (not yet reflected in both SpotVault and the accepted state), don't count either."
+      }
+    ],
+    "rewards": [
+      {
+        "id": 54612,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "smart_contract",
+        "maxReward": 250000,
+        "minReward": 20000,
+        "rewardModel": "range",
+        "rewardCalculationPercentage": 10
+      },
+      {
+        "id": 54613,
+        "primacy": null,
+        "severity": "high",
+        "assetType": "smart_contract",
+        "maxReward": 20000,
+        "minReward": 2000,
+        "rewardModel": "range"
+      },
+      {
+        "id": 54614,
+        "primacy": null,
+        "severity": "medium",
+        "assetType": "smart_contract",
+        "fixedReward": 2000,
+        "rewardModel": "fixed"
+      },
+      {
+        "id": 54615,
+        "primacy": null,
+        "severity": "low",
+        "assetType": "smart_contract",
+        "fixedReward": 1000,
+        "rewardModel": "fixed"
+      }
+    ],
+    "audits": []
+  },
+  {
+    "assets": [
+      {
+        "id": "6uaSUciBHd5C6FNu67SSmL",
+        "url": "https://github.com/aleo-labs-protocol/snarkVM",
+        "type": "blockchain_dlt",
+        "addedAt": "2025-11-19T10:24:20.432Z",
+        "revision": 0,
+        "description": "snarkVM",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      },
+      {
+        "id": "29ksQjldSYCeY0RaqV8VY5",
+        "url": "https://github.com/aleo-labs-protocol/snarkOS",
+        "type": "blockchain_dlt",
+        "addedAt": "2025-11-19T10:24:31.636Z",
+        "revision": 0,
+        "description": "snarkOS",
+        "isSafeHarbor": false,
+        "isPrimacyOfImpact": false
+      }
+    ],
+    "assetsBodyV2": "- For snarkVM and snarkOS, the code in scope is the latest release tag deployed on mainnet, including credits.aleo.\n- Code on the staging branch that is not in a release tag is out of scope. Tagged code is in scope once its mainnet activation height is set.",
+    "boostedIntroEvaluating": "",
+    "boostedIntroFinished": "",
+    "boostedIntroLive": "",
+    "boostedIntroStartingIn": "",
+    "boostedLeaderboard": [],
+    "boostedSummaryReport": null,
+    "ecosystem": [],
+    "endDate": null,
+    "evaluationEndDate": null,
+    "features": [
+      "Subscription Plan: Essential",
+      "Pay to Mediate",
+      "Pay to Submit",
+      "Pay to Mediate - No Free Mediations"
+    ],
+    "hideAssetsInScope": null,
+    "immunefiStandard": false,
+    "inviteOnly": false,
+    "kyc": true,
+    "language": [],
+    "launchDate": "2026-12-04T09:30:00.000Z",
+    "isPaused": false,
+    "pausedAt": null,
+    "pausedMessage": null,
+    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/3fyZzC5R5CYmGB1rEUFd9S.png",
+    "maxBounty": 30000,
+    "outOfScopeAndRules": null,
+    "pocPerTypeAndSeverity": [
+      "blockchain_dlt - critical",
+      "blockchain_dlt - high"
+    ],
+    "primaryPaymentWallet": "EVM",
+    "prioritizedVulnerabilities": "_blank_",
+    "productType": [],
+    "programOverview": "Welcome to the Aleo Bug Bounty Program! We care deeply about the security of the Aleo network and want to incentivize white hat hackers and security researchers to find vulnerabilities in our core protocol.\n\nAleo is a developer platform that uses zero-knowledge technology to enable decentralized apps that are private, programmable, secure, and scalable. We are launching a fully permissionless, next-generation blockchain & new consensus protocol that is faster, more efficient, and more decentralized than traditional models. Aleo is more than a blockchain. It’s a new computing paradigm defined by client-side execution & cutting-edge cryptography designed for the web.\n\nFor more information about Aleo, please visit [https://aleo.org/](https://aleo.org/).\n\nAleo provides rewards in **USDCx** on **Aleo**, denominated in **USD**. For more details about the payment process, please view the **Rewards by Threat Level** section.\n\n__KYC Requirement__\n\nAleo will be requesting KYC information in order to pay for successful bug submissions. The following information will be required:\n\n- Full name\n- Date of birth\n- Proof of address (either a redacted bank statement with address or a recent utility bill)\n- Copy of Passport or other Government issued ID\n\n__Eligibility Criteria__\n\nSecurity researchers who wish to participate must adhere to the rules of engagement set forth in this program and cannot be:\n\n- On OFACs SDN list\n- Official contributor, both past or present\n- Employees and/or individuals closely associated with the project\n- Security auditors that directly or indirectly participated in the audit review\n\n__Responsible Publication__\n\nAleo adheres to **Category 3: Approval Required**. This Policy determines what information researchers are allowed to make public from their submitted bug reports. For more information about the category selected, please refer to our [Responsible Publication](https://immunefi.com/responsible-publication/) page.\n\n__Primacy of Impact vs Primacy of Rules__\n\nAleo adheres to the Primacy of Rules, which means that the whole bug bounty program is run strictly under the terms and conditions stated within this page.\n\n__Proof of Concept (PoC) Requirements__\n\nA working PoC is required for every report. It must comply with the [Immunefi PoC Guidelines and Rules](https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules) and with the Proof of Concept rules in the Rewards section below.\n\n__Known Issues__\n\nReports of known issues are not eligible for a reward. An issue is known if Aleo knew about it before the report was submitted and can show it, including when a fix exists but is not deployed yet.\n\nAleo does not disclose all of its known issues. It can publish all, some or none of them, so an issue can be known even when it is not listed on this page.\n\nAleo can close a report as a private known issue. As part of the closure, Aleo shares with Immunefi a dated record from before the submission that shows the exploit and its impact were understood, such as an internal ticket, a pull request, an earlier report, an audit report, an email or a chat message. Immunefi reviews that evidence and keeps it confidential. A researcher who disagrees with the closure can request mediation.\n\nA report that shows the exploit still works against a fix that is already deployed on mainnet is not a known issue.\n\n__Previous Audits__\n\nAleo’s completed audit reports can be found at [https://aleo.org/post/aleo-completes-security-audits-of-snarkos-and-snarkvm/](https://aleo.org/post/aleo-completes-security-audits-of-snarkos-and-snarkvm/). Vulnerabilities mentioned in these reports are known issues.\n\n__Feasibility Limitations__\n\nThe project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of [feasibility limitation standards](https://immunefisupport.zendesk.com/hc/en-us/articles/16913132495377-Feasibility-Limitation-Standards) which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.",
+    "programType": [
+      "Blockchain/DLT"
+    ],
+    "project": "Aleo",
+    "projectType": [
+      "Blockchain"
+    ],
+    "rewardsBody": "__Rewards by Threat Level__\n\nRewards are distributed according to the impact demonstrated by the report.\n\n- **Critical:** direct, irreversible loss or creation of value, or a violation of the system's core security guarantees.\n- **High:** an attack by a non-privileged actor that breaks network operation or node security and cannot be resolved by the protocol alone. Recovery requires a coordinated upgrade, restart, or manual intervention.\n\n| Severity | Impact | Reward (USD) |\n|---|---|---|\n| Critical | Theft of funds; double spend or replay; unauthorized minting or inflation; proof soundness break | 10% of funds directly at risk, from 10,000 to 30,000. Protocol-level proof soundness breaks, and unbounded minting of Aleo credits, USDCx or assets bridged to Aleo through Hyperlane, pay 30,000. |\n| Critical | Permanent freezing of funds that needs a hard fork | 10% of funds frozen, from 10,000 to 30,000 |\n| Critical | Exposing private records, or linking a private transaction to its recipient, at the protocol level | 10,000 to 30,000. 30,000 when the attacker can expose any record or link any transaction on their own; 10,000 when the attack needs regularly occurring conditions that the attacker can't create alone. |\n| Critical | Permanent chain split that needs a hard fork | 10,000 |\n| High | Chain split or network partition among validators; remote code execution on nodes, provers, sequencers or other protocol infrastructure; corruption of validator node state | 5,000 to 10,000. 10,000 for remote code execution on a validator or a chain split among validators; 5,000 for the other High impacts. |\n\n- Critical ranges from USD 10,000 to 30,000, and High from USD 5,000 to 10,000.\n- Repeated triggers of one vulnerability count as one report.\n- The terms published at submission time apply. Rewards may be revised upward.\n- Attacks that need a Byzantine minority are out of scope.\n\n__Definitions__\n\n- **Non-privileged actor:** anyone without validator signing keys, node operator access (including the REST JWT token), or governance or multisig keys. Users, delegators, provers, peers and program deployers are non-privileged.\n- **Byzantine minority:** validators that together hold less than 1/3 of stake and deviate from the protocol. Attacks that need validators holding 1/3 of stake or more to deviate from the protocol are out of scope.\n- **Chain split:** validators commit different blocks at the same height.\n- **Network partition:** validators are divided into groups that can no longer communicate or reach consensus with each other.\n- **Non-validator client:** a node that follows the chain without taking part in consensus.\n- **Operator action:** anything beyond running the current release unchanged: an upgrade, a manual restart, a resync or a configuration change. Restarting or resyncing an individual client does not meet the recovery requirement for High.\n- **Protocol-level proof soundness break:** the verification that validators run on transactions and blocks accepts a forged proof into canonical state, meaning state committed in a block. A forged proof is one that verifies although no valid witness for its statement was used. A forged proof accepted only by an opcode that a program calls is a program-level break, even though validators run that opcode.\n- **Program-level proof soundness break:** an opcode that programs call to verify proofs accepts a forged proof. It qualifies only when a program deployed on mainnet at submission time uses that opcode and an attacker can reach the call. A program that the attacker deployed or controls does not count.\n- **Unauthorized minting:** creating credits, or units of a deployed program's token, that the program's deployed code would not allow if the VM ran it correctly. A bug in a program's own code, including the USDCx and Hyperlane programs, is a logic error in a user program and is out of scope. Minting a token that the attacker created or controls is not unauthorized minting.\n- **Funds directly at risk:** what an attacker could steal, mint or freeze on mainnet at submission time, not the amount moved in the PoC.\n\n__Proof of Concept__\n\nA working PoC is required for every report.\n\n- Use the release tag in scope, with the consensus version active on mainnet, or scheduled with its activation height set.\n- Network impacts: run a local devnet of at least four validators (snarkOS devnet.sh), with honest nodes unmodified. Report block heights and times before, during and after the attack.\n- The production topology is mandatory. The attack can't depend on access to a validator's REST API, untrusted validator peers, modified honest nodes, or any other configuration not used in production. The production setup is the one documented in the README of the [snarkOS release](https://github.com/aleo-labs-protocol/snarkOS/releases) in scope, under Port Configuration and Run an Aleo Node: validators keep the REST API disabled, accept peer connections only from their trusted peers and the bootstrap nodes, and accept BFT connections only from committee members. The development settings that devnet.sh applies, such as development keys and activation heights, are allowed, but the attack can't rely on the development keys. devnet.sh also starts validators with the REST API enabled and makes its clients trusted peers of the validators, the role a validator's own core clients have in production: keep those clients unmodified, run the attacker's node as an extra client or prover connected only to them, never to a validator, and use a validator's REST API only to read results.\n- Value impacts (theft, double spend or replay, unauthorized minting or inflation, program-level proof soundness breaks, and permanent freezing): show an unmodified verifier or VM accepting the invalid proof, transaction or state change. For permanent freezing, show the unmodified VM or ledger rejecting the valid transactions that should move the funds. Unit tests count when they call production code paths.\n- Value impacts also need demonstrated mainnet exposure. The report names the affected programs, assets, accounts or records, and states the funds directly at risk at submission time, with the block height used. Where amounts are private, an estimate from public data is enough if the report shows how it was calculated. For code in scope that is scheduled but not active yet, state the funds that would be directly at risk on mainnet at that block height if it were active. With no funds directly at risk under this rule, a value impact is not met.\n- Protocol-level proof soundness breaks, privacy impacts, network impacts and remote code execution don't need a funds figure. For a protocol-level proof soundness break, show the forged proof accepted by the unmodified code path that validators use to verify a transaction or block and add it to the ledger, in a test or on a local devnet.\n- Never test on mainnet or the public testnet. Theoretical claims, and tool or AI output without a working PoC, are closed.\n\n__Goodwill Payments__\n\nGoodwill payments are outside the reward table. A goodwill payment does not mean that a report met an impact in scope, and it does not set a precedent for other reports.\n\n__Reward Payment Terms__\n\nPayouts are handled by the Aleo team directly and are denominated in **USD**. Rewards are paid in **USDCx** on **Aleo** at the USD amount, within 14 days of confirmation. KYC is required.",
+    "rewardsPool": 0,
+    "primaryPool": 0,
+    "allStarsPool": 0,
+    "podiumPool": 0,
+    "rewardsToken": "USDCx",
+    "slug": "aleo",
+    "tenPercentEconomicRule": false,
+    "updatedDate": "2026-12-23T07:15:12.415Z",
+    "impactsBody": "These are the only impacts in scope. A report must demonstrate one of them.\n\nHigh impacts count only when a non-privileged actor causes them and the protocol can't resolve them alone: recovery needs a coordinated upgrade, a restart or manual intervention. Client-based attacks are not included: effects limited to non-validator clients are out of scope. Remote code execution on a client or prover is the only exception, and it does not need to meet the recovery requirement.",
+    "websiteUrl": "https://aleo.org/",
+    "githubUrl": "https://github.com/aleo-labs-protocol",
+    "eligibilityCriteria": [
+      "no_ofac_sdn",
+      "no_official_contributor",
+      "no_employee",
+      "no_auditor"
+    ],
+    "responsiblePublicationCategory": "category_3",
+    "description": "Aleo is a developer platform that uses zero-knowledge technology to enable decentralized apps that are private, programmable, secure, and scalable.",
+    "knownIssues": [],
+    "defaultOutOfScopeBlockchain": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
+    "defaultOutOfScopeSmartContract": null,
+    "defaultOutOfScopeWebAndApplications": null,
+    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
+    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
+    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
+    "customOutOfScopeInformation": "- Impacts not listed in this program, including all Medium and Low impacts\n- Known issues, whether Aleo published them or kept them private\n- Code not in the release tag, or behind a consensus version not yet scheduled on mainnet\n- The REST API: resource exhaustion, rate limits, and checks on endpoints that need the JWT token. Remote code execution through the REST API of a client or prover, using endpoints that don't need the JWT token, and corruption of validator node state through a client's REST API, stay in scope.\n- Denial of service by volumetric flooding or peer-slot exhaustion, or that only drops the attacker's own connections\n- Client-based attacks: effects limited to non-validator clients, such as a crash, resource exhaustion, a stalled sync or a wrong local ledger. Remote code execution on a client or prover stays in scope.\n- Block delays that end without operator action, including a stall that lasts only while the attacker keeps sending messages\n- Attacks that need a majority of validators, by stake, to be offline first, unless the report shows a non-privileged actor causing that outage\n- Prover availability and prover rewards, when block production is not affected\n- Logic errors in user programs, including Leo programs, when the VM behaves as specified\n- Proof verification opcodes that no program deployed on mainnet uses at submission time\n- Tests, benches, examples, dev or test features, and CLI developer commands\n- Attacks that need validators that deviate from the protocol (a Byzantine minority, or 1/3 of stake or more), validator keys or node operator access\n- Attacks that depend on a configuration not used in production, as described under Proof of Concept in the Rewards section",
+    "customProhibitedActivities": [],
+    "impacts": [
+      {
+        "id": 6611,
+        "type": "blockchain_dlt",
+        "severity": "critical",
+        "title": "Theft of funds"
+      },
+      {
+        "id": 6612,
+        "type": "blockchain_dlt",
+        "severity": "critical",
+        "title": "Double spend or replay of a settled transaction"
+      },
+      {
+        "id": 6613,
+        "type": "blockchain_dlt",
+        "severity": "critical",
+        "title": "Unauthorized minting, or inflation of total supply"
+      },
+      {
+        "id": 6615,
+        "type": "blockchain_dlt",
+        "severity": "critical",
+        "title": "Permanent freezing of funds that needs a hard fork"
+      },
+      {
+        "id": 6616,
+        "type": "blockchain_dlt",
+        "severity": "critical",
+        "title": "Exposing private records, or linking a private transaction to its recipient, at the protocol level"
+      },
+      {
+        "id": 6617,
+        "type": "blockchain_dlt",
+        "severity": "critical",
+        "title": "Permanent chain split that needs a hard fork"
+      },
+      {
+        "id": 6619,
+        "type": "blockchain_dlt",
+        "severity": "high",
+        "title": "Remote code execution on nodes, provers, sequencers or other protocol infrastructure"
+      },
+      {
+        "id": 6726,
+        "type": "blockchain_dlt",
+        "severity": "critical",
+        "title": "Proof soundness break: protocol verification accepts a forged proof into canonical state, or a program deployed on mainnet relies on an opcode that accepts one"
+      },
+      {
+        "id": 6727,
+        "type": "blockchain_dlt",
+        "severity": "high",
+        "title": "Chain split or network partition among validators"
+      },
+      {
+        "id": 6728,
+        "type": "blockchain_dlt",
+        "severity": "high",
+        "title": "Corruption of validator node state"
+      }
+    ],
+    "rewards": [
+      {
+        "id": 54602,
+        "primacy": null,
+        "severity": "critical",
+        "assetType": "blockchain_dlt",
+        "maxReward": 30000,
+        "minReward": 10000,
+        "rewardModel": "range",
+        "rewardCalculationPercentage": 10
+      },
+      {
+        "id": 54603,
+        "primacy": null,
+        "severity": "high",
+        "assetType": "blockchain_dlt",
+        "maxReward": 10000,
+        "minReward": 5000,
+        "rewardModel": "range"
+      }
+    ],
+    "audits": []
+  },
+  {
+    "assets": [
+      {
         "id": "99592",
         "url": "https://solscan.io/account/onreuGhHHgVzMWSkj2oQDLDtvvGvoepBPkqyaubFcwe",
         "type": "smart_contract",
@@ -7892,527 +8877,6 @@
   {
     "assets": [
       {
-        "id": "101487",
-        "url": "https://etherscan.io/address/0xd330145C17fB6EF2a21ACf1275Ce683A305F58BB",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "VerifiableApp (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101489",
-        "url": "https://etherscan.io/address/0xE366CcA474968e33b777E13905829A3b800CFAD3",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "OnchainActionManager (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101491",
-        "url": "https://etherscan.io/address/0x7c743D79C9C595cE332314503d84cBBb4E85FA63",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "WithdrawalOutbox (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101493",
-        "url": "https://etherscan.io/address/0x2e7dF4fAf35a1599979C7E764444e112d936ec42",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "SpotVault (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101495",
-        "url": "https://etherscan.io/address/0xB8B9bE9497811B11B7a7b93Eb446b5e73F8732ff",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "SlowDeposit",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101496",
-        "url": "https://etherscan.io/address/0xFec48bBC648bd2284520d862Ec67fc68F709915e",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "WithdrawFactory",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101497",
-        "url": "https://etherscan.io/address/0x0BE350083E2b8Cd328Ef403DA7a2E6478bcF1Ba8",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "SlowDeposit escrow implementation",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101498",
-        "url": "https://etherscan.io/address/0xA20f87a5443E3Be4925109cA189134c825932560",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "WithdrawFactory escrow implementation",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101499",
-        "url": "https://etherscan.io/address/0x2e3023ca882Ee359EBfa69b740bE318dF1B5cD7c",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "cbBTC hub OFT (OFTToken8) (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101501",
-        "url": "https://basescan.org/address/0x0eCA5fA53b2951F78E916C9B29F45C8D909F1cb2",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "cbBTC adapter (TokenOFTAdapter) (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101503",
-        "url": "https://etherscan.io/address/0xD903EE77c30d435f0d833b084eD878eA0F85737E",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "WETH hub OFT (OFTToken18) (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101505",
-        "url": "https://basescan.org/address/0x591382db5d153BE499e9b9694b4fB43530f2FeE7",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "WETH adapter (TokenOFTAdapter) (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101507",
-        "url": "https://etherscan.io/address/0x0762365e088Fb8D285b295d782BB7b23690713e2",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "HYPE hub OFT (OFTToken18) (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101509",
-        "url": "https://hyperevmscan.io/address/0x1E0470Ef72d029Bdc87D3B8543Fb62fc04db9670",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "HYPE adapter (NativeTokenOFTAdapter) (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101511",
-        "url": "https://etherscan.io/address/0x13FD17b60735Be034b874E31Ef4aeD2cd613c9F9",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "FXRP hub OFT (OFTToken6) (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101513",
-        "url": "https://flare-explorer.flare.network/address/0x8F8c29B0271D4c60435DaF148df4a84edcB21c98",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "FXRP adapter (TokenOFTAdapter) (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101515",
-        "url": "https://etherscan.io/address/0xb5EaD284CD00fD0EB37E84327a4ee781172A07D6",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "wSOL hub OFT (OFTToken9Seeded) (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101517",
-        "url": "https://etherscan.io/address/0xc2908Db337AA16fB22b01bd4e8fF91460b23fF4B",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "jitoSOL hub OFT (OFTToken9Seeded) (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101519",
-        "url": "https://solscan.io/account/46KaqgEC2gkZPQaZF1x71z8G2SiAGyezZ5aTu1dr4tYf",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "Derive OFT program (SOL + jitoSOL)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101520",
-        "url": "https://solscan.io/account/9iPYJoMdWyQsYw5xB2v5heqPNZL2w13xUecaMeRpxRZJ",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "wSOL OFT store",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101521",
-        "url": "https://solscan.io/account/9aeaRHgETzGgd4c7i13eMte5ZMMceRi1n2Veegk3ZEJF",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "jitoSOL OFT store",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101522",
-        "url": "https://etherscan.io/address/0xB1D1eae60EEA9525032a6DCb4c1CE336a1dE71BE",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "DRV on Ethereum (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101524",
-        "url": "https://optimistic.etherscan.io/address/0x33800De7E817A70A694F31476313A7c572BBa100",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "DRV on Optimism (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101526",
-        "url": "https://arbiscan.io/address/0x77b7787a09818502305C95d68A2571F090abb135",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "DRV on Arbitrum (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101528",
-        "url": "https://basescan.org/address/0x9d0E8f5b25384C7310CB8C6aE32C8fbeb645d083",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "DRV on Base (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101530",
-        "url": "https://hyperevmscan.io/address/0x9628BBa16DB41EA7fe1FD84f9CE53bC27c63f59b",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "DRV on HyperEVM (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101532",
-        "url": "https://robin.etherscan.io/address/0x3d1a9Bb61210e2d996D770038Adc9769271f30Bf",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "DRV on Robinhood (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101534",
-        "url": "https://etherscan.io/address/0xD21D1D05a980503c9682C9802860Ea363eFE35cA",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "stDRV (proxy)",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101536",
-        "url": "https://etherscan.io/address/0x515cFd2EaD10c174bA42AbeCf630945FFB27189A",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "DividendsV2",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "101537",
-        "url": "https://etherscan.io/address/0x86e5C346f2F6A221b2bEaE428848FB84AF96F277",
-        "type": "smart_contract",
-        "addedAt": "2026-11-02T23:44:02.637Z",
-        "revision": 0,
-        "description": "WeeklyDrip",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      }
-    ],
-    "assetsBodyV2": null,
-    "boostedIntroEvaluating": "",
-    "boostedIntroFinished": "",
-    "boostedIntroLive": "",
-    "boostedIntroStartingIn": "",
-    "boostedLeaderboard": [],
-    "boostedSummaryReport": null,
-    "ecosystem": [
-      "ETH",
-      "Base",
-      "Solana",
-      "Arbitrum",
-      "LayerZero",
-      "Optimism"
-    ],
-    "endDate": null,
-    "evaluationEndDate": null,
-    "features": [
-      "Pay to Submit",
-      "Pay to Mediate",
-      "Pay to Mediate - No Free Mediations",
-      "Subscription Plan: Essential"
-    ],
-    "hideAssetsInScope": null,
-    "immunefiStandard": false,
-    "inviteOnly": false,
-    "kyc": true,
-    "language": [
-      "Solidity",
-      "Rust"
-    ],
-    "launchDate": "2026-12-17T12:38:00.000Z",
-    "isPaused": false,
-    "pausedAt": null,
-    "pausedMessage": null,
-    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/13945-Ea75qnppQvi3ekNKcA1cp.png",
-    "maxBounty": 250000,
-    "outOfScopeAndRules": null,
-    "pocPerTypeAndSeverity": [
-      "smart_contract - critical",
-      "smart_contract - high",
-      "smart_contract - medium",
-      "smart_contract - low"
-    ],
-    "primaryPaymentWallet": "EVM",
-    "prioritizedVulnerabilities": "_blank_",
-    "productType": [
-      "Derivatives",
-      "DEX",
-      "Options",
-      "Perpetuals",
-      "Bridge",
-      "Zero-Knowledge Proofs",
-      "Staking",
-      "Token"
-    ],
-    "programOverview": "## Overview\n\nThis program covers the Derive v3 mainnet contracts, the custom LayerZero bridges, DRV and stDRV, at the addresses listed in the Scope tab.\n\n- For each proxy, the implementation it points to when the report is submitted is in scope. Issues that are already fixed in an implementation that is deployed, or queued in the Timelock, when the report is submitted are not eligible.\n- Assets are assessed as deployed at the listed addresses; code that exists only in a repository and is not deployed is out of scope.\n- Every asset links to a block explorer where the verified source can be read. The core contracts are closed source. The Solana OFT program's verified build points to the public repository https://github.com/derivexyz/derive-bridges.\n- Derive v3 and the zk program have been audited; the reports are private. Findings Derive acknowledged in those audits before a report is submitted are known issues.\n\n## Architecture\n\n- **Bridges:** Ethereum is the hub. Each asset (cbBTC, WETH, HYPE, FXRP, wSOL, jitoSOL) has a hub OFT on Ethereum and an adapter or OFT store on its origin chain (Base, HyperEVM, Flare, Solana).\n- **DRV:** deployed on Ethereum, Optimism, Arbitrum, Base, HyperEVM and Robinhood.\n- **stDRV:** staking on Ethereum, with DividendsV2 and WeeklyDrip.\n\n## Focus areas\n\nResearchers should focus on scenarios that could result in direct loss or freezing of user funds:\n\n- The VerifiableApp and its zk program\n- Deposits, including SlowDeposit\n- Withdrawals: WithdrawalOutbox and WithdrawFactory\n- SpotVault\n- The LayerZero OFT bridges\n- DRV / stDRV staking and dividends\n\n## Proof of concept and testnet rules\n\n- A PoC is required for all severity levels.\n  1. Contracts: a runnable PoC on a fork of mainnet (or of the origin chain for adapters), against the contracts deployed at the listed addresses. Never on mainnet.\n  2. The zk program: its source is closed, so it is tested as a black box on Derive's testnet (Ethereum Sepolia, chain id 11155111). This is an exception to the default rule against testing on public testnets. For a zk program finding, select the VerifiableApp asset. The PoC is a runnable script (curl commands, or a TypeScript or Python script against https://testnet.api.derive.xyz/v3/ and a Sepolia RPC) that reproduces the actions and checks the result on Sepolia. API responses come from the sequencer, not from the proven state, so they do not prove a finding on their own.\n     - The report must include the transaction hashes and the Sepolia block number at which the issue was found.\n     - The report must include `programVKey()` of the testnet VerifiableApp at that block and of the mainnet VerifiableApp at the same time.\n     - The report must show the on-chain effect that only an accepted state transition can produce: the testnet `submitBatch` transaction whose WithdrawalOutbox `WithdrawalPaid` event pays out funds the recipient was not entitled to, or, for a freeze, the withdrawal that the accepted state never pays out.\n  3. Testnet versions: when the two vkeys match, testnet runs the production program and the finding is eligible. When they differ, testnet runs a version that is not on mainnet yet:\n     - Audited release candidate: the finding is eligible. A version is an audited release candidate if, when the report is submitted, its `programVKey()` is listed as a release candidate in [Derive's changelog](https://docs.derive.xyz/changelog), or is queued in the [Timelock](https://etherscan.io/address/0x12D612647e8bcacec9148e477CAdE67bD07abc78) to be set on the mainnet VerifiableApp.\n     - Any other version is still in testing or audit: the finding is out of scope and not eligible. Check the vkey before submitting. If the same bug later reaches mainnet, the original report becomes eligible.\n     - An accepted finding is rewarded at its mainnet impact. A bug Derive already knew about or had fixed before the report, including a fix not yet deployed, is a known issue.\n  4. The finding must not depend on testnet-only configuration or admin state (feed signers, listed assets, parameters). The report must show that the issue holds with mainnet parameters.\n  5. The PoC must call the real in-scope code. Mocks of in-scope components do not prove an impact.\n- **Never test on mainnet.** Any participant found testing against mainnet will be disqualified from the program.\n\n## Testnet (Sepolia)\n\nTestnet is Ethereum Sepolia (chain id 11155111). It normally runs the same zk program as mainnet, and researchers can test it there as a black box. Submit deposits, orders, withdrawals and other actions, and check what the proven state transitions accept. The rules for testnet reports are in \"Proof of concept and testnet rules\" above.\n\n- **App:** https://testnet.app.derive.xyz\n- **API:** https://testnet.api.derive.xyz/v3/\n\nTest the zk program on testnet. Contract findings need a PoC on a fork, as in item 1 of \"Proof of concept and testnet rules\". Never test on mainnet.\n\n### Testnet contracts\n\n| Contract | Address |\n|---|---|\n| VerifiableApp | [0x1573bde26338A9E6AA358638679A796c81E33246](https://sepolia.etherscan.io/address/0x1573bde26338A9E6AA358638679A796c81E33246) |\n| OnchainActionManager | [0xd3625eCf97E5554C62A48Ac1c9284C9dCeFceB68](https://sepolia.etherscan.io/address/0xd3625eCf97E5554C62A48Ac1c9284C9dCeFceB68) |\n| WithdrawalOutbox | [0xFbB62CE2BbFdFdc8a60DDC22115aC29cf91B4566](https://sepolia.etherscan.io/address/0xFbB62CE2BbFdFdc8a60DDC22115aC29cf91B4566) |\n| SpotVault | [0x3FB79aafCD401CDD19e3d729241545955DDE0D48](https://sepolia.etherscan.io/address/0x3FB79aafCD401CDD19e3d729241545955DDE0D48) |\n| SlowDeposit | [0xA4cDbecB37CDd36535B96A7D287f1f3D3704b442](https://sepolia.etherscan.io/address/0xA4cDbecB37CDd36535B96A7D287f1f3D3704b442) |\n| WithdrawFactory | [0x6A8566c585903E4558A9BE722FFa55f173c719ef](https://sepolia.etherscan.io/address/0x6A8566c585903E4558A9BE722FFa55f173c719ef) |\n\nMainnet VerifiableApp for comparison: 0xd330145C17fB6EF2a21ACf1275Ce683A305F58BB\n\n### No denial of service on testnet\n\nDoS or DDoS of any kind is out of scope on testnet:\n\n- No flooding the testnet with transactions, orders or actions\n- No spamming deposits or withdrawals\n- No overloading the sequencer, prover, RPCs or APIs\n- No attempt to stall batch settlement by volume\n\nKeep traffic to what a proof of concept needs. Testing that degrades testnet for others is not eligible for a reward, and the tester may be banned from the program.",
-    "programType": [
-      "Smart Contract"
-    ],
-    "project": "Derive v3",
-    "projectType": [
-      "Defi",
-      "Exchange",
-      "Infrastructure"
-    ],
-    "rewardsBody": "Critical and High impacts that put funds at risk pay 10% of the funds directly affected, within the range of their severity. The funds directly affected are the funds that can leave the listed contracts before the WithdrawalOutbox throttle and a guardian pause stop them, counting 6 hours from the first malicious transaction to the pause. For freezing impacts, the funds affected are the funds frozen. An attack that Derive's automatic invariant pause would stop before any funds leave is still paid as a Critical, at the Critical minimum (USD 20,000). For a state transition the VerifiableApp should have rejected, the funds affected are those the accepted state transition would let the attacker move or freeze on mainnet when the report is submitted. Funds are counted at the date and time the report is submitted. For repeatable attacks, the first attack counts in full, and each repeat within 24 hours of the previous one counts with a 50% reduction (the second at 50%, the third at 25%, and so on), within the 6 hours above. Rewards are paid in USDC on Ethereum. Where the generic reward calculation shown above differs, this section applies. This program follows the Primacy of Rules: it runs strictly under the terms on this page.",
-    "rewardsPool": 0,
-    "primaryPool": 0,
-    "allStarsPool": 0,
-    "podiumPool": 0,
-    "rewardsToken": "USDC",
-    "slug": "derive-v3",
-    "tenPercentEconomicRule": false,
-    "updatedDate": "2026-12-17T16:34:16.002Z",
-    "impactsBody": "- Funds means assets held by or bridged through the listed contracts, including balances recorded in the VerifiableApp state.\n- Permanent means it can't be undone by any means, even with a contract upgrade or an owner action.\n- Impacts are assessed on the contracts deployed at the listed addresses, and on the zk program whose verification key matches `programVKey()` on the mainnet VerifiableApp. An eligible testnet finding under item 3 of \"Proof of concept and testnet rules\" is assessed as if that version ran on mainnet.",
-    "websiteUrl": "https://derive.xyz",
-    "githubUrl": null,
-    "eligibilityCriteria": [
-      "no_ofac_sdn",
-      "no_employee",
-      "no_auditor",
-      "no_official_contributor"
-    ],
-    "responsiblePublicationCategory": "category_3",
-    "description": "Derive v3 is a zk-proven derivatives exchange settling on Ethereum, with custom LayerZero bridges for some assets, plus the DRV token and stDRV staking.",
-    "knownIssues": [
-      {
-        "id": 1615,
-        "link": "https://docs.derive.xyz/",
-        "description": "The WithdrawalOutbox throttle can be used up by cycling funds, which delays other users' withdrawals until the throttle refills.",
-        "lastUpdatedAt": "2026-11-27T00:00:00.000Z",
-        "relatedImpactInScope": "smart_contract"
-      }
-    ],
-    "defaultOutOfScopeBlockchain": null,
-    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
-    "defaultOutOfScopeWebAndApplications": null,
-    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
-    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
-    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
-    "customOutOfScopeInformation": "- Everything on the Derive chain (957), including DRV, stDRV and the legacy Solana receivers there. That chain is cut off from all bridges.\n- Contracts not listed in Assets in Scope are out of scope, including all Derive v2 contracts and the TSA contracts.\n- Third-party contracts: Succinct's SP1 verifier gateway, and the LayerZero endpoints, message libraries, DVNs and executors. Failures of LayerZero or Succinct components are out of scope unless the report shows how the failure puts funds held by the listed contracts at risk, lets Derive reduce that exposure, and is the first notice of the issue.\n- Attacks that need a trusted role to act maliciously or to be compromised are out of scope: the owner (the governance Safes and the Timelock), the guardian and the pausers of the WithdrawalOutbox, the batch submitter, the sequencer, the prover, the keepers, the feed signers and feed providers, the LayerZero OApp owners and delegates (including the DVN configuration they set), the DRV minter roles, the upgrade authority of the Solana OFT program, and the funders of DividendsV2 and WeeklyDrip. A bug that lets anyone else act as one of these roles is in scope.\n- Off-chain components are out of scope: the sequencer, prover servers, keepers and frontends. A valid report shows a root cause in a listed contract or in the zk program. A bug in a listed contract or the zk program is in scope even when its impact completes off-chain. The zk program itself is tested through testnet.\n- Findings in a testnet version of the zk program that is neither the mainnet version nor an audited release candidate, as defined in item 3 of \"Proof of concept and testnet rules\" in the Overview.\n- Price moves: reports that rely on price moves must use moves that live markets can produce, shown on a fork of the production system with the deployed feeds. Instantaneous moves of many times the price, or unlimited leverage that the margin rules don't allow, are out of scope.\n- Any denial-of-service (DoS or DDoS) attack on testnet or its infrastructure: transaction, order or action flooding, spam, or load on the sequencer, prover, RPCs or APIs.\n- Any testing on mainnet. Participants found testing against mainnet will be disqualified from the program.\n- Known issues: a bug Derive already knew about or had fixed before the report was submitted, including a fix not yet deployed, when Derive shows dated evidence of it.\n\n__Expected behaviour__\n\nThe behaviour below is expected and is not a vulnerability on its own. A report that shows one of these mechanisms reaching a listed impact remains in scope.\n\n- Liquidation is a Dutch auction (StartAuction and bid ops). Short feed dips can start auctions, and they recover.\n- Withdrawals are blocked for accounts in auction, and any balance change ends the auction.\n- Withdrawals are throttled and queued, payouts can be paused, and the guardian can refill buckets.\n- An L1 withdrawal that fails the risk check, or runs when feeds are missing, is skipped and the funds stay in the account.\n- Transfers between risk universes go through an insolvency gate.\n- Owner powers: setRoot, setVKey, setVerifier, setBatchSubmitter and setSubmitterStallTimeout (up to 28 days).\n- The submitter stall timeout is 28 days. After clearBatchSubmitter, a batch still needs a valid proof. The availability of a prover is not a contract bug.\n- Rounding dust.\n- Supply, borrow and open-interest caps. A cap that is reached, including by an attacker depositing or opening positions with their own funds, blocks more deposits or positions until capacity is free, and is not the Medium griefing impact. A bug in how a cap is counted remains in scope. A universe freeze and loss socialization also block or reduce withdrawals by design.",
-    "customProhibitedActivities": [
-      "Exception to the default rules: black-box testing of the zk program on Derive's Sepolia testnet is allowed, without denial of service. This applies only to the six testnet contracts listed in the Overview and to the testnet API. All other testing must be done on local forks."
-    ],
-    "impacts": [
-      {
-        "id": 6622,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Permanent freezing of user funds: a deposit, withdrawal or bridge transfer that can't be recovered by any means, even with a contract upgrade or an owner action"
-      },
-      {
-        "id": 6625,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Bridged tokens or DRV minted or released on one chain without the matching lock or burn on the other"
-      },
-      {
-        "id": 6627,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Theft of stDRV dividends (DividendsV2) or WeeklyDrip rewards by an address not entitled to them"
-      },
-      {
-        "id": 6628,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "stDRV dividends or WeeklyDrip rewards that can't be claimed without a contract upgrade or an owner action"
-      },
-      {
-        "id": 6631,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "A function users need to deposit, withdraw, bridge or claim runs out of gas because of data an attacker can grow"
-      },
-      {
-        "id": 6668,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "The zk program proves, and the VerifiableApp accepts, a state transition that moves or freezes another user's funds, or creates a balance, without the signed action or deposit that authorises it. A transition that breaks a protocol rule without one of these effects is not a Critical under this impact."
-      },
-      {
-        "id": 6670,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Temporary freezing of user funds: deposits, withdrawals or bridge transfers blocked for at least 7 days. A block that only a contract upgrade or an owner action can lift counts as at least 7 days. A guardian pause, a guardian bucket refill and the WithdrawalOutbox throttle working as designed are not a freeze."
-      },
-      {
-        "id": 6671,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "A bug in a listed contract stops users from queueing a forced withdrawal (an L1 withdrawal through OnchainActionManager), or stops clearBatchSubmitter from opening batch submission after the submitter stall timeout, for at least 14 days."
-      },
-      {
-        "id": 6672,
-        "type": "smart_contract",
-        "severity": "medium",
-        "title": "An attacker, with no profit, blocks other users' deposits, withdrawals, bridge transfers or claims for at least 24 hours and less than 7 days. A transaction that fails once and succeeds on retry is not in scope."
-      },
-      {
-        "id": 6673,
-        "type": "smart_contract",
-        "severity": "low",
-        "title": "stDRV, DividendsV2 or WeeklyDrip pay a user less than the amount the contract's own accounting gives that user, without loss of principal"
-      },
-      {
-        "id": 6703,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Direct theft of user funds held in SpotVault, the deposit or withdrawal escrows, or the OFT adapters and stores, or of balances recorded in the VerifiableApp state, other than unclaimed yield. Losses that result from risk parameter choices (margin, haircuts, caps, auction parameters, feed configuration) or from trading and liquidation working as designed are not theft. A report must show a bug in a listed contract or in the zk program."
-      },
-      {
-        "id": 6704,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Protocol insolvency: because of a bug, SpotVault holds less of an asset than the protocol's own accounting requires for the accepted VerifiableApp state. Losses handled by the liquidation and insolvency process (Expected behaviour) are not insolvency. Rounding dust, and deposits or withdrawals still in flight (not yet reflected in both SpotVault and the accepted state), don't count either."
-      }
-    ],
-    "rewards": [
-      {
-        "id": 54530,
-        "primacy": null,
-        "severity": "critical",
-        "assetType": "smart_contract",
-        "maxReward": 250000,
-        "minReward": 20000,
-        "rewardModel": "range",
-        "rewardCalculationPercentage": 10
-      },
-      {
-        "id": 54531,
-        "primacy": null,
-        "severity": "high",
-        "assetType": "smart_contract",
-        "maxReward": 20000,
-        "minReward": 2000,
-        "rewardModel": "range"
-      },
-      {
-        "id": 54532,
-        "primacy": null,
-        "severity": "medium",
-        "assetType": "smart_contract",
-        "fixedReward": 2000,
-        "rewardModel": "fixed"
-      },
-      {
-        "id": 54533,
-        "primacy": null,
-        "severity": "low",
-        "assetType": "smart_contract",
-        "fixedReward": 1000,
-        "rewardModel": "fixed"
-      }
-    ],
-    "audits": []
-  },
-  {
-    "assets": [
-      {
         "id": "2Jpc2FZAnBUgdozLJLjMk3",
         "url": "https://app.defisaver.com/",
         "type": "websites_and_applications",
@@ -15576,186 +16040,6 @@
         "assetType": "websites_and_applications",
         "maxReward": 500,
         "minReward": 50,
-        "rewardModel": "range"
-      }
-    ],
-    "audits": []
-  },
-  {
-    "assets": [
-      {
-        "id": "6uaSUciBHd5C6FNu67SSmL",
-        "url": "https://github.com/aleo-labs-protocol/snarkVM",
-        "type": "blockchain_dlt",
-        "addedAt": "2025-11-19T10:24:20.432Z",
-        "revision": 0,
-        "description": "snarkVM",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "29ksQjldSYCeY0RaqV8VY5",
-        "url": "https://github.com/aleo-labs-protocol/snarkOS",
-        "type": "blockchain_dlt",
-        "addedAt": "2025-11-19T10:24:31.636Z",
-        "revision": 0,
-        "description": "snarkOS",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      }
-    ],
-    "assetsBodyV2": "- For snarkVM and snarkOS, the code in scope is the latest release tag deployed on mainnet, including credits.aleo. At relaunch this is v4.13.1. v5.0.0 enters scope when it is released, with its consensus version activating on mainnet at block height 24,602,000.\n- For the Leo compiler, the code in scope is the latest leo-lang release (v4.4.6 on 1 December 2026). Only a miscompilation that puts funds in a deployed program at risk is in scope, rated at the severity of that loss.\n- Code on the staging branch that is not in a release tag is out of scope. Tagged code is in scope once its mainnet activation height is set.",
-    "boostedIntroEvaluating": "",
-    "boostedIntroFinished": "",
-    "boostedIntroLive": "",
-    "boostedIntroStartingIn": "",
-    "boostedLeaderboard": [],
-    "boostedSummaryReport": null,
-    "ecosystem": [],
-    "endDate": null,
-    "evaluationEndDate": null,
-    "features": [
-      "Subscription Plan: Essential",
-      "Pay to Mediate",
-      "Pay to Submit",
-      "Pay to Mediate - No Free Mediations"
-    ],
-    "hideAssetsInScope": null,
-    "immunefiStandard": false,
-    "inviteOnly": false,
-    "kyc": true,
-    "language": [],
-    "launchDate": "2026-12-04T09:30:00.000Z",
-    "isPaused": false,
-    "pausedAt": null,
-    "pausedMessage": null,
-    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/3fyZzC5R5CYmGB1rEUFd9S.png",
-    "maxBounty": 30000,
-    "outOfScopeAndRules": null,
-    "pocPerTypeAndSeverity": [
-      "blockchain_dlt - critical",
-      "blockchain_dlt - high"
-    ],
-    "primaryPaymentWallet": "EVM",
-    "prioritizedVulnerabilities": "_blank_",
-    "productType": [],
-    "programOverview": "Welcome to the Aleo Bug Bounty Program! We care deeply about the security of the Aleo network and want to incentivize white hat hackers and security researchers to find vulnerabilities in our core protocol.\n\nAleo is a developer platform that uses zero-knowledge technology to enable decentralized apps that are private, programmable, secure, and scalable. We are launching a fully permissionless, next-generation blockchain & new consensus protocol that is faster, more efficient, and more decentralized than traditional models. Aleo is more than a blockchain. It’s a new computing paradigm defined by client-side execution & cutting-edge cryptography designed for the web.\n\nFor more information about Aleo, please visit [https://aleo.org/](https://aleo.org/).\n\nAleo provides rewards in **USDCx** on **Aleo**, denominated in **USD**. For more details about the payment process, please view the **Rewards by Threat Level** section.\n\n__KYC Requirement__\n\nAleo will be requesting KYC information in order to pay for successful bug submissions. The following information will be required:\n\n- Full name\n- Date of birth\n- Proof of address (either a redacted bank statement with address or a recent utility bill)\n- Copy of Passport or other Government issued ID\n\n__Eligibility Criteria__\n\nSecurity researchers who wish to participate must adhere to the rules of engagement set forth in this program and cannot be:\n\n- On OFACs SDN list\n- Official contributor, both past or present\n- Employees and/or individuals closely associated with the project\n- Security auditors that directly or indirectly participated in the audit review\n\n__Responsible Publication__\n\nAleo adheres to **Category 3: Approval Required**. This Policy determines what information researchers are allowed to make public from their submitted bug reports. For more information about the category selected, please refer to our [Responsible Publication](https://immunefi.com/responsible-publication/) page.\n\n__Primacy of Impact vs Primacy of Rules__\n\nAleo adheres to the Primacy of Rules, which means that the whole bug bounty program is run strictly under the terms and conditions stated within this page.\n\n__Proof of Concept (PoC) Requirements__\n\nA working PoC is required for every report. It must comply with the [Immunefi PoC Guidelines and Rules](https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules) and with the Proof of Concept rules in the Rewards section below.\n\n__Previous Audits__\n\nAleo’s completed audit reports can be found at [https://aleo.org/post/aleo-completes-security-audits-of-snarkos-and-snarkvm/](https://aleo.org/post/aleo-completes-security-audits-of-snarkos-and-snarkvm/). Any unfixed vulnerabilities mentioned in these reports are not eligible for a reward.\n\n__Feasibility Limitations__\n\nThe project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of [feasibility limitation standards](https://immunefisupport.zendesk.com/hc/en-us/articles/16913132495377-Feasibility-Limitation-Standards) which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.",
-    "programType": [
-      "Blockchain/DLT"
-    ],
-    "project": "Aleo",
-    "projectType": [
-      "Blockchain"
-    ],
-    "rewardsBody": "__Rewards by Threat Level__\n\nRewards are distributed according to the impact demonstrated by the report.\n\n- **Critical:** direct, irreversible loss or creation of value, or a violation of the system's core security guarantees.\n- **High:** an attack by a non-privileged actor that breaks network operation or node security and cannot be resolved by the protocol alone. Recovery requires a coordinated upgrade, restart, or manual intervention.\n\n| Severity | Impact | Reward (USD) |\n|---|---|---|\n| Critical | Theft of funds; double spend or replay; unauthorized minting or inflation; proof soundness break | 10% of funds directly at risk, from 10,000 to 30,000. Proof soundness breaks and unbounded minting pay 30,000. |\n| Critical | Permanent freezing of funds that needs a hard fork | 10% of funds frozen, from 10,000 to 30,000 |\n| Critical | Exposing private records, or linking a private transaction to its recipient, at the protocol level | 10,000 to 30,000. 30,000 when the attacker can expose any record or link any transaction on their own; 10,000 when the attack needs regularly occurring conditions that the attacker can't create alone. |\n| Critical | Permanent chain split that needs a hard fork | 10,000 |\n| High | Chain split or network partition; remote code execution on nodes, provers, sequencers or other protocol infrastructure; corruption of node state | 5,000 to 10,000. 10,000 for remote code execution on a validator or a chain split among validators; 5,000 for the other High impacts. |\n\n- Critical ranges from USD 10,000 to 30,000, and High from USD 5,000 to 10,000.\n- Repeated triggers of one vulnerability count as one report.\n- The terms published at submission time apply. Rewards may be revised upward.\n- Attacks that need a Byzantine minority are out of scope.\n\n__Definitions__\n\n- **Non-privileged actor:** anyone without validator signing keys, node operator access (including the REST JWT token), or governance or multisig keys. Users, delegators, provers, peers and program deployers are non-privileged.\n- **Byzantine minority:** validators that together hold less than 1/3 of stake and deviate from the protocol. Attacks that need 1/3 of stake or more are out of scope.\n- **Operator action:** anything beyond running the current release unchanged: an upgrade, a manual restart, a resync or a configuration change.\n- **Funds directly at risk:** what an attacker could steal, mint or freeze on mainnet at submission time, not the amount moved in the PoC.\n\n__Proof of Concept__\n\nA working PoC is required for every report.\n\n- Use the release tag in scope, with the consensus version active on mainnet, or scheduled with its activation height set.\n- Network impacts: run a local devnet of at least four validators (snarkOS devnet.sh), with honest nodes unmodified. Report block heights and times before, during and after the attack.\n- Value impacts: show an unmodified verifier or VM accepting the invalid proof, transaction or state change. Unit tests count when they call production code paths.\n- Never test on mainnet or the public testnet. Theoretical claims, and tool or AI output without a working PoC, are closed.\n\n__Reward Payment Terms__\n\nPayouts are handled by the Aleo team directly and are denominated in **USD**. Rewards are paid in **USDCx** on **Aleo** at the USD amount, within 14 days of confirmation. KYC is required.",
-    "rewardsPool": 0,
-    "primaryPool": 0,
-    "allStarsPool": 0,
-    "podiumPool": 0,
-    "rewardsToken": "USDCx",
-    "slug": "aleo",
-    "tenPercentEconomicRule": false,
-    "updatedDate": "2026-12-14T08:03:48.937Z",
-    "impactsBody": "These are the only impacts in scope. A report must demonstrate one of them.\n\nHigh impacts count only when a non-privileged actor causes them and the protocol can't resolve them alone: recovery needs a coordinated upgrade, a restart or manual intervention.",
-    "websiteUrl": "https://aleo.org/",
-    "githubUrl": "https://github.com/aleo-labs-protocol",
-    "eligibilityCriteria": [
-      "no_ofac_sdn",
-      "no_official_contributor",
-      "no_employee",
-      "no_auditor"
-    ],
-    "responsiblePublicationCategory": "category_3",
-    "description": "Aleo is a developer platform that uses zero-knowledge technology to enable decentralized apps that are private, programmable, secure, and scalable.",
-    "knownIssues": [],
-    "defaultOutOfScopeBlockchain": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
-    "defaultOutOfScopeSmartContract": null,
-    "defaultOutOfScopeWebAndApplications": null,
-    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
-    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
-    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
-    "customOutOfScopeInformation": "- Impacts not listed in this program, including all Medium and Low impacts\n- Code not in the release tag, or behind a consensus version not yet scheduled on mainnet\n- The REST API: resource exhaustion, rate limits, and checks on endpoints that need the JWT token. Remote code execution or ledger corruption through REST stays in scope.\n- Denial of service by volumetric flooding or peer-slot exhaustion, or that only drops the attacker's own connections\n- Crash or resource exhaustion of a single non-validator node\n- Prover availability and prover rewards, when block production is not affected\n- Logic errors in user programs, including Leo programs, when the VM behaves as specified\n- Tests, benches, examples, dev or test features, and CLI developer commands\n- Attacks that need a Byzantine minority or 1/3 of stake or more, validator keys or node operator access\n- Non-production network setups. In production, validators accept P2P connections only from trusted peers, and BFT connections only from committee members.",
-    "customProhibitedActivities": [],
-    "impacts": [
-      {
-        "id": 6611,
-        "type": "blockchain_dlt",
-        "severity": "critical",
-        "title": "Theft of funds"
-      },
-      {
-        "id": 6612,
-        "type": "blockchain_dlt",
-        "severity": "critical",
-        "title": "Double spend or replay of a settled transaction"
-      },
-      {
-        "id": 6613,
-        "type": "blockchain_dlt",
-        "severity": "critical",
-        "title": "Unauthorized minting, or inflation of total supply"
-      },
-      {
-        "id": 6614,
-        "type": "blockchain_dlt",
-        "severity": "critical",
-        "title": "Proof soundness break, such as a verifier accepting an invalid or forged proof"
-      },
-      {
-        "id": 6615,
-        "type": "blockchain_dlt",
-        "severity": "critical",
-        "title": "Permanent freezing of funds that needs a hard fork"
-      },
-      {
-        "id": 6616,
-        "type": "blockchain_dlt",
-        "severity": "critical",
-        "title": "Exposing private records, or linking a private transaction to its recipient, at the protocol level"
-      },
-      {
-        "id": 6617,
-        "type": "blockchain_dlt",
-        "severity": "critical",
-        "title": "Permanent chain split that needs a hard fork"
-      },
-      {
-        "id": 6618,
-        "type": "blockchain_dlt",
-        "severity": "high",
-        "title": "Chain split or network partition"
-      },
-      {
-        "id": 6619,
-        "type": "blockchain_dlt",
-        "severity": "high",
-        "title": "Remote code execution on nodes, provers, sequencers or other protocol infrastructure"
-      },
-      {
-        "id": 6620,
-        "type": "blockchain_dlt",
-        "severity": "high",
-        "title": "Corruption of node state"
-      }
-    ],
-    "rewards": [
-      {
-        "id": 54052,
-        "primacy": null,
-        "severity": "critical",
-        "assetType": "blockchain_dlt",
-        "maxReward": 30000,
-        "minReward": 10000,
-        "rewardModel": "range",
-        "rewardCalculationPercentage": 10
-      },
-      {
-        "id": 54053,
-        "primacy": null,
-        "severity": "high",
-        "assetType": "blockchain_dlt",
-        "maxReward": 10000,
-        "minReward": 5000,
         "rewardModel": "range"
       }
     ],
@@ -72994,290 +73278,6 @@
         "date": "2026-08-11T00:00:00.000Z"
       }
     ]
-  },
-  {
-    "assets": [
-      {
-        "id": "100283",
-        "url": "https://github.com/stacks-sbtc/sbtc/tree/main/contracts/contracts",
-        "type": "smart_contract",
-        "addedAt": "2026-07-02T18:54:30.993Z",
-        "revision": 0,
-        "description": "The sBTC smart contracts",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100284",
-        "url": "https://github.com/stacks-sbtc/sbtc/tree/main/emily",
-        "type": "blockchain_dlt",
-        "addedAt": "2026-07-02T18:54:30.993Z",
-        "revision": 0,
-        "description": "The sBTC Emily implementation",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100285",
-        "url": "https://github.com/stacks-sbtc/sbtc/tree/main/signer",
-        "type": "blockchain_dlt",
-        "addedAt": "2026-07-02T18:54:30.993Z",
-        "revision": 0,
-        "description": "The sBTC signer implementation",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100286",
-        "url": "https://github.com/stacks-sbtc/sbtc/tree/main/sbtc",
-        "type": "blockchain_dlt",
-        "addedAt": "2026-07-02T18:54:30.993Z",
-        "revision": 0,
-        "description": "The sBTC deposit library",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      },
-      {
-        "id": "100352",
-        "url": "https://github.com/stacks-sbtc/sbtc/tree/main/wsts",
-        "type": "blockchain_dlt",
-        "addedAt": "2026-07-13T16:12:42.201Z",
-        "revision": 0,
-        "description": "The WSTS library",
-        "isSafeHarbor": false,
-        "isPrimacyOfImpact": false
-      }
-    ],
-    "assetsBodyV2": null,
-    "boostedIntroEvaluating": "",
-    "boostedIntroFinished": "",
-    "boostedIntroLive": "",
-    "boostedIntroStartingIn": "",
-    "boostedLeaderboard": [],
-    "boostedSummaryReport": null,
-    "ecosystem": [
-      "Stacks",
-      "Bitcoin"
-    ],
-    "endDate": null,
-    "evaluationEndDate": null,
-    "features": [
-      "Managed Triage: Expert Assessment",
-      "Pay to Mediate",
-      "Pay to Submit",
-      "Arbitration",
-      "Subscription Plan: Elite",
-      "Pay to Mediate - No Free Mediations",
-      "Payout Flow"
-    ],
-    "hideAssetsInScope": null,
-    "immunefiStandard": false,
-    "inviteOnly": false,
-    "kyc": true,
-    "language": [
-      "Rust",
-      "Clarity",
-      "Bitcoin Script"
-    ],
-    "launchDate": "2026-07-02T13:59:00.000Z",
-    "isPaused": false,
-    "pausedAt": null,
-    "pausedMessage": null,
-    "logo": "https://qn5bmgziiocgawpp.public.blob.vercel-storage.com/83952-KDZr6EBKuDmZsJaPtZ9vZ.png",
-    "maxBounty": 250000,
-    "outOfScopeAndRules": null,
-    "pocPerTypeAndSeverity": [
-      "blockchain_dlt - critical",
-      "smart_contract - critical",
-      "blockchain_dlt - high",
-      "smart_contract - high"
-    ],
-    "primaryPaymentWallet": "Stacks",
-    "prioritizedVulnerabilities": "_blank_",
-    "productType": [
-      "Bridge"
-    ],
-    "programOverview": "Stacks Endowmnent has partnered with ImmuneFi to reward honest researchers who find and responsibly disclose security vulnerabilities in our critical code.\n\n__Program Response SLA__ \nsBTC defines its own response and resolution SLA's as described below:\n\n| Severity | Acknowledgement + Triage SLA | Resolution + Payment SLA (starting from date ack'd by sBTC) |\n|---|---|---|\n| Critical | 2 weeks | 5 weeks |\n| High | 2 weeks | 6 weeks |\n| Medium | 2 weeks | 7 weeks |\n| Low | 2 weeks | 8 weeks |",
-    "programType": [
-      "Smart Contract",
-      "Blockchain/DLT"
-    ],
-    "project": "sBTC",
-    "projectType": [
-      "Infrastructure",
-      "Blockchain"
-    ],
-    "rewardsBody": "Payouts are handled by the Stacks Endowment team directly and are denominated in USD. However, payments will be made in the USD equivalent in the Stacks token (STX).",
-    "rewardsPool": 0,
-    "primaryPool": 0,
-    "allStarsPool": 0,
-    "podiumPool": 0,
-    "rewardsToken": "STX",
-    "slug": "sbtc",
-    "tenPercentEconomicRule": false,
-    "updatedDate": "2026-11-24T13:07:23.284Z",
-    "impactsBody": "Rewards are distributed based on the vulnerability's impact, as defined in the Impacts in Scope section. If there is any discrepancy between the classification in the Impacts in Scope section and the Immunefi Vulnerability Severity Classification System, the classification in the Impacts in Scope section will take precedence.\n\nStipulations: \n- Vulnerabilities that can be objectively determined to affect <1% of users may be downgraded by 1 severity.\n- Impacts that depend on execution involving a malicious signer may be downgraded by 1 severity level.\n- Impacts on availability (e.g., denial-of-service) that depend on execution involving a malicious signer will be downgraded by 1 or more severity levels, to no lower than Low.\n\nMalicious signer threat model: At any point in time, let *n* be the number of sBTC signers that are able to participate in signing, and let *m* be the signing threshold for the key in use. An attacker may operate at most *n − m* of those signers. The attacker controls those signers' legitimate credentials. They may run modified software, deviate from the protocol, and craft, replay, withhold, or reorder messages. Attacks that require the attacker to operate more than *n − m* signers at any point are out of scope.",
-    "websiteUrl": "https://www.stacks.co/sbtc",
-    "githubUrl": "https://github.com/stacks-sbtc/sbtc",
-    "eligibilityCriteria": [
-      "no_ofac_sdn",
-      "no_employee",
-      "no_official_contributor",
-      "no_auditor"
-    ],
-    "responsiblePublicationCategory": "category_3",
-    "description": "sBTC is a 1:1 Bitcoin-backed asset, enabling users to put their BTC to work in DeFi, dApps, and other applications.\n\nsBTC is powered by Stacks.",
-    "knownIssues": [
-      {
-        "id": 1419,
-        "link": "https://reports.immunefi.com/stacks-i-attackathon?utm_source=immunefi",
-        "description": "Stacks I Attackathon",
-        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
-        "relatedImpactInScope": "blockchain_dlt"
-      },
-      {
-        "id": 1418,
-        "link": "https://reports.immunefi.com/stacks-ii-attackathon?utm_source=immunefi",
-        "description": "Stacks II Attackathon",
-        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
-        "relatedImpactInScope": "blockchain_dlt"
-      },
-      {
-        "id": 1417,
-        "link": "https://docs.stacks.co/learn/network-fundamentals/audits",
-        "description": "Audits",
-        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
-        "relatedImpactInScope": "smart_contract"
-      },
-      {
-        "id": 1416,
-        "link": "https://docs.stacks.co/learn/network-fundamentals/audits",
-        "description": "Audits",
-        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
-        "relatedImpactInScope": "blockchain_dlt"
-      },
-      {
-        "id": 1415,
-        "link": "https://github.com/stacks-sbtc/sbtc/pulls?utm_source=immunefi",
-        "description": "pull requests in the sBTC",
-        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
-        "relatedImpactInScope": "smart_contract"
-      },
-      {
-        "id": 1414,
-        "link": "https://github.com/stacks-sbtc/sbtc/pulls?utm_source=immunefi",
-        "description": "pull requests in the sBTC",
-        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
-        "relatedImpactInScope": "blockchain_dlt"
-      },
-      {
-        "id": 1412,
-        "link": "https://github.com/stacks-sbtc/sbtc/issues?utm_source=immunefi",
-        "description": "GitHub issues",
-        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
-        "relatedImpactInScope": "smart_contract"
-      },
-      {
-        "id": 1411,
-        "link": "https://github.com/stacks-sbtc/sbtc/issues?utm_source=immunefi",
-        "description": "GitHub issues",
-        "lastUpdatedAt": "2026-08-13T00:00:00.000Z",
-        "relatedImpactInScope": "blockchain_dlt"
-      }
-    ],
-    "defaultOutOfScopeBlockchain": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
-    "defaultOutOfScopeSmartContract": "- Incorrect data supplied by third party oracles\n  - Not to exclude oracle manipulation/flash loan attacks\n- Impacts requiring basic economic and governance attacks (e.g. 51% attack)\n- Lack of liquidity impacts\n- Impacts from Sybil attacks\n- Impacts involving centralization risks",
-    "defaultOutOfScopeWebAndApplications": null,
-    "defaultOutOfScopeGeneral": "- Impacts requiring attacks that the reporter has already exploited themselves, leading to damage\n- Impacts caused by attacks requiring access to leaked keys/credentials\n- Impacts caused by attacks requiring access to privileged addresses (including, but not limited to: governance and strategist contracts) without additional modifications to the privileges attributed\n- Impacts relying on attacks involving the depegging of an external stablecoin where the attacker does not directly cause the depegging due to a bug in code\n- Mentions of secrets, access tokens, API keys, private keys, etc. in Github will be considered out of scope without proof that they are in-use in production\n- Best practice recommendations\n- Feature requests\n- Impacts on test files and configuration files unless stated otherwise in the bug bounty program\n- Impacts requiring phishing or other social engineering attacks against project's employees and/or customers",
-    "defaultFeasibilityLimitations": "The project may be receiving reports that are valid (the bug and attack vector are real) and cite assets and impacts that are in scope, but there may be obstacles or barriers to executing the attack in the real world. In other words, there is a question about how feasible the attack really is. Conversely, there may also be mitigation measures that projects can take to prevent the impact of the bug, which are not feasible or would require unconventional action and hence, should not be used as reasons for downgrading a bug's severity.\n\nTherefore, Immunefi has developed a set of feasibility limitation standards which by default states what security researchers, as well as projects, can or cannot cite when reviewing a bug report.\n- [Chain Rollbacks](https://immunefisupport.zendesk.com/hc/en-us/articles/16913153448721-Chain-Rollbacks)\n- [Pre-Impact Bug Monitoring](https://immunefisupport.zendesk.com/hc/en-us/articles/19430444320401-Pre-Impact-Bug-Monitoring)\n- [Attack Investment Amount](https://immunefisupport.zendesk.com/hc/en-us/articles/17243068885265-Attack-Investment-Amount)\n- [Attacks With A Financial Risk To The Attacker](https://immunefisupport.zendesk.com/hc/en-us/articles/17454897136401-Attacks-With-A-Financial-Risk-To-The-Attacker)\n- [When Is An Impactful Attack Downgraded To Griefing?](https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305-When-Is-An-Impactful-Attack-Downgraded-To-Griefing)",
-    "defaultProhibitedActivities": "- Any testing on mainnet or public testnet deployed code; all testing should be done on local-forks of either public testnet or mainnet\n- Any testing with pricing oracles or third-party smart contracts\n- Attempting phishing or other social engineering attacks against our employees and/or customers\n- Any testing with third-party systems and applications (e.g. browser extensions) as well as websites (e.g. SSO providers, advertising networks)\n- Any denial of service attacks that are executed against project assets\n- Automated testing of services that generates significant amounts of traffic\n- Public disclosure of an unpatched vulnerability in an embargoed bounty\n- [Any other actions prohibited by the Immunefi Rules](https://immunefi.com/rules/)",
-    "customOutOfScopeInformation": "- Any attacks on 3rd party services, including but not limited to AWS or Datadog.\n- Any sub-optimal default configuration.\n- Any phishing, social engineering, or related attacks against the Stacks ecosystem or any members thereof.\n- Any reporting of findings that are already public or known to us, including but not limited to: vulnerabilities described or referenced in [GitHub issues](https://github.com/stacks-sbtc/sbtc/issues); vulnerabilities described or referenced in open or closed [pull requests in the sBTC repository](https://github.com/stacks-sbtc/sbtc/pulls); previous findings reported by other researchers; bugs disclosed in CVEs, security advisories, or other public forums; findings discovered during currently-active third-party security assessments; and duplicated results of concluded assessments as posted here: [https://stacks.org/audits](https://stacks.org/audits), [https://reports.immunefi.com/stacks-ii-attackathon](https://reports.immunefi.com/stacks-ii-attackathon), or [https://reports.immunefi.com/stacks-i-attackathon](https://reports.immunefi.com/stacks-i-attackathon). Novel attack methods that lead to an already documented impact are allowed.\n  - Note: If your report demonstrates a materially higher severity impact or a novel exploit path for a known issue, please note this explicitly — such reports may be considered in scope.\n- Any findings requiring access to or the cooperation of a Bitcoin miner.\n- Any theoretical attacks without substantial evidence and supporting documentation.\n- Any automated scanner findings or fuzz test results without an associated functional proof-of-concept.",
-    "customProhibitedActivities": [],
-    "impacts": [
-      {
-        "id": 6198,
-        "type": "blockchain_dlt",
-        "severity": "high",
-        "title": "The sBTC signers not being able to confirm new transactions (a sustained total sBTC shutdown)"
-      },
-      {
-        "id": 3,
-        "type": "blockchain_dlt",
-        "severity": "critical",
-        "title": "Direct loss of funds"
-      },
-      {
-        "id": 4,
-        "type": "blockchain_dlt",
-        "severity": "critical",
-        "title": "Permanent freezing of funds (fix requires hardfork)"
-      },
-      {
-        "id": 15,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Direct theft of any user funds, whether at-rest or in-motion, other than unclaimed yield"
-      },
-      {
-        "id": 17,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Permanent freezing of funds"
-      },
-      {
-        "id": 22,
-        "type": "smart_contract",
-        "severity": "critical",
-        "title": "Protocol insolvency"
-      },
-      {
-        "id": 27,
-        "type": "smart_contract",
-        "severity": "high",
-        "title": "Temporary freezing of funds"
-      }
-    ],
-    "rewards": [
-      {
-        "id": 53322,
-        "primacy": null,
-        "severity": "critical",
-        "assetType": "blockchain_dlt",
-        "maxReward": 250000,
-        "minReward": 25000,
-        "rewardModel": "range",
-        "rewardCalculationPercentage": 10
-      },
-      {
-        "id": 53323,
-        "primacy": null,
-        "severity": "high",
-        "assetType": "blockchain_dlt",
-        "maxReward": 25000,
-        "minReward": 5000,
-        "rewardModel": "range"
-      },
-      {
-        "id": 53324,
-        "primacy": null,
-        "severity": "critical",
-        "assetType": "smart_contract",
-        "maxReward": 250000,
-        "minReward": 25000,
-        "rewardModel": "range",
-        "rewardCalculationPercentage": 10
-      },
-      {
-        "id": 53325,
-        "primacy": null,
-        "severity": "high",
-        "assetType": "smart_contract",
-        "maxReward": 25000,
-        "minReward": 5000,
-        "rewardModel": "range"
-      }
-    ],
-    "audits": []
   },
   {
     "assets": [
