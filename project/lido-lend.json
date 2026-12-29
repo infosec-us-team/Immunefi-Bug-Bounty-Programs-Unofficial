@@ -74,7 +74,8 @@
   "endDate": null,
   "evaluationEndDate": null,
   "features": [
-    "Subscription Plan: Essential"
+    "Subscription Plan: Essential",
+    "Payout Flow"
   ],
   "hideAssetsInScope": null,
   "immunefiStandard": false,
@@ -114,7 +115,7 @@
   "rewardsToken": "USDC",
   "slug": "lido-lend",
   "tenPercentEconomicRule": false,
-  "updatedDate": "2026-11-27T13:31:42.499Z",
+  "updatedDate": "2026-12-28T13:04:33.134Z",
   "impactsBody": "**Attack Window**\n\nLido considers only the initial attack window for a reward. The attack window is the time from the start of the attack until the protocol stops further exploitation. Its length depends on how the protocol can react and on the governance process:\n\n- If an emergency pause can stop the attack, the window is 1 hour.\n- If only an upgrade can stop the attack, the window is the time that governance needs to approve and execute the upgrade.\n- If no pause and no upgrade can stop the attack, the full impact counts.\n\nA market pause and an Exit Book pause both count as a pause. Example: only an upgrade can fix a bug in a Lido Lend oracle. But a market pause stops the attack, so the window is 1 hour.\n\n**Report Requirements**\n\nA smart contract report must include:\n\n- the affected asset, one impact from the list, and the funds at risk with the calculation;\n- a PoC that runs against the deployed contracts on a fork.\n\nThe PoC must:\n\n- prove the impact, not only describe it;\n- use the deployed in-scope contracts, not its own copies of them;\n- change the state of in-scope contracts only with transactions, not with direct writes to their code, storage or balances;\n- send only transactions that an attacker or an ordinary user can send. However, the PoC can execute a governance action that is already published, with its published parameters, e.g. activating a Lido Lend market.",
   "websiteUrl": "https://lend.lido.fi",
   "githubUrl": "https://github.com/lidofinance/lend-markets",
@@ -186,6 +187,24 @@
       "title": "Block stuffing"
     },
     {
+      "id": 43,
+      "type": "websites_and_applications",
+      "severity": "critical",
+      "title": "Malicious interactions with an already-connected wallet, such as:\n- Modifying transaction arguments or parameters\n- Substituting contract addresses\n- Submitting malicious transactions"
+    },
+    {
+      "id": 47,
+      "type": "websites_and_applications",
+      "severity": "high",
+      "title": "Changing sensitive details of other users (including modifying browser local storage) without already-connected wallet interaction and with up to one click of user interaction, such as:\n- Email\n- Password of the victim etc."
+    },
+    {
+      "id": 49,
+      "type": "websites_and_applications",
+      "severity": "high",
+      "title": "Subdomain takeover without already-connected wallet interaction"
+    },
+    {
       "id": 31,
       "type": "smart_contract",
       "severity": "medium",
@@ -220,24 +239,6 @@
       "type": "websites_and_applications",
       "severity": "critical",
       "title": "Direct theft of user funds"
-    },
-    {
-      "id": 43,
-      "type": "websites_and_applications",
-      "severity": "critical",
-      "title": "Malicious interactions with an already-connected wallet, such as:\n- Modifying transaction arguments or parameters\n- Substituting contract addresses\n- Submitting malicious transactions"
-    },
-    {
-      "id": 47,
-      "type": "websites_and_applications",
-      "severity": "high",
-      "title": "Changing sensitive details of other users (including modifying browser local storage) without already-connected wallet interaction and with up to one click of user interaction, such as:\n- Email\n- Password of the victim etc."
-    },
-    {
-      "id": 49,
-      "type": "websites_and_applications",
-      "severity": "high",
-      "title": "Subdomain takeover without already-connected wallet interaction"
     },
     {
       "id": 6518,
@@ -278,7 +279,7 @@
   ],
   "rewards": [
     {
-      "id": 53566,
+      "id": 54637,
       "primacy": null,
       "severity": "critical",
       "assetType": "smart_contract",
@@ -288,7 +289,7 @@
       "rewardCalculationPercentage": 10
     },
     {
-      "id": 53567,
+      "id": 54638,
       "primacy": null,
       "severity": "high",
       "assetType": "smart_contract",
@@ -297,7 +298,7 @@
       "rewardModel": "range"
     },
     {
-      "id": 53568,
+      "id": 54639,
       "primacy": null,
       "severity": "medium",
       "assetType": "smart_contract",
@@ -306,7 +307,7 @@
       "rewardModel": "range"
     },
     {
-      "id": 53569,
+      "id": 54640,
       "primacy": null,
       "severity": "low",
       "assetType": "smart_contract",
@@ -315,7 +316,7 @@
       "rewardModel": "range"
     },
     {
-      "id": 53570,
+      "id": 54641,
       "primacy": null,
       "severity": "critical",
       "assetType": "websites_and_applications",
@@ -325,7 +326,7 @@
       "otherImpactMaxReward": 0
     },
     {
-      "id": 53571,
+      "id": 54642,
       "primacy": null,
       "severity": "high",
       "assetType": "websites_and_applications",
@@ -334,7 +335,7 @@
       "rewardModel": "range"
     },
     {
-      "id": 53572,
+      "id": 54643,
       "primacy": null,
       "severity": "medium",
       "assetType": "websites_and_applications",
@@ -343,7 +344,7 @@
       "rewardModel": "range"
     },
     {
-      "id": 53573,
+      "id": 54644,
       "primacy": null,
       "severity": "low",
       "assetType": "websites_and_applications",
